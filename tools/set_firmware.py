@@ -97,7 +97,7 @@ def stamp_home(text, root, entry):
 	links = {
 		"image": root + entry["image"],
 		"manifest": root + entry["manifest"],
-		"notes": "https://github.com/donttellmeimcute/DM32-nxdn-p25/releases/tag/v" + entry["version"],
+		"notes": "https://github.com/jeffgus/DM32-nxdn-p25/releases/tag/v" + entry["version"],
 	}
 	for key, value in fields.items():
 		pattern = rf'(id="fw-{key}">)[^<]*'

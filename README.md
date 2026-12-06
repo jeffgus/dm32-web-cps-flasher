@@ -1,14 +1,23 @@
-# DM32 Web CPS & Flasher — Open25-DM32 (P25 / NXDN)
+# DM32 Web CPS & Flasher — jeffgus fork
 
-[![Regálame un radio en Throne](https://img.shields.io/badge/Throne-Reg%C3%A1lame%20un%20radio-ff69b4?style=for-the-badge)](https://throne.com/lyraarsgoetia) [![Apóyame en Ko-fi](https://img.shields.io/badge/Ko--fi-Ap%C3%B3yame-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/lyraarsgoetia)
-
-**¿Quieres firmware para tu radio?** Regálamelo desde mi lista de deseos y lo porto: **<https://throne.com/lyraarsgoetia>** · *Want firmware for your radio? Gift it from my wishlist and I'll port it.*
+> **This is a fork** of [donttellmeimcute/dm32-web-cps-flasher](https://github.com/donttellmeimcute/dm32-web-cps-flasher)
+> (original site: <https://donttellmeimcute.github.io/dm32-web-cps-flasher/>), by lyra XE1POC. It installs the firmware
+> from [jeffgus/DM32-nxdn-p25](https://github.com/jeffgus/DM32-nxdn-p25) (itself built on
+> [donttellmeimcute/DM32-nxdn-p25](https://github.com/donttellmeimcute/DM32-nxdn-p25)), which adds channel networks:
+> BrandMeister, TGIF and other systems with their talkgroup lists, and hotspot prefixes per channel.
+>
+> Site: <https://jeffgus.github.io/dm32-web-cps-flasher/> (Spanish; English under `/en/`).
+>
+> What differs from the original:
+> - The firmware and the matching codeplug editor come from the newest jeffgus/DM32-nxdn-p25 release, experimental
+>   pre-releases included (`.github/workflows/sync-firmware.yml`).
+> - No donation links and no visit counter or other outside services (`tools/debrand.py`, run after every sync; it also
+>   points the site's links at the jeffgus repositories and puts the fork notice on every page).
+> - The rest of this README is the original's, in Spanish, apart from the donation sections.
 
 Flasher web y editor de codeplug (CPS) para la **Baofeng DM-32UV** con el firmware **Open25-DM32**, el derivado con
 P25 y NXDN de RadioFoundry. Todo corre en el navegador: la radio, las copias de seguridad y tus archivos nunca salen de
 tu computadora.
-
-Sitio: <https://donttellmeimcute.github.io/dm32-web-cps-flasher/> (español; inglés en `/en/`).
 
 - **Flasher** (`flash/`): copia de seguridad, instalación, actualización y restauración del firmware por el cable de
   programación.
@@ -175,7 +184,7 @@ de señal y un dorado tomado de los ojos del retrato, esquinas cuadradas, mono p
 portada como una rejilla bento en vez de una banda hero) vive en `static/css/tokens.css` (paleta, tipografía, radios;
 modo claro y oscuro) y en el bloque final de `static/css/site.css`. El shell (`generator/templates/base.html`) ya no
 es una cabecera superior: es un rail fijo a la izquierda con el avatar, la navegación numerada (Inicio, Flasher,
-Editor), el cambio de idioma y de tema y los botones de Ko-fi y Throne al pie; en móvil el rail se vuelve una barra
+Editor), el cambio de idioma y de tema; en móvil el rail se vuelve una barra
 superior compacta con el menú desplegable de siempre (`#site-nav` con `.open`). La identidad es la de Lyra, no la
 de RadioFoundry: su retrato (`static/img/lyra.png`) es un mosaico de la portada —con barra superior «XE1ARS · Lyra»
 y la lectura del firmware (`#fw-version`)—, el avatar de la marca y el favicon (`static/img/favicon-lyra.png`,
@@ -208,13 +217,6 @@ y abre <http://localhost:8000/dm32-web-cps-flasher/>.
 
 Settings → Pages → Build and deployment → Source: **Deploy from a branch**, Branch: **main**, carpeta **/ (root)**.
 El archivo `.nojekyll` hace que Pages sirva los archivos tal cual. Todas las rutas son relativas.
-
-## Apoya el proyecto
-
-¿Quieres soporte para otro radio? Si me regalas uno desde mi lista de deseos, puedo hacer firmware para él:
-**<https://throne.com/lyraarsgoetia>**
-
-También puedes apoyar el desarrollo del firmware y del flasher en Ko-fi: **<https://ko-fi.com/lyraarsgoetia>**
 
 ## Créditos y licencias
 
@@ -259,15 +261,10 @@ RadioFoundry. Static site, everything runs in the browser; Spanish at the root, 
   P25 work on an install without the codec.
 - **New firmware:** package it with `tools/release.py` in the firmware tree, then `python tools/set_firmware.py
   <manifest.json>` here (updates `firmware/dm32/` and `data/releases.json`).
-- **Privacy:** flash logs and uploads to the RadioFoundry backend are disabled. Abacus counts visits by page
-  language and approximate country without cookies or radio data. Country.is estimates the country from the
-  connection's IP address. The site only uses the returned country code for counting.
-- **Look:** `static/css/tokens.css` and the last block of `static/css/site.css` (system fonts only, RadioFoundry credits kept);
-  every page starts with a Ko-fi and Throne support bar, in the page flow (it never covers the content).
+- **Privacy:** flash logs and uploads to the RadioFoundry backend are disabled. This fork has no visit counter.
+- **Look:** `static/css/tokens.css` and the last block of `static/css/site.css` (system fonts only, RadioFoundry credits kept).
 - **Credits:** RadioFoundry Authors (MIT, original flasher/editor), Open25-DM32 by tylerwatt12 (GPL-3.0 firmware base),
   P25/NXDN derivative by lyra XE1POC. Site code MIT (`LICENSE`), firmware GPL-3.0-or-later (`firmware/LICENSES/`).
-- **Support:** want firmware for another radio? Gift one from my wishlist: <https://throne.com/lyraarsgoetia>.
-  Support development on Ko-fi: <https://ko-fi.com/lyraarsgoetia> (also in every page's footer).
 
 ## Editor de escritorio (Windows y Linux)
 

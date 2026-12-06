@@ -64,7 +64,7 @@ jobs:
           set -euo pipefail
           if [[ "$EVENT" == schedule ]] &&
             curl -fsS --max-time 20 -H 'Cache-Control: no-cache' \
-              "https://donttellmeimcute.github.io/dm32-web-cps-flasher/data/releases.json?rev=$(git rev-parse HEAD)" \
+              "https://jeffgus.github.io/dm32-web-cps-flasher/data/releases.json?rev=$(git rev-parse HEAD)" \
               -o "$RUNNER_TEMP/live.json" &&
             cmp -s "$RUNNER_TEMP/live.json" data/releases.json; then
             echo "deploy=false" >> "$GITHUB_OUTPUT"

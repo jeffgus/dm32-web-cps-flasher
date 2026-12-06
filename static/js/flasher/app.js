@@ -392,7 +392,7 @@ const backend = () => backendOf(S.radio);
 // A radio without a display: what the page tells the user to look at can't be its screen
 const noScreen = () => hasNoScreen(S.radio);
 
-const SYNCED_RELEASE_ROOT = "https://raw.githubusercontent.com/donttellmeimcute/dm32-web-cps-flasher/main/";
+const SYNCED_RELEASE_ROOT = "https://raw.githubusercontent.com/jeffgus/dm32-web-cps-flasher/main/";
 
 async function loadReleaseCatalog(fresh = false) {
 	// The sync workflow updates the Git branch before a Pages deployment can serve the same firmware files.
@@ -1287,7 +1287,7 @@ function customFirmwareOptions(redraw) {
 	const own = h("details", { class: "small", open: !precompiled },
 		h("summary", {}, t("flash.build.self_title")),
 		h("p", {}, t("flash.preset.custom_help"), " ",
-			h("a", { href: "https://github.com/donttellmeimcute/DM32-nxdn-p25#compilar" }, t("flash.preset.instructions"))),
+			h("a", { href: "https://github.com/jeffgus/DM32-nxdn-p25#compilar" }, t("flash.preset.instructions"))),
 		h("pre", {}, h("code", {}, cmd)), ownFirmwareFields(redraw));
 	return h("div", {},
 		h("fieldset", {}, h("legend", {}, t("flash.preset.modules")), controls),

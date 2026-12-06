@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: MIT
-# Installs the latest DM32-nxdn-p25 release on this site: when the firmware version or matching CPS archive changes, the
+# Installs the newest jeffgus/DM32-nxdn-p25 release on this site (its experimental pre-releases included, since that
+# repository builds them from its default branch research/network-link): when the firmware version or matching CPS archive changes, the
 # release's firmware images and manifests are checked against its SHA256SUMS and put in place by
 # tools/set_firmware.py (which refuses an image with the codec), and the change is committed. GitHub Pages then serves
 # it and the flasher offers it. Runs every 15 minutes, by hand (Actions > Sync firmware), or when the firmware
@@ -15,7 +16,7 @@ on:
       - '.github/workflows/sync-firmware.yml'
       - 'tools/firmware-sync-request.txt'
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
   repository_dispatch:
     types: [firmware]
@@ -39,7 +40,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
-          gh api repos/donttellmeimcute/DM32-nxdn-p25/releases/latest > "$RUNNER_TEMP/release.json"
+          # The newest published release that carries an image and the matching editor, pre-releases included
+          gh api 'repos/jeffgus/DM32-nxdn-p25/releases?per_page=30' |
+            jq -e '[.[] | select(.draft | not)
+                    | select(any(.assets[]; .name == "dm32-codeplug-editor.zip"))
+                    | select(any(.assets[]; .name | test("^rfoundry-dm32-.*[.]bin$")))]
+                   | sort_by(.published_at) | last' > "$RUNNER_TEMP/release.json"
           TAG=$(jq -er '.tag_name' "$RUNNER_TEMP/release.json")
           DIGEST=$(jq -er '.assets[] | select(.name == "dm32-codeplug-editor.zip") | .digest | select(test("^sha256:[0-9a-f]{64}$"))' "$RUNNER_TEMP/release.json")
           VERSION="${TAG#v}"
@@ -70,7 +76,7 @@ jobs:
           set -eu
           mkdir -p "$RUNNER_TEMP/fw"
           cd "$RUNNER_TEMP/fw"
-          gh release download "$TAG" --repo donttellmeimcute/DM32-nxdn-p25 \
+          gh release download "$TAG" --repo jeffgus/DM32-nxdn-p25 \
             --pattern "rfoundry-dm32-*.bin" --pattern "rfoundry-dm32-*.json" --pattern SHA256SUMS --pattern dm32-codeplug-editor.zip
           sha256sum -c SHA256SUMS
           cd "$GITHUB_WORKSPACE"
@@ -92,10 +98,12 @@ jobs:
           fi
           python3 tools/set_firmware.py "$RUNNER_TEMP"/fw/rfoundry-dm32-*"$VERSION".json
           python3 tools/sync_cps.py "$RUNNER_TEMP/fw/dm32-codeplug-editor.zip" "$VERSION" "$CPS_DIGEST"
+          # This fork's changes (no donation links or visit counter, its own links, the fork notice) on what came in
+          python3 tools/debrand.py
           python3 tools/offline_zip.py
           python3 tools/make_pwa.py --worker-only
-          git add -A firmware/dm32 data/releases.json data/cps-release.json static/cps sw.js downloads/dm32-codeplug-editor-offline.zip
+          git add -A firmware/dm32 data/releases.json data/cps-release.json data/site.json static/cps static/js sw.js downloads/dm32-codeplug-editor-offline.zip
           git add -u -- "*.html"
-          git -c user.name=donttellmeimcute -c user.email=24362190+donttellmeimcute@users.noreply.github.com \
-            commit -m "Firmware and CPS $VERSION from DM32-nxdn-p25 $TAG"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m "Firmware and CPS $VERSION from jeffgus/DM32-nxdn-p25 $TAG"
           git push origin HEAD:main
