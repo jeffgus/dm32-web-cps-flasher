@@ -1,5 +1,5 @@
 {
-  "port": "31c8bc140bdac369fab30fdff5904977028c7e67",
+  "port": "7f5b47b27a7b805c836691ce94c131c8eb452962",
   "dm32-nxdn-p25": "f72c12bdd51845379db373ddcb5a7e7f4395e67c",
   "shared_enhancements": "82dc0e338316430a7db650a18bfd5a26917e370d",
   "radiofoundry": "e89121e97a314f0ddd0475f848713ba10710d7db",
@@ -9,6 +9,8 @@
     "10w"
   ],
   "feature_overrides": {
+    "CONFIG_MONITOR_SCAN": "y",
+    "CONFIG_CW": "y",
     "CONFIG_DSTAR": "y",
     "CONFIG_DSTAR_TX_EQ": "y",
     "CONFIG_M17": "y",
