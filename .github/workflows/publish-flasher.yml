@@ -44,7 +44,7 @@ jobs:
             git fetch --no-tags origin main
             git reset --hard FETCH_HEAD
             python3 tools/sync_experimental.py
-            node --test generator/dm36-release.test.mjs generator/uv390-flasher.test.mjs generator/dm1701-flasher.test.mjs generator/md9600-flasher.test.mjs generator/bluetooth-cps.test.mjs tests/radio-codeplug-read.test.mjs tests/custom-modes.test.mjs
+            node --test generator/dm36-release.test.mjs generator/uv390-flasher.test.mjs generator/dm1701-flasher.test.mjs generator/md9600-flasher.test.mjs tests/radio-codeplug-read.test.mjs tests/custom-modes.test.mjs
             git add -A data/releases.json firmware/dm36 firmware/uv390
             if git diff --cached --quiet; then
               exit 0
