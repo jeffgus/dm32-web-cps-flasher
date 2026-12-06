@@ -6,6 +6,8 @@
 // to the radio with a write; a codeplug file doesn't carry them.
 
 import { readList, readNxdnIds, newReport, withDirectory, findDir, dirsUse, textOf, moduleText, DirError, KINDS, NXDN_ID_TAG, DIR_MAX } from "../codeplug/netdir.js";
+import { BUNDLED, bundledText, bundledIndex, bundledRecords, bundledPlan } from "../codeplug/bundled.js";
+import { RadioIdApi, NXDN_CSV } from "../codeplug/sources/radioid.js?v=c16ffd9bbf";
 
 const KIND_NAMES = Object.keys(KINDS);
 const PREVIEW = 3;
@@ -97,6 +99,8 @@ export function directoriesPanel(api) {
 	return h("section", { class: "ed-dirs" },
 		h("h3", {}, t("editor.dirs.title")),
 		h("p", { class: "small" }, t("editor.dirs.lead")),
+		h("div", { class: "rid-row" }, h("span", { class: "small" }, t("editor.dirs.bundled")),
+			...BUNDLED.map((item) => button(t("editor.dirs.load", { name: item.name }), () => loadBundled(api, item)))),
 		rows.length ? h("div", { class: "table-wrap" }, h("table", { class: "data" },
 			h("thead", {}, h("tr", {}, ...head.map((k) => h("th", {}, k ? t(k) : "")))),
 			h("tbody", {}, ...rows))) : h("p", { class: "small muted" }, t("editor.dirs.none_tagged")),
@@ -105,11 +109,18 @@ export function directoriesPanel(api) {
 
 // A list file for tag: read as net_write.py reads it, shown, then put in place of the tag's directory
 export function importList(api, tag, kind) {
-	const { t, h, dialog, model: m } = api;
 	pickFile(".txt,.csv,.tsv,*", (fileName, text) => {
 		const report = newReport();
-		const modules = kind === KINDS.modules;
-		const records = readList(text, { modules, report });
+		const records = readList(text, { modules: kind === KINDS.modules, report });
+		listDialog(api, tag, kind, fileName, records, report);
+	});
+}
+
+// What a list puts in tag's place, shown before it is taken; onTake: instead of the plain replace (the bundled lists add
+// their network with it)
+function listDialog(api, tag, kind, fileName, records, report, { lead = null, onTake = null } = {}) {
+	const { t, h, dialog, model: m } = api;
+	{
 		const kindName = t(`editor.net.kind.${KIND_NAMES[kind] ?? "talkgroups"}`);
 		if (!records.length) {
 			return dialog(t("editor.dirs.import_title", { tag }), [h("p", { class: "notice bad" }, t("editor.dirs.import_none", { file: fileName })),
@@ -123,11 +134,46 @@ export function importList(api, tag, kind) {
 			had ? h("p", { class: "small muted" }, t("editor.dirs.replace", { n: had.records.length })) : null,
 			m.dirs ? null : h("p", { class: "notice warn small" }, t("editor.dirs.unknown")),
 		];
+		if (lead) body.unshift(h("p", {}, lead));
 		dialog(t("editor.dirs.import_title", { tag }), body.filter(Boolean), t("editor.net.import"), (close) => {
 			close();
-			apply(api, t("editor.dirs.undo_import"), tag, { kind, strings: 1, records });
+			if (onTake) onTake(records);
+			else apply(api, t("editor.dirs.undo_import"), tag, { kind, strings: 1, records });
 		});
-	});
+	}
+}
+
+// A list that comes with the editor: fetched, shown, then put in place, with its network when the codeplug has none
+async function loadBundled(api, item) {
+	const { t, say, change, model: m } = api;
+	const plan = bundledPlan(m, item);
+	if (!plan) return say(t("editor.dirs.bundled_no_room", { name: item.name }), "bad");
+	let text, index;
+	try {
+		[text, index] = await Promise.all([bundledText(item), bundledIndex()]);
+	} catch (e) {
+		return say(t("editor.dirs.bundled_failed", { name: item.name, error: e.message }), "bad");
+	}
+	const { records, report } = bundledRecords(item, text);
+	const info = index[item.id] ?? {};
+	const lead = [t("editor.dirs.bundled_about", { name: item.name, updated: info.updated ?? "?", source: info.source ?? "" }),
+		plan.add ? t("editor.dirs.bundled_adds", { name: item.network.name, tag: item.tag }) : t("editor.dirs.bundled_into", { name: plan.network.name, tag: item.tag })].join(" ");
+	listDialog(api, item.tag, item.network.kind, item.file, records, report, { lead, onTake: (recs) => {
+		let next;
+		try {
+			next = withDirectory(m.dirs, item.tag, { kind: item.network.kind, strings: 1, records: recs });
+		} catch (e) {
+			if (!(e instanceof DirError)) throw e;
+			return say(dirError(t, e), "bad");
+		}
+		change(t("editor.dirs.undo_import"), () => {
+			if (plan.add) {
+				m.networks.push(plan.network);
+				api.numberAll(m);
+			}
+			m.dirs = next;
+		});
+	} });
 }
 
 // The networks table's Directory column: the entries of the network's tag
@@ -143,7 +189,34 @@ export function directoryColumn(m, t) {
 export function nxdnSection(api) {
 	const { t, h, button, dialog, model: m } = api;
 	const d = findDir(m.dirs, NXDN_ID_TAG);
-	const pick = () => pickFile(".csv,.txt", (fileName, text) => {
+	const pick = () => pickFile(".csv,.txt", (fileName, text) => nxdnDialog(api, d, fileName, text));
+	const download = async () => {
+		api.say(t("editor.nxdn.downloading"), "info");
+		try {
+			const text = await new RadioIdApi().text(NXDN_CSV);
+			nxdnDialog(api, d, "radioid.net nxdn.csv", text);
+		} catch (e) {
+			api.say(t("editor.nxdn.download_failed", { error: e.params?.error ?? e.message }), "bad");
+		}
+	};
+	return h("section", { class: "ed-nxdn" },
+		h("h3", {}, t("editor.nxdn.title")),
+		h("p", { class: "small" }, t("editor.nxdn.lead")),
+		h("p", {}, d ? t("editor.nxdn.count", { n: d.records.length }) : h("span", { class: "muted" }, t("editor.nxdn.none")),
+			d ? h("span", { class: "small muted" }, ` · ${preview(d)}`) : null),
+		h("div", { class: "rid-row" },
+			button(t("editor.nxdn.download"), download, { primary: true }),
+			button(t("editor.nxdn.choose"), pick),
+			h("a", { href: NXDN_CSV, target: "_blank", rel: "noopener", class: "small" }, t("editor.nxdn.csv_link")),
+			d ? button(t("editor.dirs.remove"), () => apply(api, t("editor.nxdn.undo_remove"), NXDN_ID_TAG, null), { quiet: true, danger: true }) : null),
+		h("p", { class: "small muted" }, t("editor.nxdn.download_help")),
+		...status(api));
+}
+
+// The NXDN ID list a file holds, shown before it is taken
+function nxdnDialog(api, d, fileName, text) {
+	const { t, h, dialog, model: m } = api;
+	{
 		const report = newReport();
 		const records = readNxdnIds(text, { report });
 		if (!records.length) {
@@ -161,14 +234,5 @@ export function nxdnSection(api) {
 			close();
 			apply(api, t("editor.nxdn.undo_import"), NXDN_ID_TAG, { kind: 0, strings: 1, records });
 		});
-	});
-	return h("section", { class: "ed-nxdn" },
-		h("h3", {}, t("editor.nxdn.title")),
-		h("p", { class: "small" }, t("editor.nxdn.lead")),
-		h("p", {}, d ? t("editor.nxdn.count", { n: d.records.length }) : h("span", { class: "muted" }, t("editor.nxdn.none")),
-			d ? h("span", { class: "small muted" }, ` · ${preview(d)}`) : null),
-		h("div", { class: "rid-row" },
-			button(t("editor.nxdn.choose"), pick),
-			d ? button(t("editor.dirs.remove"), () => apply(api, t("editor.nxdn.undo_remove"), NXDN_ID_TAG, null), { quiet: true, danger: true }) : null),
-		...status(api));
+	}
 }

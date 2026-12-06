@@ -15,6 +15,8 @@ export const ID = "radioid";
 export const API = "https://database.radioid.net/api/dmr/user/";
 export const DOWNLOAD = "https://radioid.net/static/user.csv";
 export const SITE = "https://radioid.net/";
+// RadioID's NXDN list (a CSV like user.csv: RADIO_ID, CALLSIGN, FIRST_NAME, ...); NXDN IDs are numbered apart from DMR
+export const NXDN_CSV = "https://radioid.net/static/nxdn.csv";
 export const PER_PAGE = 200;
 // Above this many pages a selection is better served by user.csv (about 5 s a page through the proxy)
 export const MAX_PAGES = 40;
@@ -173,6 +175,29 @@ export class RadioIdApi {
 			clearTimeout(timer);
 			signal?.removeEventListener("abort", stop);
 		}
+	}
+
+	// A whole file's text (nxdn.csv): directly, else through the proxies as a page is
+	async text(url, signal) {
+		let last = null;
+		const proxies = this.good ? [this.good, ...this.proxies.filter((p) => p !== this.good)] : this.proxies;
+		for (let pass = 0; pass < 2; pass++) {
+			if (pass) await this.wait(2000);
+			for (const p of [...(this.direct && !pass ? [{ name: "direct" }] : []), ...proxies]) {
+				const direct = p.name === "direct";
+				try {
+					const text = direct ? await this.get(url, signal) : p.unwrap(await this.get(p.url(url), signal));
+					this.via = direct ? "direct" : "proxy";
+					if (!direct) this.good = p;
+					return text;
+				} catch (e) {
+					if (signal?.aborted) throw e;
+					if (direct) this.direct = false;
+					last = e;
+				}
+			}
+		}
+		throw new SourceError("api_failed", { error: last?.message || String(last) });
 	}
 
 	// How many users a region has (its first page, kept for fetch())
