@@ -12,6 +12,7 @@ import { keyValid } from "../codeplug/kv.js";
 import { kindRow, kindName, offeredKinds } from "../codeplug/modes.js";
 import { KEY_ALGS, validKeyHex, setKind } from "../codeplug/channelmodes.js";
 import { specField } from "./modefields.js";
+import { networkColumns, channelNetworkColumns, channelNetworkFields, networksShown } from "./networksview.js";
 
 // --- Parsers shared by the columns and the forms ---
 
@@ -257,8 +258,12 @@ export function columns(table, m, t, { features = null } = {}) {
 				set: (r, v) => { if (!isLowFm(r)) rxOnlySet(r, v); },
 			},
 			col("zoneSkip", "editor.col.zone_skip", "bool", bool),
+			// a channel's network, prefix and default talkgroup: only in a codeplug with networks (dmr-networks.md 10)
+			...(networksShown(m) ? channelNetworkColumns(m, t) : []),
 		];
 	}
+	case "networks":
+		return networkColumns(m, t);
 	case "zones":
 		return [
 			col("name", "editor.col.name", "text", name(LIMITS.name)(t)),
@@ -524,6 +529,7 @@ export function channelForm(m, t, { features = null } = {}) {
 		dmr(sel("aliasTs1", "editor.col.alias_ts1", () => aliasOptions(t))),
 		dmr(sel("aliasTs2", "editor.col.alias_ts2", () => aliasOptions(t))),
 		dmr(chk("noBeep", "editor.col.no_beep")),
+		...channelNetworkFields(m, t),
 		{ group: t("editor.form.scan") },
 		chk("zoneSkip", "editor.col.zone_skip"),
 		chk("allSkip", "editor.col.all_skip"),

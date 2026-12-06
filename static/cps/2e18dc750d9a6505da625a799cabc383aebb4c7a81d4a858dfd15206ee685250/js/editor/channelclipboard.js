@@ -4,7 +4,7 @@
 import { LIMITS } from "../codeplug/records.js";
 
 const byNumber = (a, b) => a.number - b.number;
-const LINKS = { contact: "contacts", rxList: "rxLists", aprs: "aprs", system: "systems", fallback: "channels" };
+const LINKS = { contact: "contacts", rxList: "rxLists", aprs: "aprs", system: "systems", fallback: "channels", netNetwork: "networks" };
 
 function copyChannel(channel) {
 	const copy = { ...channel };

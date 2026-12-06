@@ -5,6 +5,7 @@
 // stock TYT-family codeplug, docs/spec/codeplug-stock-tyt.md, or a stock DM-32UV one, dm32-stock-codeplug.md) is
 // converted, or reported as foreign.
 
+import { networksForWrite } from "../codeplug/networks.js";
 import { CodeplugImage, CODEPLUG_SPAN, TFTP_SIZE } from "../codeplug/image.js";
 import { recordSize, extent, convert, readHeader } from "../codeplug/iddb.js";
 import { openBundle, bundleFolder } from "../flasher/backup.js";
@@ -252,7 +253,10 @@ export function settingsForWrite(file, radio, model, { fromRadio, stockAes }) {
 					throw new RangeError("A protected system on the radio occupies this P25 system slot");
 			}
 		}
+		const before = decodeArea(file);
 		areaForWrite(file, radio, model.base?.bytes, { forceKeys });
+		// the network keys go as a family when the radio's network numbers mean other networks (networks.js)
+		if (before.state === "valid") networksForWrite(before.entries, file, radio, model.base?.bytes);
 		if (p25.size) restoreP25Systems(file, dedupe(source.entries), p25);
 	}
 	if (!lists) return null;

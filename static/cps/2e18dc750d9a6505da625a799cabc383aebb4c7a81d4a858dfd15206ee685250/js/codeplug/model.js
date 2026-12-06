@@ -16,10 +16,11 @@ import {
 } from "./records.js";
 import { parseTone } from "./fields.js";
 import { readHeader } from "./iddb.js";
-import { decodeArea, keyValid, KEYS, RECORD_KEYS, recordValid } from "./kv.js";
-import { decodeModes, encodeModes, syncModes, setKind, removeModes, validateModes, MODE_LIMITS } from "./channelmodes.js";
+import { decodeArea, dedupe, keyValid, KEYS, RECORD_KEYS, recordValid } from "./kv.js";
+import { decodeModes, encodeModes, modeEntries, syncModes, setKind, removeModes, validateModes, MODE_LIMITS } from "./channelmodes.js";
 
 import { encodeBootColor } from "./bootimage.js";
+import { decodeNetworks, encodeNetworks, boundKeys, removeNetworks, validateNetworks, netMode, netAreaUse, NET_MAX } from "./networks.js";
 
 const REFS = ["contact", "rxList", "aprs"];
 
@@ -55,6 +56,7 @@ export function decode(image) {
 		if (c) m.channels.push(linkRefs(m, { number: n, ...c }));
 	}
 	decodeModes(m, b);
+	decodeNetworks(m, b);
 	for (const a of VFO) {
 		const c = decodeChannel(b.subarray(a, a + CH_SIZE));
 		m.vfo.push(c ? linkRefs(m, c) : null);
@@ -130,6 +132,7 @@ export function numberAll(m) {
 	assignNumbers(m.dtmfContacts, LIMITS.dtmfContacts);
 	assignNumbers(m.aprs, LIMITS.aprs);
 	assignNumbers(m.systems ??= [], MODE_LIMITS.systems);
+	assignNumbers(m.networks ??= [], NET_MAX);
 }
 
 function same(a, b, keys) {
@@ -237,6 +240,9 @@ export function encode(m) {
 	encodeGeneral(m.general, b);
 	// the modes' records after the records they name (channel-modes.md 2.4: the record first, then its tag)
 	encodeModes(m, b, () => channelNames(m.base.bytes));
+	// the networks after the modes: their bindings name channels as the modes leave them
+	const baseNames = channelNames(m.base.bytes);
+	encodeNetworks(m, b, boundKeys(m.base.bytes, baseNames), new Set(baseNames.keys()));
 	encodeBootColor(b, m.general.bootColor, m.general.bootImage);
 	fixLucz(b, m);
 	return img;
@@ -263,7 +269,8 @@ export function newChannel(fields = {}) {
 		txTone: "", bw: 12.5, rxOnly: false, allSkip: false, zoneSkip: false, vox: false, squelch: 0, colorCode: 1,
 		timeslot: 1, contact: null, rxList: null, aprs: null, dmrId: 0, noBeep: false, noEco: false, dmo: false,
 		roam: false, aliasTs1: 0, aliasTs2: 0, useLocation: false, lat: 0, lon: 0, sfr: false, sfrA: 0, sfrB: 0,
-		toneBurst: false, aniType: 0, aniSend: 0, aniDecode: false, aniId: 0, acceptBadCrc: false, kind: 0, ...fields,
+		toneBurst: false, aniType: 0, aniSend: 0, aniDecode: false, aniId: 0, acceptBadCrc: false, kind: 0,
+		netNetwork: null, netPrefix: null, netWidth: 6, netDefault: 0, ...fields,
 	};
 }
 
@@ -276,6 +283,7 @@ export function remove(m, table, items) {
 	const gone = new Set(items);
 	m[table] = m[table].filter((x) => !gone.has(x));
 	removeModes(m, table, gone);
+	if (table === "networks") removeNetworks(m, gone);
 	if (table === "channels") {
 		for (const z of m.zones) z.channels = z.channels.filter((c) => !gone.has(c));
 	} else if (table === "contacts") {
@@ -386,5 +394,16 @@ export function validate(m, { bands = null, features = null } = {}) {
 		if (a.comment.length > LIMITS.aprsComment) err("aprs", a, "comment", "too_long", { max: LIMITS.aprsComment });
 	}
 	validateModes(m, err, warn, { features, baseNames: () => (m.base ? channelNames(m.base.bytes) : new Map()) });
+	validateNetworks(m, err, warn, netMode);
+	if (m.base && ((m.networks ?? []).length || m.channels.some((c) => c.netNetwork != null))) {
+		const area = decodeArea(m.base.bytes);
+		if (area.state === "newer") err("networks", null, null, "net_area_newer");
+		else {
+			const names = channelNames(m.base.bytes);
+			const entries = modeEntries(m, area.state === "valid" ? dedupe(area.entries) : [], () => names);
+			const { used, max } = netAreaUse(m, entries, m.base.bytes, boundKeys(m.base.bytes, names), new Set(names.keys()));
+			if (used > max) err("networks", null, null, "settings_area_full", { used, max });
+		}
+	}
 	return out;
 }
