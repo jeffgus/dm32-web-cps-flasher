@@ -119,7 +119,9 @@ const netLabel = (v, t) => (v == null ? t("editor.none") : typeof v === "number"
 // The networks offered on a channel: those that fit its mode, and the one it is on
 export function networkOptions(m, t, r) {
 	const md = netMode(r);
-	const opts = [[null, t("editor.none")], ...(md ? m.networks.filter((n) => fits(n, md)).map((n) => [n, n.name]) : [])];
+	const fit = md ? m.networks.filter((n) => fits(n, md)) : [];
+	// None says where networks come from while there is none to pick
+	const opts = [[null, fit.length ? t("editor.none") : t(md === "dstar" ? "editor.net.none_reflectors" : "editor.net.none_defined")], ...fit.map((n) => [n, n.name])];
 	if (r.netNetwork != null && !opts.some(([v]) => v === r.netNetwork)) opts.push([r.netNetwork, netLabel(r.netNetwork, t)]);
 	return opts;
 }
@@ -180,18 +182,23 @@ export function channelNetworkColumns(m, t) {
 
 // The channel form's Network group
 export function channelNetworkFields(m, t) {
-	const shown = (r) => netMode(r) != null && (m.networks.length > 0 || r.netNetwork != null);
+	// on every channel of a mode a network can serve (DMR, conventional P25 and NXDN, D-STAR), networks or not
+	const shown = (r) => netMode(r) != null || r.netNetwork != null;
+	const dmr = (r) => netMode(r) === "dmr";
+	const dstar = (r) => netMode(r) === "dstar";
 	return [
 		{ group: t("editor.net.group"), show: shown },
-		{ key: "netNetwork", label: t("editor.net.col.network"), type: "select", options: (r) => networkOptions(m, t, r),
+		{ key: "netNetwork", label: (r) => t(dstar(r) ? "editor.net.col.reflectors" : "editor.net.col.network"), type: "select",
+			options: (r) => networkOptions(m, t, r),
 			optionsKey: (r) => `${netMode(r)}`, get: (r) => r.netNetwork, set: (r, v) => setNetwork(r, v), show: shown,
 			help: t("editor.net.network_help") },
 		{ key: "netPrefix", label: t("editor.net.col.prefix"), type: "select", options: () => [[null, t("editor.none")], ...[...Array(10).keys()].map((n) => [n, String(n)])],
-			get: (r) => r.netPrefix, set: setPrefix, show: dmrBound, help: t("editor.net.prefix_help") },
+			get: (r) => r.netPrefix, set: setPrefix, show: dmr, disabled: (r) => !dmrBound(r), help: t("editor.net.prefix_help") },
 		{ key: "netWidth", label: t("editor.net.col.width"), type: "select", options: () => [1, 2, 3, 4, 5, 6, 7].map((n) => [n, String(n)]),
-			get: (r) => r.netWidth ?? DEFAULT_WIDTH, set: (r, v) => { r.netWidth = v; }, show: (r) => dmrBound(r) && r.netPrefix != null, help: t("editor.net.width_help") },
+			get: (r) => r.netWidth ?? DEFAULT_WIDTH, set: (r, v) => { if (dmrBound(r) && r.netPrefix != null) r.netWidth = v; }, show: dmr,
+			disabled: (r) => !dmrBound(r) || r.netPrefix == null, help: t("editor.net.width_help") },
 		{ key: "netDefault", label: t("editor.net.col.default"), type: "text", parse: defaultParse(t), format: (v) => (v ? String(v) : ""),
-			show: dmrBound, help: t("editor.net.default_help") },
+			show: dmr, disabled: (r) => !dmrBound(r), help: t("editor.net.default_help") },
 		{ key: "netSends", type: "note", text: (value, r) => {
 			if (!dmrBound(r)) return "";
 			const typed = String(value("netDefault") ?? "").trim();

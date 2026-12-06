@@ -5,7 +5,7 @@
 // Channels are reordered on All only: a mode tab shows a subset, so a move there would reorder channels it hides.
 
 import { columns } from "./views.js?v=023abcf07e";
-import { channelNetworkColumns, networksShown } from "./networksview.js";
+import { channelNetworkColumns } from "./networksview.js";
 import { parseSpec, formatSpec, label } from "./modefields.js?v=c16ffd9bbf";
 import { kindRow } from "../codeplug/modes.js?v=d0af9dc2fd";
 import { setKind } from "../codeplug/channelmodes.js?v=dfce712279";
@@ -93,9 +93,11 @@ function modeColumns(tab, t) {
 export function tabColumns(tabId, m, t, opts = {}) {
 	const base = columns("channels", m, t, opts);
 	const pick = (...keys) => keys.map((k) => base.find((c) => c.key === k)).filter(Boolean);
-	const net = networksShown(m) ? channelNetworkColumns(m, t) : [];
-	const netOnly = net.filter((c) => c.key === "netNetwork");
+	// the network a repeater or hotspot is on (its talkgroup list): always, networks defined or not
+	const net = channelNetworkColumns(m, t);
 	const tab = tabById(tabId);
+	const netOnly = net.filter((c) => c.key === "netNetwork")
+		.map((c) => (tab.id === "dstar" ? { ...c, label: t("editor.net.col.reflectors") } : c));
 	const common = pick("number", "name", "rxHz", "txHz", "power");
 	switch (tab.id) {
 	case "all": return [...pick("number", "name", "mode", "rxHz", "txHz"), ...netOnly];
