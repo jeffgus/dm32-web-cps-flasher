@@ -12,6 +12,10 @@ from pathlib import Path, PurePosixPath
 from zipfile import ZipFile
 import bluetooth_cps
 
+# The DM-36 Bluetooth overlay is donttellmeimcute's, for the DM-36 firmware; this fork's editor (jeffgus/DM32-nxdn-p25,
+# DM-32 only) changes app.js beyond what the overlay patch applies to, so it is off here
+BLUETOOTH = False
+
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = re.compile(r'(<script type="application/json" id="i18n">)(.*?)(</script>)', re.S)
 ENTRY = re.compile(r'(<script type="module" src="(?:\.\./)+)static/(?:cps/[a-f0-9]{64}/)?js/editor/app\.js(?:\?v=[^"]+)?("></script>)')
@@ -28,7 +32,8 @@ def editor_page(path, packaged, digest):
     language = "en" if path.startswith("en/") else "es"
     site_strings = json.loads((ROOT / f"generator/i18n/{language}.json").read_bytes())
     strings["editor.connect.none"] = site_strings["editor.connect.none"]
-    strings.update(bluetooth_cps.strings(language))
+    if BLUETOOTH:
+        strings.update(bluetooth_cps.strings(language))
     # Keep a translation containing '<' inside the JSON script.
     encoded = json.dumps(strings, ensure_ascii=False).replace("<", r"\u003c")
     html = CATALOG.sub(lambda m: m[1] + encoded + m[3], html)
@@ -81,9 +86,10 @@ def install(archive, version, digest):
                 original = z.read(path).decode("utf-8")
                 packaged_pages[path] = original
                 (stage / path).parent.mkdir(parents=True, exist_ok=True)
-                (stage / path).write_text(bluetooth_cps.translated(original, "en" if path.startswith("en/") else "es"), encoding="utf-8")
+                page = bluetooth_cps.translated(original, "en" if path.startswith("en/") else "es") if BLUETOOTH else original
+                (stage / path).write_text(page, encoding="utf-8")
 
-        editor_digest = bluetooth_cps.apply(stage)
+        editor_digest = bluetooth_cps.apply(stage) if BLUETOOTH else bluetooth_cps.module_digest(stage / "static/js")
         pages = {path: editor_page(path, original, editor_digest) for path, original in packaged_pages.items()}
 
         # Run the site's regressions against the exact module bytes going online.
@@ -92,7 +98,8 @@ def install(archive, version, digest):
         shutil.copytree(ROOT / "tests", stage / "tests")
         pin = "optional-read-pin.test.mjs"
         shutil.copy(ROOT / "generator" / pin, stage / "tests" / pin)
-        shutil.copy(ROOT / "generator/bluetooth-cps.test.mjs", stage / "tests/bluetooth-cps.test.mjs")
+        if BLUETOOTH:
+            shutil.copy(ROOT / "generator/bluetooth-cps.test.mjs", stage / "tests/bluetooth-cps.test.mjs")
         subprocess.run(["node", "--test", *sorted((stage / "tests").glob("*.test.mjs"))], cwd=stage, check=True)
 
         dest = ROOT / "static/cps" / editor_digest
@@ -103,7 +110,7 @@ def install(archive, version, digest):
         for previous in dest.parent.iterdir():
             if previous != dest and re.fullmatch("[0-9a-f]{64}", previous.name) and previous.is_dir():
                 shutil.rmtree(previous)
-    state = {"version": version, "digest": digest, "editor_digest": f"sha256:{editor_digest}", "overlays": ["dm36-bluetooth"]}
+    state = {"version": version, "digest": digest, "editor_digest": f"sha256:{editor_digest}", "overlays": ["dm36-bluetooth"] if BLUETOOTH else []}
     (ROOT / "data/cps-release.json").write_text(json.dumps(state, indent=2) + "\n")
 
 
