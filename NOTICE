@@ -24,3 +24,6 @@ Not included
   merges it in the browser.
 
 Baofeng, DVSI and AMBE are trademarks of their respective owners.
+
+static/img/tux.png and static/img/favicon-tux.png: Tux, the Linux penguin, by Larry Ewing
+(lewing@isc.tamu.edu) with The GIMP, used and modified with the credit to both that its author asks for; rendered from the vector drawing in Inkscape's samples (tux.svg, GPL-2.0-or-later).

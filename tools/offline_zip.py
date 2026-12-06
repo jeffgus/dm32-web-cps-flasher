@@ -163,7 +163,7 @@ def page(lang):
     icon = (ROOT / "static/img/icon.svg").read_text(encoding="utf-8")
     icon = "data:image/svg+xml," + quote(icon.strip(), safe="")
     html = re.sub(r'src="[^"]*img/icon\.svg\?v=[^"]*"', f'src="{icon}"', html)
-    for asset, source in (("static/img/lyra.png", "static/img/icon-32.png"),
+    for asset, source in (("static/img/tux.png", "static/img/icon-32.png"),
                           ("static/img/radios/voxel-station.png", "static/img/radios/voxel-station.png")):
         data = base64.b64encode((ROOT / source).read_bytes()).decode("ascii")
         html = re.sub(r'src="[^"]*' + re.escape(asset) + r'(?:\?[^"]*)?"', f'src="data:image/png;base64,{data}"', html)

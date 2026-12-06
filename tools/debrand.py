@@ -43,6 +43,10 @@ NOTICE = {
 	       f'<a href="{FIRMWARE}">{OWNER}/DM32-nxdn-p25</a>, itself derived from '
 	       f'<a href="{UP_FIRMWARE}">{UPSTREAM}/DM32-nxdn-p25</a>.</p>'),
 }
+TUX_CREDIT = {
+	"es": '<li data-fork-notice>Tux, el pingüino de Linux: Larry Ewing (lewing@isc.tamu.edu) y The GIMP; dibujo vectorial de los ejemplos de Inkscape (GPL-2.0-or-later).</li>',
+	"en": '<li data-fork-notice>Tux, the Linux penguin: Larry Ewing (lewing@isc.tamu.edu) and The GIMP; vector drawing from Inkscape\'s samples (GPL-2.0-or-later).</li>',
+}
 CREDIT = {
 	"es": f'<li {NOTICE_MARK}><a href="{SITE_SRC}">{OWNER}/dm32-web-cps-flasher</a> — este fork: redes por canal '
 	      f'(sistemas, prefijos de hotspot) y el firmware de {OWNER}/DM32-nxdn-p25.</li>',
@@ -56,7 +60,10 @@ STUBS = {
 	              "export function supportAfterSuccess() {}\n",
 }
 REMOVED_JS = ("kofi-supporters.js", "visit-counter.js")
-REMOVED_PATHS = ("estadisticas", "tools/kofi", ".github/FUNDING.yml")
+REMOVED_PATHS = ("estadisticas", "tools/kofi", ".github/FUNDING.yml", "static/img/lyra.png", "static/img/favicon-lyra.png")
+# The original author's avatar gives way to Tux (Larry Ewing's Linux penguin, drawn with The GIMP; this drawing is
+# Inkscape's sample tux.svg, GPL-2.0-or-later), in static/img/tux.png and favicon-tux.png
+AVATARS = (("img/favicon-lyra.png", "img/favicon-tux.png"), ("img/lyra.png", "img/tux.png"))
 
 
 def html_pages():
@@ -84,11 +91,13 @@ def clean_page(html, lang):
 	              lambda m: (m[1] or "") + f'<a href="@@UPF@@">{m[2]}</a>', html)
 	html = html.replace(UP_FIRMWARE, FIRMWARE).replace(UP_SITE_SRC, SITE_SRC).replace(UP_SITE_URL, SITE_URL)
 	html = html.replace("@@UPF@@", UP_FIRMWARE)
+	for old, new in AVATARS:
+		html = html.replace(old, new)
 	if True:
 		html, n = re.subn(r'(<div class="wrap footer-row">\s*\n)', lambda m: m[1] + "\t\t" + NOTICE[lang] + "\n", html, count=1)
 		if not n:
 			raise SystemExit("no footer row to put the fork notice in")
-		html = re.sub(r'(<details class="project-credits">.*?<ul>\s*\n)', lambda m: m[1] + "\t\t\t" + CREDIT[lang] + "\n",
+		html = re.sub(r'(<details class="project-credits">.*?<ul>\s*\n)', lambda m: m[1] + "\t\t\t" + CREDIT[lang] + "\n\t\t\t" + TUX_CREDIT[lang] + "\n",
 		              html, count=1, flags=re.S)
 	return html
 
