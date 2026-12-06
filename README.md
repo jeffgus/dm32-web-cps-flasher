@@ -6,7 +6,8 @@
 > [donttellmeimcute/DM32-nxdn-p25](https://github.com/donttellmeimcute/DM32-nxdn-p25)), which adds channel networks:
 > BrandMeister, TGIF and other systems with their talkgroup lists, and hotspot prefixes per channel.
 >
-> Site: <https://jeffgus.github.io/dm32-web-cps-flasher/> (Spanish; English under `/en/`).
+> Site: <https://jeffgus.github.io/dm32-web-cps-flasher/>. English is the default: the Spanish pages send you to
+> the English ones unless you pick Español in the language menu (remembered in this browser).
 >
 > What differs from the original:
 > - The firmware and the matching codeplug editor come from the newest jeffgus/DM32-nxdn-p25 release, experimental

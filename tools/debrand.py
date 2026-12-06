@@ -93,6 +93,24 @@ def clean_page(html, lang):
 	return html
 
 
+def english_first(html, rel, lang):
+	"""English is this site's default: a Spanish page sends the visitor to its English page at once, unless Spanish
+	was picked in the language menu (langhint.js remembers it as rfoundry-lang = es). Search engines get English as
+	x-default."""
+	html = re.sub(r'[ \t]*<script data-fork-lang>.*?</script>\n', "", html)
+	if lang == "es" and rel.name != "404.html" and (ROOT / "en" / rel).exists():
+		target = "../" * (len(rel.parts) - 1) + "en/" + rel.as_posix()
+		script = ('<script data-fork-lang>try{var l=localStorage.getItem("rfoundry-lang")}catch(e){}'
+		          f'if(l!=="es")location.replace("{target}"+location.search+location.hash)</script>\n')
+		html, n = re.subn(r'(<head>\n?(?:<meta charset[^>]*>\n?)?)', lambda m: m[1] + script, html, count=1)
+		if not n:
+			raise SystemExit(f"{rel}: no <head> for the language redirect")
+	# x-default points at the English page
+	html = re.sub(r'(<link rel="alternate" hreflang="x-default" href=")' + re.escape(SITE_URL) + r'(?!en/)',
+	              lambda m: m[1] + SITE_URL + "en/", html)
+	return html
+
+
 def version_tags(html, changed):
 	# A changed module gets a new ?v= so browsers and the service worker fetch it again
 	for name, digest in changed.items():
@@ -133,6 +151,7 @@ def main():
 		lang = "en" if rel.parts[0] == "en" else "es"
 		html = p.read_text(encoding="utf-8")
 		out = version_tags(clean_page(html, lang), changed)
+		out = english_first(out, rel, lang)
 		if out != html:
 			p.write_text(out, encoding="utf-8")
 	site = ROOT / "data/site.json"
