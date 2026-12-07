@@ -78,7 +78,11 @@ jobs:
           cd "$RUNNER_TEMP/fw"
           gh release download "$TAG" --repo jeffgus/DM32-nxdn-p25 \
             --pattern "rfoundry-dm32-*.bin" --pattern "rfoundry-dm32-*.json" --pattern SHA256SUMS --pattern dm32-codeplug-editor.zip
-          sha256sum -c SHA256SUMS
+          # Check only what was downloaded: the release lists other assets too (dm32-pc-tools.zip), and both
+          # firmware files must be listed
+          grep -E ' \*?rfoundry-dm32-[^ ]*\.(bin|json)$' SHA256SUMS > fw.sums
+          [ "$(wc -l < fw.sums)" -ge 2 ] || { echo 'SHA256SUMS lists no firmware image and manifest'; exit 1; }
+          sha256sum -c fw.sums
           cd "$GITHUB_WORKSPACE"
           MANIFEST="$RUNNER_TEMP/fw/rfoundry-dm32-$VERSION.json"
           OLDER=$(python3 - "$MANIFEST" <<'PY'
