@@ -10,7 +10,7 @@ import { newNetwork, NET_MAX } from "./networks.js";
 // network: the definition added when no network has the tag (networks.js fields)
 export const BUNDLED = [
 	{ id: "brandmeister", name: "BrandMeister", tag: "BM", file: "brandmeister-talkgroups.txt", nameCol: 2,
-		network: { name: "BrandMeister", tag: "BM", kind: KINDS.talkgroups, modes: 1, disconnect: 4000, echo: 9990 } },
+		network: { name: "BrandMeister", tag: "BM", kind: KINDS.talkgroups, modes: 1, disconnect: 4000, echo: 9990, echoPrivate: true } },
 	{ id: "tgif", name: "TGIF", tag: "TGIF", file: "TGList_TGIF.txt", nameCol: 1,
 		network: { name: "TGIF", tag: "TGIF", kind: KINDS.talkgroups, modes: 1 } },
 ];
