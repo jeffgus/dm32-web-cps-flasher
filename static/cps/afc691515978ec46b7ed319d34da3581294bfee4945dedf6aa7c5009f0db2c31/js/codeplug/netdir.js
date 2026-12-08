@@ -22,7 +22,38 @@ export const LINE_MAX = 40;
 const PAGE_FILL = 3686;				// a record page is closed at 90 %, as the ID database's
 const ROW = 24;
 const INDEX_ENTRY = 8;
-export const KINDS = { talkgroups: 0, reflectors: 1, modules: 2 };
+export const KINDS = { talkgroups: 0, reflectors: 1, modules: 2, calls: 3 };
+
+// --- The D-STAR call list (net_write.py read_calls; dmr-networks.md 9.4) ---
+// A destination call sign as its eight characters (upper case, spaces after), null when it is none
+export function callField(s) {
+	const v = String(s ?? "").replace(/^[ \t\r\n]+|[ \t\r\n]+$/g, "").toUpperCase();	// (spaces around it are not part of it)
+	return v && v.length <= 8 && /^[A-Z0-9 /]+$/.test(v) ? v.padEnd(8, " ") : null;
+}
+
+// [[number, name bytes, line bytes]] of a call list's text: a line each, the call sign PTT sends to, its name and a
+// group's leave call sign (tab, ';' or ','), numbered in the file's order; the line holds the two call signs. report
+// gains the lines left out (unread) and the zone routing entries ('/', zone)
+export function readCalls(text, { report = newReport() } = {}) {
+	const out = [];
+	for (const raw of lines(text)) {
+		const row = raw.replace(/[\r\n]+$/, "");
+		if (!row.trim() || row.trimStart().startsWith("#")) continue;
+		const sep = row.includes("\t") ? "\t" : row.includes(";") ? ";" : ",";
+		const cols = row.split(sep);
+		const ur = callField(cols[0]);
+		const off = cols.length > 2 && cols[2].trim() ? callField(cols[2]) : " ".repeat(8);
+		if (ur === null || off === null || ["CQCQCQ", "UR", "CALL", "CALLSIGN"].includes(ur.trim())) {	// (or a header)
+			report.unread++;
+			continue;
+		}
+		if (ur.startsWith("/")) report.zone = (report.zone ?? 0) + 1;
+		const nm = cols.length > 1 ? cols[1].replace(/^[ \t\r\n]+|[ \t\r\n]+$/g, "") : "";
+		const name = radioText(nm || ur.trim(), NAME_MAX, report);
+		out.push([out.length + 1, name, ascii(ur + off)]);
+	}
+	return out;
+}
 export const NXDN_ID_TAG = "NXDNID";		// the NXDN ID list's tag (4.1): no network may use it
 export const NXDN_ID_MAX = 65535;
 

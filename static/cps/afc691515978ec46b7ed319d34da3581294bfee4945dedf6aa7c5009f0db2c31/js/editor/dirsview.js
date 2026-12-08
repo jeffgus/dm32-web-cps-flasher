@@ -5,7 +5,7 @@
 // databases tab, the NXDN ID list (4.1) from radioid.net's nxdn.csv. Both live in the model's dirs (netdir.js) and go
 // to the radio with a write; a codeplug file doesn't carry them.
 
-import { readList, readNxdnIds, newReport, withDirectory, findDir, dirsUse, textOf, moduleText, DirError, KINDS, NXDN_ID_TAG, DIR_MAX } from "../codeplug/netdir.js";
+import { readList, readCalls, readNxdnIds, newReport, withDirectory, findDir, dirsUse, textOf, moduleText, DirError, KINDS, NXDN_ID_TAG, DIR_MAX } from "../codeplug/netdir.js";
 import { BUNDLED, bundledText, bundledIndex, bundledRecords, bundledPlan } from "../codeplug/bundled.js";
 import { RadioIdApi, NXDN_CSV } from "../codeplug/sources/radioid.js?v=c16ffd9bbf";
 
@@ -25,7 +25,8 @@ function pickFile(accept, then) {
 
 // A directory's first entries as the radio shows them: "91 Worldwide, 93 North America, …"
 export function preview(d, n = PREVIEW) {
-	const one = ([num, name]) => {
+	const one = ([num, name, line]) => {
+		if (d.kind === KINDS.calls) return `${textOf(name)} (${textOf(line ?? []).slice(0, 8).trim()})`;
 		const label = d.kind === KINDS.modules ? moduleText(num) || String(num) : String(num);
 		const text = textOf(name);
 		return text === label ? label : `${label} ${text}`;
@@ -33,11 +34,21 @@ export function preview(d, n = PREVIEW) {
 	return d.records.slice(0, n).map(one).join(", ") + (d.records.length > n ? ", …" : "");
 }
 
+// A D-STAR call list's entries that route to a whole repeater ('/' and its call sign): allowed, but discouraged
+export function zoneCount(d) {
+	return d?.kind === KINDS.calls ? d.records.filter(([, , line]) => line?.[0] === 0x2F).length : 0;
+}
+function zoneNote(t, h, d) {
+	const n = zoneCount(d);
+	return n ? h("p", { class: "notice warn small" }, t("editor.dirs.warn_zone", { n })) : null;
+}
+
 // The warnings of a list's report, worded
 function warnings(t, r) {
 	return [
 		r.skipped && t("editor.dirs.warn_skipped", { n: r.skipped }),
 		r.unread && t("editor.dirs.warn_unread", { n: r.unread }),
+		r.zone && t("editor.dirs.warn_zone", { n: r.zone }),
 		r.cut && t("editor.dirs.warn_cut", { n: r.cut }),
 		r.replaced && t("editor.dirs.warn_replaced", { n: r.replaced }),
 	].filter(Boolean);
@@ -90,7 +101,7 @@ export function directoriesPanel(api) {
 			h("td", {}, u.unused ? h("span", { class: "muted" }, t("editor.dirs.unused")) : u.names.join(", ")),
 			h("td", {}, t(`editor.net.kind.${KIND_NAMES[d?.kind ?? u.kind] ?? "talkgroups"}`)),
 			h("td", { class: "num" }, d ? String(d.records.length) : h("span", { class: "muted" }, t("editor.dirs.empty"))),
-			h("td", { class: "small" }, d ? preview(d) : ""),
+			h("td", { class: "small" }, d ? preview(d) : "", zoneNote(t, h, d)),
 			h("td", {},
 				u.unused ? null : button(t("editor.dirs.import"), () => importList(api, tag, u.kind), { quiet: true }),
 				d ? button(t("editor.dirs.remove"), () => apply(api, t("editor.dirs.undo_remove"), tag, null), { quiet: true, danger: true }) : null));
@@ -111,7 +122,7 @@ export function directoriesPanel(api) {
 export function importList(api, tag, kind) {
 	pickFile(".txt,.csv,.tsv,*", (fileName, text) => {
 		const report = newReport();
-		const records = readList(text, { modules: kind === KINDS.modules, report });
+		const records = kind === KINDS.calls ? readCalls(text, { report }) : readList(text, { modules: kind === KINDS.modules, report });
 		listDialog(api, tag, kind, fileName, records, report);
 	});
 }
@@ -138,7 +149,7 @@ function listDialog(api, tag, kind, fileName, records, report, { lead = null, on
 		dialog(t("editor.dirs.import_title", { tag }), body.filter(Boolean), t("editor.net.import"), (close) => {
 			close();
 			if (onTake) onTake(records);
-			else apply(api, t("editor.dirs.undo_import"), tag, { kind, strings: 1, records });
+			else apply(api, t("editor.dirs.undo_import"), tag, { kind, strings: kind === KINDS.calls ? 2 : 1, records });
 		});
 	}
 }
@@ -155,13 +166,13 @@ async function loadBundled(api, item) {
 		return say(t("editor.dirs.bundled_failed", { name: item.name, error: e.message }), "bad");
 	}
 	const { records, report } = bundledRecords(item, text);
-	const info = index[item.id] ?? {};
+	const info = index[item.id] ?? item.about ?? {};
 	const lead = [t("editor.dirs.bundled_about", { name: item.name, updated: info.updated ?? "?", source: info.source ?? "" }),
 		plan.add ? t("editor.dirs.bundled_adds", { name: item.network.name, tag: item.tag }) : t("editor.dirs.bundled_into", { name: plan.network.name, tag: item.tag })].join(" ");
 	listDialog(api, item.tag, item.network.kind, item.file, records, report, { lead, onTake: (recs) => {
 		let next;
 		try {
-			next = withDirectory(m.dirs, item.tag, { kind: item.network.kind, strings: 1, records: recs });
+			next = withDirectory(m.dirs, item.tag, { kind: item.network.kind, strings: item.calls ? 2 : 1, records: recs });
 		} catch (e) {
 			if (!(e instanceof DirError)) throw e;
 			return say(dirError(t, e), "bad");

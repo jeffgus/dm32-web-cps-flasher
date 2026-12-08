@@ -4,7 +4,7 @@
 // tools/package_cps.py and refreshed there by a monthly job): one click puts a network's list in place, adding the
 // network's definition when the codeplug has none (as docs/channel-networks.md's example defines it).
 
-import { readList, newReport, KINDS } from "./netdir.js";
+import { readList, readCalls, newReport, KINDS } from "./netdir.js";
 import { newNetwork, NET_MAX } from "./networks.js";
 
 // network: the definition added when no network has the tag (networks.js fields)
@@ -13,6 +13,11 @@ export const BUNDLED = [
 		network: { name: "BrandMeister", tag: "BM", kind: KINDS.talkgroups, modes: 1, disconnect: 4000, echo: 9990, echoPrivate: true } },
 	{ id: "tgif", name: "TGIF", tag: "TGIF", file: "TGList_TGIF.txt", nameCol: 1,
 		network: { name: "TGIF", tag: "TGIF", kind: KINDS.talkgroups, modes: 1 } },
+	// QuadNet's Smart Groups, a starter D-STAR call list (subscribe call sign; name; leave call sign), from openquad.net's
+	// list of 2026-12-08: groups come and go, so the about line says when (about: in place of lists.json's entry)
+	{ id: "quadnet", name: "QuadNet Smart Groups", tag: "DSCALL", file: "dstar-calls-quadnet.txt", calls: true,
+		about: { updated: "2026-12-08", source: "openquad.net" },
+		network: { name: "D-STAR calls", tag: "DSCALL", kind: KINDS.calls, modes: 8 } },
 ];
 
 // The list file's text and the lists' index ({id: {updated, count, source}}); fetchImpl for tests
@@ -33,7 +38,7 @@ export async function bundledIndex(fetchImpl = (u) => fetch(u)) {
 // A list's records, as net_write.py reads it with the definition's columns
 export function bundledRecords(item, text) {
 	const report = newReport();
-	return { records: readList(text, { nameCol: item.nameCol, report }), report };
+	return { records: item.calls ? readCalls(text, { report }) : readList(text, { nameCol: item.nameCol, report }), report };
 }
 
 // What loading item does to model m: the network that gets the list (an existing one with the tag, else a new one), and

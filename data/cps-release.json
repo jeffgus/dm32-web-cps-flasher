@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.08-f25ac1c1",
-  "digest": "sha256:b2dd3abac145da39cb84070ec7dc183e684c0ae71d3655f8a1e495d817a50950",
-  "editor_digest": "sha256:232219656c38351a26b7694f91af2bb2ebf6bab5aa010613027ed59bf292778b",
+  "version": "2026.12.08-2e382501",
+  "digest": "sha256:fb2e047c33ca158266a2d2886c73f9db6bd7946d48bfcc635a42f28071887fa9",
+  "editor_digest": "sha256:afc691515978ec46b7ed319d34da3581294bfee4945dedf6aa7c5009f0db2c31",
   "overlays": []
 }

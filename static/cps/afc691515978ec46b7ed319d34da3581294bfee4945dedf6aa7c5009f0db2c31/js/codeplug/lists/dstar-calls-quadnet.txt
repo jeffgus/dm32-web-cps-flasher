@@ -1,0 +1,11 @@
+# QuadNet Smart Groups: a starter D-STAR call list (call sign PTT sends to; name; call sign that leaves the group).
+# From the group list on openquad.net (https://www.openquad.net/starnet.php), read 2026-12-08. Groups come and go:
+# check the list there. Talking to a group joins it; its traffic then follows you until you leave or time out.
+DSTAR1;QuadNet Array;DSTAR1 T
+QNET20 C;QuadNet Tech Chat;QNET20 Z
+PISTAR;Pi-Star Multi-Link;PISTAR T
+HTSPOT;Hot-Spot Talk Group;HTSPOT T
+QK4NWS;K4NWS Alabama;QK4NWS T
+CTDSTR C;Connecticut Talk Grp;CTDSTR T
+DELINK;Delaware Talk Group;DELINK T
+NYCQNS T;NYC and Metro Area;NYCQNS X

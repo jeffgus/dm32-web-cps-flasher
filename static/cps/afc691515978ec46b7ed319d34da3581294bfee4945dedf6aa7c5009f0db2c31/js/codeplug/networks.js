@@ -24,7 +24,7 @@ export const NAME_MAX = 16;
 export const TAG_MAX = 8;
 export const ID_MAX = 16776415;	// the largest DMR ID the radio sends (CODEPLUG_DMR_ID_MAX)
 export const NUM_MAX = 0xFFFFFF;	// a 3-byte number
-export const KINDS = ["talkgroups", "reflectors", "modules"];
+export const KINDS = ["talkgroups", "reflectors", "modules", "calls"];
 export const MODES = { dmr: 1, p25: 2, nxdn: 4, dstar: 8 };	// bits 4-7 of octet 31
 export const DEFAULT_WIDTH = 6;
 // A directory tag as net_write.py's tag_bytes takes it: 1 to 8 ASCII characters, no space, no lower case
@@ -238,7 +238,7 @@ export function sends(c) {
 // Whether a network fits a channel (10, Fits): D-STAR channels take kind 2 only, DMR, P25 and NXDN every other kind,
 // a dialed one DMR only; a network that names its modes only those. mode: "dmr", "p25", "nxdn" or "dstar"
 export function fits(net, mode) {
-	if (!MODES[mode]) return false;
+	if (!MODES[mode] || net.kind === 3) return false;	// (3: the D-STAR call list, every D-STAR channel's, bound to none)
 	if (net.modes && !(net.modes & MODES[mode])) return false;
 	if (mode === "dstar") return net.kind === 2;
 	if (net.kind === 2) return false;
