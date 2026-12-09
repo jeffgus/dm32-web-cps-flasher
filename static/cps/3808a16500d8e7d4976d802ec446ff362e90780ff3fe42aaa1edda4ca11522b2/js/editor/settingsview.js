@@ -10,6 +10,7 @@ import { KEYS, FIELD_RECORDS, RAW_KEYS, keyValid } from "../codeplug/kv.js?v=0b0
 import { DM32_KEYS, KEY_FNS, keyFnAllowed, defaultMeaning } from "../codeplug/quickkeys.js";
 import { dstarMessageOk, DSTAR_MESSAGE_CHARS } from "../codeplug/mode_dstar.js";
 import { parseAreaKey } from "./views.js?v=023abcf07e";
+import { aprsSymbolPicker } from "./aprspicker.js";
 
 // The sub-tabs in order, each a list of sections: a heading and its rows. A row is a setting's name (a KEYS,
 // FIELD_RECORDS or RAW_KEYS row) or "@part", a part the page draws (app.js settingsTab)
@@ -283,15 +284,17 @@ function recordControl(ctx, name, row, value) {
 		const dest = num("dest", v.dest, 9), dist = num("dist", v.distance, 6), afsk = num("afsk", v.afsk, 4);
 		const delay = num("delay", v.txDelay * 10, 5);
 		const table = chr("tab", v.symTable || 47), code = chr("code", v.symCode || 62);
+		const picker = aprsSymbolPicker(ctx, id, table, code);
 		const amb = selectOf(h, `${id}-amb`, [0, 1, 2, 3, 4].map((n) => [n, sub(`amb.o${n}`)]), v.ambiguity);
 		const alt = h("input", { type: "text", id: `${id}-alt`, value: v.altitude === -32768 ? "" : String(v.altitude), size: 7, inputmode: "numeric", placeholder: sub("alt_none"), spellcheck: "false" });
 		const freq = h("input", { type: "text", id: `${id}-freq`, value: v.freq ? (v.freq / 1e6).toFixed(5).replace(/\.?0+$/, "") : "", size: 10, inputmode: "decimal", spellcheck: "false" });
 		const box = h("span", { class: "set-fields set-aprs" }, ...bits.map((b) => b[1]),
-			lab(dest.id, sub("dest")), dest, lab(dist.id, sub("distance")), dist, lab(table.id, sub("symbol")), table, code,
+			lab(dest.id, sub("dest")), dest, lab(dist.id, sub("distance")), dist, lab(picker.inputs[0].id, sub("symbol")), picker.el,
+			h("span", { class: "aprs-codes", title: t("editor.aprs.table_code.help") }, lab(table.id, t("editor.aprs.table_code")), table, code),
 			lab(afsk.id, sub("afsk")), afsk, lab(delay.id, sub("delay")), delay, lab(amb.id, sub("ambiguity")), amb,
 			lab(alt.id, sub("alt")), alt, lab(freq.id, sub("freq")), freq);
 		const int = (el, lo, hi) => { const n = Number(el.value.trim() || 0); return Number.isInteger(n) && n >= lo && n <= hi ? n : NaN; };
-		return control(id, box, [...bits.map((b) => b[0]), dest, dist, table, code, afsk, delay, amb, alt, freq], () => {
+		return control(id, box, [...bits.map((b) => b[0]), dest, dist, table, code, ...picker.inputs, afsk, delay, amb, alt, freq], () => {
 			const r = {
 				flags: bits.reduce((f, [b], i) => f | (b.checked ? 1 << i : 0), 0),
 				dest: int(dest, 0, row.fields[1].max), distance: int(dist, 0, 0xFFFF),
