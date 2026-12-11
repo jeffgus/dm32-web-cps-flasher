@@ -2,18 +2,18 @@
   "format": "rfoundry-release/1",
   "board": "mduv380",
   "board_name": "TYT MD-UV380",
-  "version": "uv390-123a9fa6",
-  "git": "123a9fa6",
-  "git_full": "123a9fa66db47ce3be42d5e0260ae29978f9279c",
+  "version": "uv390-72e43149",
+  "git": "72e43149",
+  "git_full": "72e431493324bb3cc9d447de6eabeb7e5095b75e",
   "image": {
-    "file": "rfoundry-mduv380-uv390-123a9fa6.bin",
-    "size": 694660,
-    "sha256": "9508f66f1b6eabec02b2a0866becca9898be41a6d1d1ec2a43f87a243c11a979"
+    "file": "rfoundry-mduv380-10w-uv390-72e43149.bin",
+    "size": 694844,
+    "sha256": "c46e10b3b4f55cf8cbdefb2b3884b014daab3e255c955f637de9cb3deae7e8ad"
   },
   "ranges": [
     {
       "addr": "0x0800C000",
-      "size": 694660
+      "size": 694844
     }
   ],
   "sectors": [
@@ -316,8 +316,8 @@
   "toolchain": "arm-none-eabi-gcc (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623",
   "variant": "full",
   "off": "USB_SERIAL_REQUEST,TONE_SCAN,VOICE_CAPTURE,DMR_REPLAY,DMR_IP_GATEWAY,NET_TCP,NET_KISS,NET_HTTP,NET_HTTP_GZIP,NET_WEBCTL,NET_RIGCTL,NET_APRSIS,NET_USRP,MDNS,TFTP,TFTP_IDDB,DMR_CONTROL_STATION,SNMP,SFR,SFR_DUALPATH_RX,SFR_CWID,USB_NETWORK,NET_PPP,HOTSPOT_SPLIT,BACKLIGHT_TEST,FONT_AA,LANG_IT,LANG_FR,LANG_DEFAULT_ES,LANG_DEFAULT_IT,LANG_DEFAULT_FR,STARTUP_PIN,DIGITAL_RX_TRIM,AUDIO_PROBE,SPLASH_IMAGE,APRS_IGATE,P25_DES,NXDN_SCRAMBLER,AIR_RAW,UI_KAWAII,M17_HIFI_DEC,RSSI_GRAPH,SATELLITE_TLE",
-  "git_time": 1797020014,
+  "git_time": 1797026930,
   "build_options": {
-    "POWER": "5w"
+    "POWER": "10w"
   }
 }
