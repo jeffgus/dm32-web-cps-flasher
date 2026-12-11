@@ -42,7 +42,7 @@ export const SETTINGS_TABS = [
 	{ id: "privacy", sections: [["privacy", "defaultPrivacy"], ["keyring", "@keyring"]] },
 	{ id: "location", sections: [
 		["position", "gps", "positionFormat", "positionSource", "fixedPosition", "positionInCalls", "answerLocation", "@dstarMessage"],
-		["aprs", "aprsBeacons", "aprsFrequency", "aprsPower", "aprsInterval", "aprsSmartBeaconing", "aprsSendVia", "aprsKiss", "aprsMore"]] },
+		["aprs", "aprsBeacons", "aprsFrequency", "aprsPower", "aprsInterval", "aprsSmartBeaconing", "aprsSmart", "aprsSendVia", "aprsKiss", "aprsMore"]] },
 	{ id: "data", sections: [["services", "answerRadioCheck", "answerCallAlert", "messageFormat"], ["servers", "arsServer", "ipGateway"]] },
 	{ id: "power", sections: [["power", "batterySaver", "batterySaverIdle", "autoPowerOff", "lowBatteryWarning", "batteryOff"]] },
 	{ id: "roaming", sections: [
@@ -75,7 +75,7 @@ export const SETTING_FEATURE = {
 	vfoStep: "VFO", broadcastStep: "BCAST_FM", zoneDwell: "SCAN", resumeAfterCall: "SCAN", scanResume: "SCAN", scanHold: "SCAN",
 	scanLimits: "SCAN", vfoScanDwell: "SCAN", scanPriority: "SCAN", defaultPrivacy: "DMR_PRIVACY", gps: "GPS", positionFormat: "GPS",
 	answerLocation: "DMR_LRRP", aprsBeacons: "APRS", aprsFrequency: "APRS", aprsPower: "APRS", aprsInterval: "APRS",
-	aprsSmartBeaconing: "APRS", aprsSendVia: "APRS", aprsKiss: "APRS", aprsMore: "APRS", messageFormat: "DMR_SMS",
+	aprsSmartBeaconing: "APRS", aprsSmart: "APRS", aprsSendVia: "APRS", aprsKiss: "APRS", aprsMore: "APRS", messageFormat: "DMR_SMS",
 	arsServer: "DMR_ARS", ipGateway: "DMR_IP_GATEWAY", batterySaver: "BATTERY_SAVE", batterySaverIdle: "BATTERY_SAVE",
 	roamSurvey: "DMR_ROAMING", roamBeaconInterval: "DMR_ROAMING", roamBeaconLength: "DMR_ROAMING", roamProbe: "DMR_ROAMING",
 	roamRssi: "DMR_ROAMING", roamHysteresis: "DMR_ROAMING", roamCheck: "DMR_ROAMING", rptBeacon: "DMR_ROAMING",
@@ -221,6 +221,9 @@ function keyControl(ctx, name, row, value) {
 	return control(id, input, [input], () => check(Number(input.value)));
 }
 
+// SmartBeaconing's starting values when the codeplug has no 0xD970: Kenwood's (TM-D710, TH-D72), as the firmware's
+const SMART_DEFAULTS = { lowMph: 5, highMph: 70, slowS: 1800, fastS: 120, turnDeg: 28, slope10DegMph: 26, turnS: 30 };
+
 const hex = (b) => [...b].map((x) => x.toString(16).padStart(2, "0").toUpperCase()).join(" ");
 
 // A field record's control
@@ -305,6 +308,37 @@ function recordControl(ctx, name, row, value) {
 			};
 			const bad = Object.entries(r).find(([k, x]) => !Number.isInteger(x) || x < row.fields.find((f) => f.name === k).min || x > row.fields.find((f) => f.name === k).max);
 			return bad ? { error: t("editor.set.aprsMore.err") } : { value: r };
+		});
+	}
+	case "aprsSmart": {
+		// Kenwood's units throughout: whole mph (the km/h beside it is only shown), minutes for the slow rate, seconds
+		const kmh = (mph) => t("editor.set.aprsSmart.kmh", { n: Math.round(mph * 1.609344) });
+		const sb = value ?? SMART_DEFAULTS;
+		const num = (key, val, size) => h("input", { type: "text", id: `${id}-${key}`, value: String(val), size, inputmode: "numeric", spellcheck: "false" });
+		const low = num("low", sb.lowMph, 3), high = num("high", sb.highMph, 3);
+		const slow = num("slow", +(sb.slowS / 60).toFixed(2), 5), fast = num("fast", sb.fastS, 4);
+		const angle = num("angle", sb.turnDeg, 3), slope = num("slope", sb.slope10DegMph, 4), turn = num("turn", sb.turnS, 4);
+		const lowKmh = h("output", { for: low.id, class: "small muted" }, kmh(sb.lowMph));
+		const highKmh = h("output", { for: high.id, class: "small muted" }, kmh(sb.highMph));
+		for (const [box, out] of [[low, lowKmh], [high, highKmh]]) {
+			box.addEventListener("input", () => {
+				const n = Number(box.value.trim());
+				out.textContent = Number.isFinite(n) && n > 0 ? kmh(n) : "";
+			});
+		}
+		const box = h("span", { class: "set-fields set-aprs" },
+			lab(low.id, sub("low")), low, lowKmh, lab(high.id, sub("high")), high, highKmh,
+			lab(slow.id, sub("slow")), slow, lab(fast.id, sub("fast")), fast,
+			lab(angle.id, sub("angle")), angle, lab(slope.id, sub("slope")), slope, lab(turn.id, sub("turn")), turn);
+		const int = (el) => { const n = Number(el.value.trim()); return el.value.trim() && Number.isInteger(n) ? n : NaN; };
+		return control(id, box, [low, high, slow, fast, angle, slope, turn], () => {
+			const minutes = Number(slow.value.trim());
+			const r = {
+				lowMph: int(low), highMph: int(high), slowS: slow.value.trim() && Number.isFinite(minutes) ? Math.round(minutes * 60) : NaN,
+				fastS: int(fast), turnDeg: int(angle), slope10DegMph: int(slope), turnS: int(turn),
+			};
+			const bad = Object.entries(r).find(([k, x]) => !Number.isInteger(x) || x < row.fields.find((f) => f.name === k).min || x > row.fields.find((f) => f.name === k).max);
+			return bad ? { error: t("editor.set.aprsSmart.err") } : whole({ value: r });
 		});
 	}
 	case "crashReport": {

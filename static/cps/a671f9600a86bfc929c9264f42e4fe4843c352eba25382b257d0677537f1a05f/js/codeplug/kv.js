@@ -188,6 +188,17 @@ export const FIELD_RECORDS = [
 		{ name: "ambiguity", offset: 11, size: 1, min: 0, max: 4 },
 		{ name: "altitude", offset: 12, size: 2, signed: true, min: -32768, max: 32767 },
 		{ name: "freq", offset: 14, size: 4, min: 0, max: 0xFFFFFFFF }] },
+	// SmartBeaconing in Kenwood's units (settings-keys.md 0xD970): speeds in mph, the turn slope in 10 degree x mph, times
+	// in seconds; taken only whole, the high speed above the low
+	{ name: "aprsSmart", key: 0xD970, size: 8, fields: [
+		{ name: "lowMph", offset: 0, size: 1, min: 1, max: 30 },
+		{ name: "highMph", offset: 1, size: 1, min: 2, max: 90 },
+		{ name: "slowS", offset: 2, size: 2, min: 60, max: 6000 },
+		{ name: "fastS", offset: 4, size: 1, min: 10, max: 180 },
+		{ name: "turnDeg", offset: 5, size: 1, min: 5, max: 90 },
+		{ name: "slope10DegMph", offset: 6, size: 1, min: 1, max: 255 },
+		{ name: "turnS", offset: 7, size: 1, min: 5, max: 180 }],
+	check: (r) => r.highMph > r.lowMph },
 	// contact: a contact's number, 0 none
 	{ name: "crashReport", key: 0xD9D0, size: 3, fields: [
 		{ name: "mode", offset: 0, size: 1, min: 0, max: 2 },
