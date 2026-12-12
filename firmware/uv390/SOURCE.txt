@@ -1,2 +1,2 @@
 Corresponding source
-https://github.com/donttellmeimcute/MD-UV390-firmware/tree/72e431493324bb3cc9d447de6eabeb7e5095b75e
+https://github.com/donttellmeimcute/MD-UV390-firmware/tree/e92ac8422c4b79da7e606388767d4409eceff63a

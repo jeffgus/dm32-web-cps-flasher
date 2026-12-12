@@ -1,2 +1,2 @@
 Corresponding source
-https://github.com/donttellmeimcute/DM36-firmware/tree/fdf96cc07ac665475d99c53b43b83fa6c0a04267
+https://github.com/donttellmeimcute/DM36-firmware/tree/597528b7638b0b379e45bb8b74bb71632f32d2da
