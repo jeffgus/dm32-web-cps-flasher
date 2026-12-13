@@ -2,18 +2,18 @@
   "format": "rfoundry-release/1",
   "board": "dm36",
   "board_name": "Baofeng DM-36",
-  "version": "bringup-8754d361",
-  "git": "8754d361",
-  "git_full": "8754d361b6d7eeeed4985d43cfa6f447b6ed1b11",
+  "version": "bringup-659c77bf",
+  "git": "659c77bf",
+  "git_full": "659c77bf8d1c9af8ff3c097bbc671b7cd5e6264a",
   "image": {
-    "file": "rfoundry-dm36-bringup-8754d361.bin",
-    "size": 892916,
-    "sha256": "fded67c5e5ee7451edfafc17aeb88b70f81a02ae77e549d7032012ee75a4f643"
+    "file": "rfoundry-dm36-bringup-659c77bf.bin",
+    "size": 892908,
+    "sha256": "31c974b9082df110108fd07c2e41da1b1b6c6892ee16aa2eaf1b95aed7103209"
   },
   "ranges": [
     {
       "addr": "0x0300C000",
-      "size": 892916
+      "size": 892908
     }
   ],
   "sectors": [
@@ -37,5 +37,5 @@
   "toolchain": "csky-elf-gcc (GCC) 14.2.0",
   "variant": "full",
   "off": "USB_SERIAL_REQUEST,VOICE_CAPTURE,ZONE_SHARE,NET_HTTP,NET_HTTP_GZIP,NET_WEBCTL,NET_RIGCTL,NET_APRSIS,SNMP,SFR,SFR_DUALPATH_RX,SFR_CWID,HOTSPOT_SPLIT,DIAG,BACKLIGHT_TEST,LANG_IT,LANG_FR,LANG_ZH,LANG_DEFAULT_ES,LANG_DEFAULT_IT,LANG_DEFAULT_FR,LANG_DEFAULT_ZH,GPS_UTM,AIR_RAW,SATELLITE_TLE",
-  "git_time": 1797133369
+  "git_time": 1797181826
 }
