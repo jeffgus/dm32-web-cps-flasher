@@ -99,6 +99,8 @@ const pyLstrip = (s) => {
 	return s.slice(a);
 };
 const isDigits = (s) => /^[0-9]+$/.test(s);
+// Python's str.isdigit() of one character: decimal digits of any script, and superscripts and other digit signs
+const pyIsDigit = (c) => c !== undefined && /[\p{Nd}\u00B2\u00B3\u00B9\u2070\u2074-\u2079\u2080-\u2089\u2460-\u2468\u2474-\u247C\u2488-\u2490\u24EA\u24F5-\u24FD\u24FF\u2776-\u277E\u2780-\u2788\u278A-\u2792\u1369-\u1371\u19DA\u{10A40}-\u{10A43}\u{1F100}-\u{1F10A}]/u.test(c);
 
 // s in the radio's text bytes (one a character: ASCII and Latin-1 0xA0-0xFF), at most limit. A character Latin-1 has
 // is kept, another is folded to its plain form, or to a space when it has none; spaces are collapsed. report counts the
@@ -144,8 +146,32 @@ export const textOf = (b) => String.fromCharCode(...b);
 const ascii = (s) => Uint8Array.from([...s].map((c) => c.charCodeAt(0)));
 const sameBytes = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
 
+// A list's report: counts for the warnings, and log, every line left out or changed as {line, code, params} in
+// net_write.py's codes (log_line): heading, not_entry, sep, range, dup, split, replaced, cut
 export function newReport() {
-	return { replaced: 0, cut: 0, skipped: 0, unread: 0 };
+	return { replaced: 0, cut: 0, skipped: 0, unread: 0, dup: 0, split: 0, log: [] };
+}
+
+const SEP_NAMES = { ";": "';'", ",": "','", "\t": "a tab" };
+
+function logLine(report, line, code, params = {}) {
+	report.log?.push({ line, code, params });
+}
+
+// radioText(), with a log entry when s is changed (characters the radio can't show) or cut (net_write.py logged_text)
+function loggedText(s, limit, report, line, what = "name") {
+	const r = report.replaced, c = report.cut;
+	const b = radioText(s, limit, report);
+	if (report.replaced > r) logLine(report, line, "replaced", { what, text: s, stored: textOf(b) });
+	if (report.cut > c) logLine(report, line, "cut", { what, text: s, stored: textOf(b), limit });
+	return b;
+}
+
+// A line whose first column is no entry's: a heading or a line left out. When the second column is a number, the log
+// says the number belongs first (net_write.py not_entry)
+function notEntry(report, line, cols, modules, heading) {
+	const second = !modules && cols.length > 1 && isDigits(cols[1]) ? cols[1] : "";
+	logLine(report, line, heading ? "heading" : "not_entry", { first: cols[0], second, modules });
 }
 
 // --- D-STAR modules (net_write.py module_number, module_text) ---
@@ -210,9 +236,10 @@ function splitMax(s, sep, max) {
 // column is a D-STAR reflector and module. report (newReport()) gains the names replaced or cut, the lines left out
 // for another separator than the file's (skipped) and the lines that begin as data but can't be read (unread)
 export function readList(text, { nameCol = 1, lineCol = null, stripPrefix = null, width = 6, modules = false, report = newReport() } = {}) {
-	const out = new Map();
-	let fileSep = null;
+	const out = new Map(), firstLine = new Map();
+	let fileSep = null, seenData = false, heading = false, n = 0;
 	for (const raw of lines(text)) {
+		n++;
 		const row = pyStrip(raw);
 		if (!row || row.startsWith("#")) continue;
 		const sep = fileSep || listSep(row);
@@ -221,10 +248,19 @@ export function readList(text, { nameCol = 1, lineCol = null, stripPrefix = null
 		if (modules) num = moduleNumber(cols[0]);
 		else num = isDigits(cols[0]) ? Number(cols[0]) : null;
 		if (num === null) {
-			if (fileSep !== null && looksLikeData(row, modules)) report.skipped++;
-			else if (startsLikeData(row, modules)) report.unread++;
+			if (fileSep !== null && looksLikeData(row, modules)) {
+				report.skipped++;
+				logLine(report, n, "sep", { sep: SEP_NAMES[listSep(row)], file_sep: SEP_NAMES[fileSep] });
+			} else if (!seenData && !heading && !startsLikeData(row, modules)) {
+				heading = true;
+				notEntry(report, n, cols, modules, true);
+			} else {
+				report.unread++;
+				notEntry(report, n, cols, modules, false);
+			}
 			continue;
 		}
+		seenData = true;
 		if (/[\t;,]/.test(row)) fileSep = sep;
 		if (stripPrefix !== null) {
 			if (Math.floor(num / 10 ** width) !== stripPrefix) continue;
@@ -232,18 +268,28 @@ export function readList(text, { nameCol = 1, lineCol = null, stripPrefix = null
 		}
 		if (!(num > 0 && num <= 0xFFFFFF)) {
 			report.unread++;
+			logLine(report, n, "range", { number: cols[0], max: 0xFFFFFF });
 			continue;
 		}
-		if (out.has(num)) continue;
+		if (out.has(num)) {
+			report.dup++;
+			logLine(report, n, "dup", { number: num, first_line: firstLine.get(num) });
+			continue;
+		}
+		firstLine.set(num, n);
+		if (sep === "," && lineCol !== null && cols.length > Math.max(nameCol, lineCol) + 1) {
+			report.split++;
+			logLine(report, n, "split");
+		}
 		let name;
 		if (sep === "," && lineCol === null) {
 			const parts = splitMax(row, sep, nameCol);
 			name = parts.length > nameCol ? parts[nameCol] : "";
 		} else name = cols.length > nameCol ? cols[nameCol] : "";
 		const line = lineCol !== null && cols.length > lineCol ? cols[lineCol] : "";
-		let nb = radioText(name, NAME_MAX, report);
+		let nb = loggedText(name, NAME_MAX, report, n);
 		if (!nb.length) nb = ascii(modules ? moduleText(num) : String(num));
-		const lb = radioText(line, LINE_MAX, report);
+		const lb = loggedText(line, LINE_MAX, report, n, "line");
 		out.set(num, [num, nb, sameBytes(lb, nb) ? new Uint8Array(0) : lb]);
 	}
 	return [...out.keys()].sort((a, b) => a - b).map((k) => out.get(k));
@@ -256,7 +302,7 @@ export function readList(text, { nameCol = 1, lineCol = null, stripPrefix = null
 export function csvRows(text) {
 	const s = String(text);
 	const rows = [];
-	let row = [], field = "", state = "start", i = 0;
+	let row = [], field = "", state = "start", i = 0, line = 1;
 	const endField = () => {
 		row.push(field);
 		field = "";
@@ -270,12 +316,16 @@ export function csvRows(text) {
 				continue;
 			}
 			if (c === '"') state = "after";
-			else field += c;
+			else {
+				field += c;
+				if (c === "\n" || (c === "\r" && s[i + 1] !== "\n")) line++;
+			}
 			i++;
 			continue;
 		}
 		if (c === "\r" || c === "\n") {
 			if (state !== "start" || row.length) endField();
+			Object.defineProperty(row, "line", { value: line++ });	// (not enumerable: rows stay plain arrays)
 			rows.push(row);
 			row = [];
 			state = "start";
@@ -294,6 +344,7 @@ export function csvRows(text) {
 	}
 	if (state !== "start") {
 		endField();
+		Object.defineProperty(row, "line", { value: line });
 		rows.push(row);
 	}
 	return rows;
@@ -303,22 +354,36 @@ export function csvRows(text) {
 // name is the call sign and first name. IDs past 65535, and lines that begin as an ID but aren't one, are counted in
 // report.unread, never kept; the first line of an ID is kept
 export function readNxdnIds(text, { report = newReport() } = {}) {
-	const out = new Map();
-	for (const row of csvRows(String(text).replace(/^﻿/, ""))) {
+	const out = new Map(), firstLine = new Map();
+	let heading = false;
+	for (const row of csvRows(String(text).replace(/^\uFEFF/, ""))) {
+		const n = row.line;
 		if (!row.length || !pyStrip(row[0]) || pyLstrip(row[0]).startsWith("#")) continue;
 		const first = pyStrip(row[0]);
 		if (!isDigits(first)) {
-			if (/^[0-9]/.test(first)) report.unread++;
-			continue;		// the header line
+			if (!out.size && !heading && !pyIsDigit(first[0])) {
+				heading = true;		// the header line
+				logLine(report, n, "heading", { first, second: "", modules: false });
+			} else {
+				report.unread++;
+				logLine(report, n, "not_entry", { first, second: "", modules: false });
+			}
+			continue;
 		}
 		const num = Number(first);
 		if (!(num > 0 && num <= NXDN_ID_MAX)) {
 			report.unread++;
+			logLine(report, n, "range", { number: first, max: NXDN_ID_MAX });
 			continue;
 		}
-		if (out.has(num)) continue;
+		if (out.has(num)) {
+			report.dup++;
+			logLine(report, n, "dup", { number: num, first_line: firstLine.get(num) });
+			continue;
+		}
+		firstLine.set(num, n);
 		const words = row.slice(1, 3).map((c) => pyStrip(c)).filter(Boolean);
-		let name = radioText(words.join(" "), NAME_MAX, report);
+		let name = loggedText(words.join(" "), NAME_MAX, report, n);
 		if (!name.length) name = ascii(String(num));
 		out.set(num, [num, name, new Uint8Array(0)]);
 	}

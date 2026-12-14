@@ -49,9 +49,50 @@ function warnings(t, r) {
 		r.skipped && t("editor.dirs.warn_skipped", { n: r.skipped }),
 		r.unread && t("editor.dirs.warn_unread", { n: r.unread }),
 		r.zone && t("editor.dirs.warn_zone", { n: r.zone }),
+		r.dup && t("editor.dirs.warn_dup", { n: r.dup }),
 		r.cut && t("editor.dirs.warn_cut", { n: r.cut }),
 		r.replaced && t("editor.dirs.warn_replaced", { n: r.replaced }),
 	].filter(Boolean);
+}
+
+// One log entry (netdir.js newReport) in words, as net_write.py's log_text has it
+export function logText(t, { code, params: p }) {
+	const what = t(p.modules ? "editor.dirs.log.what_module" : "editor.dirs.log.what_number");
+	const field = p.what === "line" ? t("editor.dirs.log.field_line") : t("editor.dirs.log.field_name");
+	const sepName = (x) => (x === "a tab" ? t("editor.dirs.log.tab") : x);
+	const hint = p.second ? t("editor.dirs.log.second", { second: p.second }) : "";
+	switch (code) {
+	case "heading": return t("editor.dirs.log.heading", { first: p.first, what }) + hint;
+	case "not_entry": return t("editor.dirs.log.not_entry", { first: p.first, what }) + hint;
+	case "sep": return t("editor.dirs.log.sep", { sep: sepName(p.sep), file_sep: sepName(p.file_sep) });
+	case "range": return t("editor.dirs.log.range", { number: p.number, max: p.max });
+	case "dup": return t("editor.dirs.log.dup", { number: p.number, line: p.first_line });
+	case "replaced": return p.stored ? t("editor.dirs.log.replaced", { field, text: p.text, stored: p.stored })
+		: t("editor.dirs.log.blank", { field, text: p.text });
+	case "cut": return t("editor.dirs.log.cut", { field, text: p.text, stored: p.stored, limit: p.limit });
+	case "split": return t("editor.dirs.log.split");
+	default: return code;
+	}
+}
+
+// The report's log, a line each ("Line 4: left out: ..."), in a box that scrolls, with a button that copies it all
+// (to fix the file, or to send to whoever made it). Nothing when the log is empty
+function logView(api, fileName, report) {
+	const { t, h, button } = api;
+	if (!report.log?.length) return null;
+	const rows = report.log.map((e) => t("editor.dirs.log.line", { line: e.line, text: logText(t, e) }));
+	const copy = button(t("editor.dirs.log.copy"), async () => {
+		try {
+			await navigator.clipboard.writeText([fileName, ...rows].join("\n") + "\n");
+			copy.textContent = t("editor.dirs.log.copied");
+		} catch {
+			copy.textContent = t("editor.dirs.log.copy_failed");
+		}
+	}, { quiet: true });
+	return h("details", { class: "ed-log", open: true },
+		h("summary", {}, t("editor.dirs.log.title", { n: rows.length })),
+		h("ol", { class: "ed-log-lines small" }, ...rows.map((r) => h("li", {}, r))),
+		copy);
 }
 
 const dirError = (t, e) => t(`editor.dirs.err.${e.code}`, { ...e.params, max: e.params.max ?? DIR_MAX });
@@ -135,13 +176,15 @@ function listDialog(api, tag, kind, fileName, records, report, { lead = null, on
 		const kindName = t(`editor.net.kind.${KIND_NAMES[kind] ?? "talkgroups"}`);
 		if (!records.length) {
 			return dialog(t("editor.dirs.import_title", { tag }), [h("p", { class: "notice bad" }, t("editor.dirs.import_none", { file: fileName })),
-				h("p", { class: "small muted" }, t("editor.dirs.import_help"))], t("editor.close"), (close) => close());
+				h("p", { class: "small muted" }, t("editor.dirs.import_help")), logView(api, fileName, report)].filter(Boolean),
+				t("editor.close"), (close) => close());
 		}
 		const had = findDir(m.dirs, tag);
 		const body = [
 			h("p", {}, t("editor.dirs.import_summary", { file: fileName, n: records.length, tag, kind: kindName })),
 			h("p", { class: "small" }, preview({ kind, records }, 5)),
 			...warnings(t, report).map((w) => h("p", { class: "notice warn small" }, w)),
+			logView(api, fileName, report),
 			had ? h("p", { class: "small muted" }, t("editor.dirs.replace", { n: had.records.length })) : null,
 			m.dirs ? null : h("p", { class: "notice warn small" }, t("editor.dirs.unknown")),
 		];
@@ -231,13 +274,15 @@ function nxdnDialog(api, d, fileName, text) {
 		const report = newReport();
 		const records = readNxdnIds(text, { report });
 		if (!records.length) {
-			return dialog(t("editor.nxdn.title"), [h("p", { class: "notice bad" }, t("editor.nxdn.no_ids", { file: fileName }))], t("editor.close"), (close) => close());
+			return dialog(t("editor.nxdn.title"), [h("p", { class: "notice bad" }, t("editor.nxdn.no_ids", { file: fileName })),
+				logView(api, fileName, report)].filter(Boolean), t("editor.close"), (close) => close());
 		}
 		const body = [
 			h("p", {}, t("editor.nxdn.summary", { file: fileName, n: records.length })),
 			h("p", { class: "small" }, preview({ kind: 0, records }, 5)),
 			...warnings(t, { ...report, unread: 0 }).map((w) => h("p", { class: "notice warn small" }, w)),
 			report.unread ? h("p", { class: "notice warn small" }, t("editor.nxdn.unread", { n: report.unread })) : null,
+			logView(api, fileName, report),
 			d ? h("p", { class: "small muted" }, t("editor.dirs.replace", { n: d.records.length })) : null,
 			m.dirs ? null : h("p", { class: "notice warn small" }, t("editor.dirs.unknown")),
 		];
