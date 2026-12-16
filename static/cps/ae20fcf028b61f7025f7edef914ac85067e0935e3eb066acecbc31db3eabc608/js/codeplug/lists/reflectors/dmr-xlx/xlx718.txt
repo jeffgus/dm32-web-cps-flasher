@@ -1,0 +1,18 @@
+# XLX718 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A 10|Tgif 22406 dgid_10;IT · AllstarLink-> 515930- BM 2220066 mo
+64002;B 18|YCS222-BM 2220066* ;IT · AllstarLink-> 515930- BM 2220066 mo
+64003;C 12|Bar Mario chat free;IT · AllstarLink-> 515930- BM 2220066 mo
+64004;D 15|Oracolo IA;IT · AllstarLink-> 515930- BM 2220066 mo
+64005;E 76|ARI Trani Conferenc;IT · AllstarLink-> 515930- BM 2220066 mo
+64006;F 69|Room Francavilla be;IT · AllstarLink-> 515930- BM 2220066 mo
+64007;G 16|Lazio 22201 ADN_net;IT · AllstarLink-> 515930- BM 2220066 mo
+64008;H 77|Andria 22277 ADN_ne;IT · AllstarLink-> 515930- BM 2220066 mo
+64009;I 22|Italia 222 ADN_net;IT · AllstarLink-> 515930- BM 2220066 mo
+64010;J 61|Abruzzo 22261 ADN_n;IT · AllstarLink-> 515930- BM 2220066 mo
+64011;K 71|Puglia 22271 ADN_ne;IT · AllstarLink-> 515930- BM 2220066 mo
+64012;L 67|Roseto 22267 ADN_ne;IT · AllstarLink-> 515930- BM 2220066 mo
+64013;M 33|Veneto 22233 ADN_ne;IT · AllstarLink-> 515930- BM 2220066 mo
+64014;N 23|CLUSTER GOLFO DI GA;IT · AllstarLink-> 515930- BM 2220066 mo
+64015;O 24|D STAR ADN_net;IT · AllstarLink-> 515930- BM 2220066 mo
+64016;P 25|Info Traffic ADN_ne;IT · AllstarLink-> 515930- BM 2220066 mo

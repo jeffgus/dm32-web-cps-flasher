@@ -1,0 +1,11 @@
+# XLX569 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Internazionale;IT · ARI Catania IQ9DE — XLX569
+64002;B Nazionale;IT · ARI Catania IQ9DE — XLX569
+64003;C Siracusa;IT · ARI Catania IQ9DE — XLX569
+64004;D Libero;IT · ARI Catania IQ9DE — XLX569
+64005;E Catania;IT · ARI Catania IQ9DE — XLX569
+64006;F Palermo;IT · ARI Catania IQ9DE — XLX569
+64007;G Messina;IT · ARI Catania IQ9DE — XLX569
+64018;R Ragusa;IT · ARI Catania IQ9DE — XLX569
+64026;Z Sicilia;IT · ARI Catania IQ9DE — XLX569

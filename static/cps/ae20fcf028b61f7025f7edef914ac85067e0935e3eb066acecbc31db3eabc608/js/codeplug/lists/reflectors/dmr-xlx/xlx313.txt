@@ -1,0 +1,12 @@
+# XLX313 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Italy Int.;IT · XLX DATV Catania
+64002;B Italy Regional;IT · XLX DATV Catania
+64003;C Italy National;IT · XLX DATV Catania
+64004;D;IT · XLX DATV Catania
+64005;E;IT · XLX DATV Catania
+64006;F;IT · XLX DATV Catania
+64007;G;IT · XLX DATV Catania
+64008;H;IT · XLX DATV Catania
+64009;I;IT · XLX DATV Catania
+64010;J;IT · XLX DATV Catania

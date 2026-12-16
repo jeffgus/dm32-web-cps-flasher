@@ -1,0 +1,3815 @@
+{
+ "gathered": "2026-12-16",
+ "attribution": "Reflector data provided by DVRef — https://dvref.com/ (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/; acceptable use: https://dvref.com/aup/). Descriptions trimmed to fit.",
+ "lists": [
+  {
+   "type": "dstar",
+   "file": "dstar.txt",
+   "entries": 4222
+  },
+  {
+   "type": "p25",
+   "file": "p25.txt",
+   "entries": 527
+  },
+  {
+   "type": "nxdn",
+   "file": "nxdn.txt",
+   "entries": 479
+  }
+ ],
+ "xlx": [
+  {
+   "xlx": "000",
+   "file": "dmr-xlx/xlx000.txt",
+   "entries": 26,
+   "names": "C, Peanuts Room N"
+  },
+  {
+   "xlx": "001",
+   "file": "dmr-xlx/xlx001.txt",
+   "entries": 6,
+   "names": "Italy Centro Digiland, Italy Centro Guest, Italy Centro Gues"
+  },
+  {
+   "xlx": "002",
+   "file": "dmr-xlx/xlx002.txt",
+   "entries": 4,
+   "names": "中国组46001, 安徽合肥组460551, 安徽芜湖460553, 江苏南京组46025"
+  },
+  {
+   "xlx": "003",
+   "file": "dmr-xlx/xlx003.txt",
+   "entries": 20,
+   "names": "International, DMR, C4FM, D-Star"
+  },
+  {
+   "xlx": "004",
+   "file": "dmr-xlx/xlx004.txt",
+   "entries": 5,
+   "names": "Taizhou-China Int., Taizhou-China Regional, Taizhou-China Na"
+  },
+  {
+   "xlx": "005",
+   "file": "dmr-xlx/xlx005.txt",
+   "entries": 22,
+   "names": "UK FreeDMR Central TG, UK FreeDMR Chat 1 TG 2, UK FreeDMR Ch"
+  },
+  {
+   "xlx": "006",
+   "file": "dmr-xlx/xlx006.txt",
+   "entries": 10,
+   "names": "DStar, Digital modes (non-DSt, International"
+  },
+  {
+   "xlx": "007",
+   "file": "dmr-xlx/xlx007.txt",
+   "entries": 11,
+   "names": "Nederland, NL Noord, Noord-Holland, Zuid-Holland, Flevoland,"
+  },
+  {
+   "xlx": "009",
+   "file": "dmr-xlx/xlx009.txt",
+   "entries": 10,
+   "names": "Taiwan Int., Taiwan Regional, Taiwan National"
+  },
+  {
+   "xlx": "012",
+   "file": "dmr-xlx/xlx012.txt",
+   "entries": 11,
+   "names": "PL HBLink DMR, Regional DMR, C4FM, D-Star, M17, Peanut, SVX,"
+  },
+  {
+   "xlx": "013",
+   "file": "dmr-xlx/xlx013.txt",
+   "entries": 1,
+   "names": "Open"
+  },
+  {
+   "xlx": "014",
+   "file": "dmr-xlx/xlx014.txt",
+   "entries": 2,
+   "names": "Australia Wide (Nation, Canberra (VK1)"
+  },
+  {
+   "xlx": "016",
+   "file": "dmr-xlx/xlx016.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "017",
+   "file": "dmr-xlx/xlx017.txt",
+   "entries": 6,
+   "names": "DStar Transcoder, Bravo TC, Charly, Delta, Echo Test"
+  },
+  {
+   "xlx": "018",
+   "file": "dmr-xlx/xlx018.txt",
+   "entries": 5,
+   "names": "Local, DStar CrossMode, DStar Nacional, Data-IMG, EchoTest"
+  },
+  {
+   "xlx": "019",
+   "file": "dmr-xlx/xlx019.txt",
+   "entries": 2,
+   "names": "Czech Republic Regiona, Czech Republic Nationa"
+  },
+  {
+   "xlx": "020",
+   "file": "dmr-xlx/xlx020.txt",
+   "entries": 26,
+   "names": "REF020, Special Events, Module, CNJHAM, Experimentation, M17"
+  },
+  {
+   "xlx": "021",
+   "file": "dmr-xlx/xlx021.txt",
+   "entries": 3,
+   "names": "PEGASUS, PEGASUS2, PEGASUS-TEST"
+  },
+  {
+   "xlx": "022",
+   "file": "dmr-xlx/xlx022.txt",
+   "entries": 9,
+   "names": "CARBBN, Castle Rock Repeater G, Digital Learning Net /, Inte"
+  },
+  {
+   "xlx": "023",
+   "file": "dmr-xlx/xlx023.txt",
+   "entries": 10,
+   "names": "Multimode repeaters, Bulgaria National, Bulgaria Int."
+  },
+  {
+   "xlx": "024",
+   "file": "dmr-xlx/xlx024.txt",
+   "entries": 8,
+   "names": "PL HBLink DMR, Regional DMR, C4FM, D-Star, M17, Peanut, SVX,"
+  },
+  {
+   "xlx": "027",
+   "file": "dmr-xlx/xlx027.txt",
+   "entries": 26,
+   "names": "Alpha, Bravo, Charlie, YSF, Echo Test, Foxtrot, Golf, Hotel,"
+  },
+  {
+   "xlx": "029",
+   "file": "dmr-xlx/xlx029.txt",
+   "entries": 1,
+   "names": "CHAT"
+  },
+  {
+   "xlx": "030",
+   "file": "dmr-xlx/xlx030.txt",
+   "entries": 14,
+   "names": "Inter Link XLX (WorldW, Austria / Österreich, Germany / Deut"
+  },
+  {
+   "xlx": "032",
+   "file": "dmr-xlx/xlx032.txt",
+   "entries": 26,
+   "names": "Luxembourg Int., Luxembourg National, Jota"
+  },
+  {
+   "xlx": "033",
+   "file": "dmr-xlx/xlx033.txt",
+   "entries": 26,
+   "names": "International, Europe, France D-Star, Nord Ouest, Nord Est, "
+  },
+  {
+   "xlx": "034",
+   "file": "dmr-xlx/xlx034.txt",
+   "entries": 15,
+   "names": "DMR,D-STAR,YSF Transco, WIRES-X, D-STAR, Delta, Echo Test, F"
+  },
+  {
+   "xlx": "035",
+   "file": "dmr-xlx/xlx035.txt",
+   "entries": 10,
+   "names": "Utah Friends, Regional PNW, All-WA7DRE, (any use), (any use)"
+  },
+  {
+   "xlx": "036",
+   "file": "dmr-xlx/xlx036.txt",
+   "entries": 10,
+   "names": "PL HBLink DMR, Regional DMR, C4FM"
+  },
+  {
+   "xlx": "037",
+   "file": "dmr-xlx/xlx037.txt",
+   "entries": 26,
+   "names": "DSTAR, Oregon Comm, USA National, DMR, YSF,DMR TGIF 31226, O"
+  },
+  {
+   "xlx": "038",
+   "file": "dmr-xlx/xlx038.txt",
+   "entries": 10,
+   "names": "XLX405A (FREE-STAR* Hu, REF038B linked to Illi, REF038C Gate"
+  },
+  {
+   "xlx": "039",
+   "file": "dmr-xlx/xlx039.txt",
+   "entries": 3,
+   "names": "PL HBLink DMR, Regional DMR, D-Star"
+  },
+  {
+   "xlx": "041",
+   "file": "dmr-xlx/xlx041.txt",
+   "entries": 5,
+   "names": "Miami, Worlds DXers, FDMR TG 3162"
+  },
+  {
+   "xlx": "042",
+   "file": "dmr-xlx/xlx042.txt",
+   "entries": 26,
+   "names": "D-STAR, DMR, C4FM/YSF, WDRG Bridged*, CQ-UK, D-STAR Freeway,"
+  },
+  {
+   "xlx": "043",
+   "file": "dmr-xlx/xlx043.txt",
+   "entries": 4,
+   "names": "Call-43A, TAC-43B, TAC-43C, TAC-43D"
+  },
+  {
+   "xlx": "045",
+   "file": "dmr-xlx/xlx045.txt",
+   "entries": 6,
+   "names": "Cross Mode Operation T, XLX286/DSTAR Only, K1NRA DMR Repeate"
+  },
+  {
+   "xlx": "046",
+   "file": "dmr-xlx/xlx046.txt",
+   "entries": 2,
+   "names": "D-Star Chile, Local"
+  },
+  {
+   "xlx": "047",
+   "file": "dmr-xlx/xlx047.txt",
+   "entries": 3,
+   "names": "d*Square, d*Square, DMR"
+  },
+  {
+   "xlx": "048",
+   "file": "dmr-xlx/xlx048.txt",
+   "entries": 5,
+   "names": "Interlink DCS048/TG914, Interlink DCS048/TG214, Interlink DC"
+  },
+  {
+   "xlx": "049",
+   "file": "dmr-xlx/xlx049.txt",
+   "entries": 26,
+   "names": "Alpha, REF049B XLX097B YSF:US, Peanut:XLX978D REF049C, REF04"
+  },
+  {
+   "xlx": "050",
+   "file": "dmr-xlx/xlx050.txt",
+   "entries": 1,
+   "names": "Germany National"
+  },
+  {
+   "xlx": "051",
+   "file": "dmr-xlx/xlx051.txt",
+   "entries": 26,
+   "names": "ADN Systems_PANAMA TG, XLX157 ALCAYNA LINK, ADN Systems TG 2"
+  },
+  {
+   "xlx": "052",
+   "file": "dmr-xlx/xlx052.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Peanut"
+  },
+  {
+   "xlx": "053",
+   "file": "dmr-xlx/xlx053.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "054",
+   "file": "dmr-xlx/xlx054.txt",
+   "entries": 7,
+   "names": "PL HBLink DMR, Regional DMR, C4FM, D-Star, M17, Peanut, SVX"
+  },
+  {
+   "xlx": "055",
+   "file": "dmr-xlx/xlx055.txt",
+   "entries": 4,
+   "names": "National - 国内模块, Data Exchange - 数据模块, Data Science - 大数据模块"
+  },
+  {
+   "xlx": "056",
+   "file": "dmr-xlx/xlx056.txt",
+   "entries": 10,
+   "names": "SCMIDLANDS, Ham Tech Chat"
+  },
+  {
+   "xlx": "057",
+   "file": "dmr-xlx/xlx057.txt",
+   "entries": 4,
+   "names": "Lokal D-Star, DMR Trafik, YSF Trafik, D-Star Trafik"
+  },
+  {
+   "xlx": "058",
+   "file": "dmr-xlx/xlx058.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "059",
+   "file": "dmr-xlx/xlx059.txt",
+   "entries": 26,
+   "names": "RIDIGITAL LINK, Beacons, YSF Interlink, Main, Echo Test, Fox"
+  },
+  {
+   "xlx": "061",
+   "file": "dmr-xlx/xlx061.txt",
+   "entries": 2,
+   "names": "OARC Bridge, EMF Bridge"
+  },
+  {
+   "xlx": "062",
+   "file": "dmr-xlx/xlx062.txt",
+   "entries": 5,
+   "names": "Alpha, Bravo, Charlie, Delta, Echo Test"
+  },
+  {
+   "xlx": "063",
+   "file": "dmr-xlx/xlx063.txt",
+   "entries": 4,
+   "names": "International, English Language, English Language, German La"
+  },
+  {
+   "xlx": "064",
+   "file": "dmr-xlx/xlx064.txt",
+   "entries": 6,
+   "names": "Aichi Japan National, XLX-JPLink, LocalLink, ircDDB-JPN, XRF"
+  },
+  {
+   "xlx": "065",
+   "file": "dmr-xlx/xlx065.txt",
+   "entries": 10,
+   "names": "United States Int., United States Regional, United States Na"
+  },
+  {
+   "xlx": "067",
+   "file": "dmr-xlx/xlx067.txt",
+   "entries": 10,
+   "names": "D* Rag Chew"
+  },
+  {
+   "xlx": "068",
+   "file": "dmr-xlx/xlx068.txt",
+   "entries": 26,
+   "names": "Microwave Italia, D-STAR ITALIA, IT-MULTI-NET ♛, D-STAR ITAL"
+  },
+  {
+   "xlx": "069",
+   "file": "dmr-xlx/xlx069.txt",
+   "entries": 10,
+   "names": "ELITE, D-STAR, ZULURADIO, CQ-DX, IBERIA, 112, DURANGO, EXPER"
+  },
+  {
+   "xlx": "070",
+   "file": "dmr-xlx/xlx070.txt",
+   "entries": 5,
+   "names": "C4FM 00070, DStar CrossMode, DStar Nacional, Data-IMG, EchoT"
+  },
+  {
+   "xlx": "071",
+   "file": "dmr-xlx/xlx071.txt",
+   "entries": 7,
+   "names": "Daegu, South Int., Daegu, South Regional, Daegu, South Natio"
+  },
+  {
+   "xlx": "073",
+   "file": "dmr-xlx/xlx073.txt",
+   "entries": 26,
+   "names": "USA Int., USA Regional, USA National, ECHO / / YSF DG-ID 14,"
+  },
+  {
+   "xlx": "075",
+   "file": "dmr-xlx/xlx075.txt",
+   "entries": 4,
+   "names": "Yorkshire Mesh Radio C"
+  },
+  {
+   "xlx": "076",
+   "file": "dmr-xlx/xlx076.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "077",
+   "file": "dmr-xlx/xlx077.txt",
+   "entries": 4,
+   "names": "Do Not Use, Do Not Use, Do Not Use, 0077 NETWORK"
+  },
+  {
+   "xlx": "078",
+   "file": "dmr-xlx/xlx078.txt",
+   "entries": 10,
+   "names": "China Int., China Regional, China National"
+  },
+  {
+   "xlx": "079",
+   "file": "dmr-xlx/xlx079.txt",
+   "entries": 26,
+   "names": "ANALOG TRANSCODER ALLS, N.E.D.R. XLX097 B WOLF, CHARLIE, DEL"
+  },
+  {
+   "xlx": "080",
+   "file": "dmr-xlx/xlx080.txt",
+   "entries": 10,
+   "names": "Japan Int., Japan Regional, Japan National, Local, Echo Test"
+  },
+  {
+   "xlx": "081",
+   "file": "dmr-xlx/xlx081.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "082",
+   "file": "dmr-xlx/xlx082.txt",
+   "entries": 8,
+   "names": "denhax, Private K0RAP, Private AE0OF, Private WT0R"
+  },
+  {
+   "xlx": "083",
+   "file": "dmr-xlx/xlx083.txt",
+   "entries": 4,
+   "names": "DStar XLX, C4FM Fusion, DMR XLX, Echolink 73010"
+  },
+  {
+   "xlx": "084",
+   "file": "dmr-xlx/xlx084.txt",
+   "entries": 6,
+   "names": "International, English Language, English Language, German La"
+  },
+  {
+   "xlx": "085",
+   "file": "dmr-xlx/xlx085.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National"
+  },
+  {
+   "xlx": "087",
+   "file": "dmr-xlx/xlx087.txt",
+   "entries": 4,
+   "names": "Module A, YSF, DStar, Module D"
+  },
+  {
+   "xlx": "088",
+   "file": "dmr-xlx/xlx088.txt",
+   "entries": 2,
+   "names": "Internationaal, Nederland"
+  },
+  {
+   "xlx": "089",
+   "file": "dmr-xlx/xlx089.txt",
+   "entries": 10,
+   "names": "General Talk, Wolfsden, Massachusetts, Rhode Island, Connect"
+  },
+  {
+   "xlx": "090",
+   "file": "dmr-xlx/xlx090.txt",
+   "entries": 26,
+   "names": "D-STAR, NWMG"
+  },
+  {
+   "xlx": "091",
+   "file": "dmr-xlx/xlx091.txt",
+   "entries": 10,
+   "names": "China Int., China Regional, China National"
+  },
+  {
+   "xlx": "093",
+   "file": "dmr-xlx/xlx093.txt",
+   "entries": 26,
+   "names": "Digiland TG22480, 22487 - only D-Star, Italy Centro - Digila"
+  },
+  {
+   "xlx": "094",
+   "file": "dmr-xlx/xlx094.txt",
+   "entries": 5,
+   "names": "3149, 314900 Bridge, 314901 Bridge, 314905 Bridge, Echo Test"
+  },
+  {
+   "xlx": "095",
+   "file": "dmr-xlx/xlx095.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "096",
+   "file": "dmr-xlx/xlx096.txt",
+   "entries": 26,
+   "names": "KOREA Int., KOREA Regional, KOREA National"
+  },
+  {
+   "xlx": "097",
+   "file": "dmr-xlx/xlx097.txt",
+   "entries": 10,
+   "names": "General Access DG-ID 1, Wolf Den DG-ID 11, Massachusetts DG-"
+  },
+  {
+   "xlx": "098",
+   "file": "dmr-xlx/xlx098.txt",
+   "entries": 26,
+   "names": "Nagoya JAPAN Int., XLX-B, XLX-C, XLX-D, LOCAL, DMR/YSF Only,"
+  },
+  {
+   "xlx": "099",
+   "file": "dmr-xlx/xlx099.txt",
+   "entries": 26,
+   "names": "D-Star Worldwide, D-Star National, YSF-01848 Balaton / DM, D"
+  },
+  {
+   "xlx": "100",
+   "file": "dmr-xlx/xlx100.txt",
+   "entries": 9,
+   "names": "CQ CQ CQ International, D-Star to D-Star, Echo Test Multimod"
+  },
+  {
+   "xlx": "102",
+   "file": "dmr-xlx/xlx102.txt",
+   "entries": 26,
+   "names": "Hang Out, Hang Out 2, EOC, International, Fish Hook AR, Cow "
+  },
+  {
+   "xlx": "103",
+   "file": "dmr-xlx/xlx103.txt",
+   "entries": 26,
+   "names": "CANNET, Members"
+  },
+  {
+   "xlx": "104",
+   "file": "dmr-xlx/xlx104.txt",
+   "entries": 3,
+   "names": "All Modes transcoded T, Echo (parrot) TC"
+  },
+  {
+   "xlx": "105",
+   "file": "dmr-xlx/xlx105.txt",
+   "entries": 5,
+   "names": "C4FM, Brazil Regional, Nacional, Data, EchoTest"
+  },
+  {
+   "xlx": "108",
+   "file": "dmr-xlx/xlx108.txt",
+   "entries": 1,
+   "names": "Japan Regional"
+  },
+  {
+   "xlx": "109",
+   "file": "dmr-xlx/xlx109.txt",
+   "entries": 10,
+   "names": ""
+  },
+  {
+   "xlx": "111",
+   "file": "dmr-xlx/xlx111.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "112",
+   "file": "dmr-xlx/xlx112.txt",
+   "entries": 26,
+   "names": "Korea, Seoul Int., Korea, Seoul Regional, Call"
+  },
+  {
+   "xlx": "113",
+   "file": "dmr-xlx/xlx113.txt",
+   "entries": 3,
+   "names": "DMR, YSF, D-Star, Testing"
+  },
+  {
+   "xlx": "115",
+   "file": "dmr-xlx/xlx115.txt",
+   "entries": 26,
+   "names": "Romandie, Free use, Free use, Free use, Free use, Free use, "
+  },
+  {
+   "xlx": "116",
+   "file": "dmr-xlx/xlx116.txt",
+   "entries": 5,
+   "names": "AGRIGENTO / TG2231381/, LIBERO, ERA Valle Dei Templi, P.I.R."
+  },
+  {
+   "xlx": "117",
+   "file": "dmr-xlx/xlx117.txt",
+   "entries": 1,
+   "names": "DMR-FUSION-DSTAR-PEANU"
+  },
+  {
+   "xlx": "118",
+   "file": "dmr-xlx/xlx118.txt",
+   "entries": 2,
+   "names": "Uruguay, Mundial"
+  },
+  {
+   "xlx": "119",
+   "file": "dmr-xlx/xlx119.txt",
+   "entries": 10,
+   "names": "W/Wide, Greece National, Local, _, Parrot, YSF00119, _, _, _"
+  },
+  {
+   "xlx": "120",
+   "file": "dmr-xlx/xlx120.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "121",
+   "file": "dmr-xlx/xlx121.txt",
+   "entries": 6,
+   "names": "DSTAR, C4FM-DMR, TEST"
+  },
+  {
+   "xlx": "122",
+   "file": "dmr-xlx/xlx122.txt",
+   "entries": 26,
+   "names": "Greece Int., Greece Regional, Greece National, XLX ECHO"
+  },
+  {
+   "xlx": "123",
+   "file": "dmr-xlx/xlx123.txt",
+   "entries": 6,
+   "names": "Anrufmodul, gemischt / C4FM / DMR, D-Star, DMR, C4FM, Papage"
+  },
+  {
+   "xlx": "124",
+   "file": "dmr-xlx/xlx124.txt",
+   "entries": 5,
+   "names": "Alpha, Bravo, Charlie, Delta, Echo Test"
+  },
+  {
+   "xlx": "125",
+   "file": "dmr-xlx/xlx125.txt",
+   "entries": 10,
+   "names": "Worldwide, Hungary"
+  },
+  {
+   "xlx": "126",
+   "file": "dmr-xlx/xlx126.txt",
+   "entries": 5,
+   "names": "Alpha, Bravo, Charlie, Delta, Echo Test"
+  },
+  {
+   "xlx": "127",
+   "file": "dmr-xlx/xlx127.txt",
+   "entries": 2,
+   "names": "D-Star Galicia, YSF Galicia"
+  },
+  {
+   "xlx": "128",
+   "file": "dmr-xlx/xlx128.txt",
+   "entries": 3,
+   "names": "Main [AMBE-Transcoded], Net Only, Testing"
+  },
+  {
+   "xlx": "130",
+   "file": "dmr-xlx/xlx130.txt",
+   "entries": 10,
+   "names": "Transcode, Hangout, Clearnode, DMR-DMR, DVMEGA, Fishook, AZ,"
+  },
+  {
+   "xlx": "131",
+   "file": "dmr-xlx/xlx131.txt",
+   "entries": 3,
+   "names": "Call, Tac 1, Tac 2"
+  },
+  {
+   "xlx": "132",
+   "file": "dmr-xlx/xlx132.txt",
+   "entries": 3,
+   "names": "Worldwide /, YSF / PL XLX132, BM / TG260041"
+  },
+  {
+   "xlx": "134",
+   "file": "dmr-xlx/xlx134.txt",
+   "entries": 26,
+   "names": "PL HBLink DMR, Regional DMR, C4FM, D-Star, M17, Peanut, SVX,"
+  },
+  {
+   "xlx": "135",
+   "file": "dmr-xlx/xlx135.txt",
+   "entries": 20,
+   "names": "United Kingdom Int., United Kingdom Regiona, United Kingdom "
+  },
+  {
+   "xlx": "136",
+   "file": "dmr-xlx/xlx136.txt",
+   "entries": 26,
+   "names": "Kanazawa Japan Int., Kanazawa Japan Regiona, Kanazawa Japan "
+  },
+  {
+   "xlx": "137",
+   "file": "dmr-xlx/xlx137.txt",
+   "entries": 26,
+   "names": "MAIN"
+  },
+  {
+   "xlx": "138",
+   "file": "dmr-xlx/xlx138.txt",
+   "entries": 26,
+   "names": "Multi Mode / Bridge /, Inter Link, K Group / BM / DMR 520, A"
+  },
+  {
+   "xlx": "139",
+   "file": "dmr-xlx/xlx139.txt",
+   "entries": 26,
+   "names": "REF039A YSF:US-XLX139/, REF039B YSF:US-XLX139/, REF039C YSF:"
+  },
+  {
+   "xlx": "140",
+   "file": "dmr-xlx/xlx140.txt",
+   "entries": 26,
+   "names": "Worldwide TC, Belgium TC, Czechia TC, Denmark TC, Ireland TC"
+  },
+  {
+   "xlx": "142",
+   "file": "dmr-xlx/xlx142.txt",
+   "entries": 10,
+   "names": "Alpha, Bravo, Charlie, Delta"
+  },
+  {
+   "xlx": "143",
+   "file": "dmr-xlx/xlx143.txt",
+   "entries": 26,
+   "names": "ERA / Valle dei Templi, Italia, Guests, Guests, Guests, Gues"
+  },
+  {
+   "xlx": "144",
+   "file": "dmr-xlx/xlx144.txt",
+   "entries": 1,
+   "names": "Multimode call TC"
+  },
+  {
+   "xlx": "147",
+   "file": "dmr-xlx/xlx147.txt",
+   "entries": 3,
+   "names": "Main, Net Only, Testing"
+  },
+  {
+   "xlx": "148",
+   "file": "dmr-xlx/xlx148.txt",
+   "entries": 26,
+   "names": "XLX148A<=>XLX149A, Khon Kaen-TGIF, Phichit, TGif:52042<=>XLX"
+  },
+  {
+   "xlx": "149",
+   "file": "dmr-xlx/xlx149.txt",
+   "entries": 26,
+   "names": "NXDN:<=>ASL<=>TGif, Buriram(ASL), NXDN:DMR:C4FM:P25=XLX, Phi"
+  },
+  {
+   "xlx": "150",
+   "file": "dmr-xlx/xlx150.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "151",
+   "file": "dmr-xlx/xlx151.txt",
+   "entries": 10,
+   "names": "D-Star, DMR"
+  },
+  {
+   "xlx": "152",
+   "file": "dmr-xlx/xlx152.txt",
+   "entries": 3,
+   "names": "D-STAR, DMR, ECHO"
+  },
+  {
+   "xlx": "155",
+   "file": "dmr-xlx/xlx155.txt",
+   "entries": 1,
+   "names": "The Dive 155 Multimode"
+  },
+  {
+   "xlx": "157",
+   "file": "dmr-xlx/xlx157.txt",
+   "entries": 26,
+   "names": "TEST, D-STAR / ITALIA, ITALY CENTRO / DIGILAN, ITALIA / MP, "
+  },
+  {
+   "xlx": "158",
+   "file": "dmr-xlx/xlx158.txt",
+   "entries": 26,
+   "names": "YSF-CHIBA, Chiba Local, Echo Test"
+  },
+  {
+   "xlx": "159",
+   "file": "dmr-xlx/xlx159.txt",
+   "entries": 8,
+   "names": "Open to Rag Chew, Wheels N Keels TGIF 11, Arctic Radio TGIF "
+  },
+  {
+   "xlx": "160",
+   "file": "dmr-xlx/xlx160.txt",
+   "entries": 26,
+   "names": "Japan Regional, Japan National, Echo Room, Peanut"
+  },
+  {
+   "xlx": "161",
+   "file": "dmr-xlx/xlx161.txt",
+   "entries": 10,
+   "names": "Republic of Int., Republic of Regional, Republic of National"
+  },
+  {
+   "xlx": "162",
+   "file": "dmr-xlx/xlx162.txt",
+   "entries": 1,
+   "names": "Thailand Int."
+  },
+  {
+   "xlx": "163",
+   "file": "dmr-xlx/xlx163.txt",
+   "entries": 9,
+   "names": "BM2502-TG250163-YSF541, YSF21752"
+  },
+  {
+   "xlx": "165",
+   "file": "dmr-xlx/xlx165.txt",
+   "entries": 26,
+   "names": "Greece Int., Brandmeister 2022, PanHellenic, Local, Digital "
+  },
+  {
+   "xlx": "166",
+   "file": "dmr-xlx/xlx166.txt",
+   "entries": 10,
+   "names": "italia Int., italia Regional, italia National"
+  },
+  {
+   "xlx": "167",
+   "file": "dmr-xlx/xlx167.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "170",
+   "file": "dmr-xlx/xlx170.txt",
+   "entries": 5,
+   "names": "USA Int., USA Regional, USA National, D-Star"
+  },
+  {
+   "xlx": "172",
+   "file": "dmr-xlx/xlx172.txt",
+   "entries": 26,
+   "names": "Alpha, Bravo, Charlie, Delta, Echo Test, Foxtrot, Golf, Hote"
+  },
+  {
+   "xlx": "173",
+   "file": "dmr-xlx/xlx173.txt",
+   "entries": 3,
+   "names": "DStar, Fusion, DMR"
+  },
+  {
+   "xlx": "174",
+   "file": "dmr-xlx/xlx174.txt",
+   "entries": 1,
+   "names": "Multi-Mode-Bridge"
+  },
+  {
+   "xlx": "175",
+   "file": "dmr-xlx/xlx175.txt",
+   "entries": 3,
+   "names": "YSF XLX175, DStar Module, DStar Module"
+  },
+  {
+   "xlx": "176",
+   "file": "dmr-xlx/xlx176.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "177",
+   "file": "dmr-xlx/xlx177.txt",
+   "entries": 21,
+   "names": ""
+  },
+  {
+   "xlx": "178",
+   "file": "dmr-xlx/xlx178.txt",
+   "entries": 1,
+   "names": "Our Main Module with T"
+  },
+  {
+   "xlx": "179",
+   "file": "dmr-xlx/xlx179.txt",
+   "entries": 10,
+   "names": "Local, Linked to XLX290, LoRa Chat, Test, General, APRS Chat"
+  },
+  {
+   "xlx": "180",
+   "file": "dmr-xlx/xlx180.txt",
+   "entries": 1,
+   "names": "WARN"
+  },
+  {
+   "xlx": "181",
+   "file": "dmr-xlx/xlx181.txt",
+   "entries": 8,
+   "names": "LOCAL, TGIF95641, TGIF47669, OPEN, Echo Test, AMCOMM31364, A"
+  },
+  {
+   "xlx": "182",
+   "file": "dmr-xlx/xlx182.txt",
+   "entries": 26,
+   "names": "Korea Int., Korea Regional, Korea National"
+  },
+  {
+   "xlx": "183",
+   "file": "dmr-xlx/xlx183.txt",
+   "entries": 26,
+   "names": "Korea Int., Korea Regional, Korea National, xLink YSF35692 Y"
+  },
+  {
+   "xlx": "184",
+   "file": "dmr-xlx/xlx184.txt",
+   "entries": 1,
+   "names": "NXDN 2605 YSF #00184 D"
+  },
+  {
+   "xlx": "185",
+   "file": "dmr-xlx/xlx185.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National, Local"
+  },
+  {
+   "xlx": "186",
+   "file": "dmr-xlx/xlx186.txt",
+   "entries": 4,
+   "names": "D-STAR-LINKED, D-STAR ONLY, ECHO-TEST, YSF & DMR-TG-6"
+  },
+  {
+   "xlx": "188",
+   "file": "dmr-xlx/xlx188.txt",
+   "entries": 4,
+   "names": "Bit By Bit Hams Hub, Mid-South Multimode Ne, Testing/Trouble"
+  },
+  {
+   "xlx": "189",
+   "file": "dmr-xlx/xlx189.txt",
+   "entries": 5,
+   "names": "RR9UAA, Курилка, Техничка, Свободная касса, Эхо-тест"
+  },
+  {
+   "xlx": "190",
+   "file": "dmr-xlx/xlx190.txt",
+   "entries": 1,
+   "names": "ArgRoom Net"
+  },
+  {
+   "xlx": "191",
+   "file": "dmr-xlx/xlx191.txt",
+   "entries": 10,
+   "names": "Republic of Int., Republic of Regional, Republic of National"
+  },
+  {
+   "xlx": "192",
+   "file": "dmr-xlx/xlx192.txt",
+   "entries": 1,
+   "names": "Usodori Talk Room"
+  },
+  {
+   "xlx": "194",
+   "file": "dmr-xlx/xlx194.txt",
+   "entries": 26,
+   "names": "SR1W D-Star,AMBE,SR1ZW, Local AMBE, under condtruction, unde"
+  },
+  {
+   "xlx": "196",
+   "file": "dmr-xlx/xlx196.txt",
+   "entries": 5,
+   "names": "Canada, World Wide Multi, Alberta, Alberta ACS/ARES, Canada "
+  },
+  {
+   "xlx": "197",
+   "file": "dmr-xlx/xlx197.txt",
+   "entries": 6,
+   "names": "CANADA, World Wide Multi, Alberta, ACS/ARES, Canada East Coa"
+  },
+  {
+   "xlx": "198",
+   "file": "dmr-xlx/xlx198.txt",
+   "entries": 3,
+   "names": "Main [AMBE-Transcoded], Net Only, Testing"
+  },
+  {
+   "xlx": "200",
+   "file": "dmr-xlx/xlx200.txt",
+   "entries": 4,
+   "names": "TEST, DSTAR, C4FM, DMR-BM ZARAGOZA"
+  },
+  {
+   "xlx": "202",
+   "file": "dmr-xlx/xlx202.txt",
+   "entries": 10,
+   "names": "International, England National, Club C4FM/DMR, D-Star only,"
+  },
+  {
+   "xlx": "203",
+   "file": "dmr-xlx/xlx203.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "205",
+   "file": "dmr-xlx/xlx205.txt",
+   "entries": 10,
+   "names": "US Int., US Regional, US National"
+  },
+  {
+   "xlx": "206",
+   "file": "dmr-xlx/xlx206.txt",
+   "entries": 10,
+   "names": "BM TG 2722 (IE Calling, BM TG 2724 (YSF-IE), BM TG 2729 (ARE"
+  },
+  {
+   "xlx": "207",
+   "file": "dmr-xlx/xlx207.txt",
+   "entries": 4,
+   "names": "MULTIMODE, not in use, not in use, Not in use"
+  },
+  {
+   "xlx": "208",
+   "file": "dmr-xlx/xlx208.txt",
+   "entries": 5,
+   "names": "France, DStar / DMR / YSF link, Nouvelle Aquitaine, UNARAF, "
+  },
+  {
+   "xlx": "209",
+   "file": "dmr-xlx/xlx209.txt",
+   "entries": 26,
+   "names": "Link REF077 A, Link REF077 B, Link REF077 C, XLX209<>XLX976,"
+  },
+  {
+   "xlx": "213",
+   "file": "dmr-xlx/xlx213.txt",
+   "entries": 4,
+   "names": "Local Traffic, YSF Traffic, AllStar Traffic, DMR Traffic"
+  },
+  {
+   "xlx": "214",
+   "file": "dmr-xlx/xlx214.txt",
+   "entries": 26,
+   "names": "Alpha, Beacons, Casa Local, D-STAR SPAIN, Echo Test, Foxtrot"
+  },
+  {
+   "xlx": "215",
+   "file": "dmr-xlx/xlx215.txt",
+   "entries": 3,
+   "names": "HADARS Club Chat - All, World - Cross Mode DMR, World - D-St"
+  },
+  {
+   "xlx": "216",
+   "file": "dmr-xlx/xlx216.txt",
+   "entries": 1,
+   "names": "DMR TG 98003"
+  },
+  {
+   "xlx": "217",
+   "file": "dmr-xlx/xlx217.txt",
+   "entries": 3,
+   "names": "Multimode, Transcodin, DMR and YSF, Echo TC"
+  },
+  {
+   "xlx": "218",
+   "file": "dmr-xlx/xlx218.txt",
+   "entries": 5,
+   "names": "Transcoding DMR, D-Sta, General use, General use, General us"
+  },
+  {
+   "xlx": "219",
+   "file": "dmr-xlx/xlx219.txt",
+   "entries": 1,
+   "names": "USA Int."
+  },
+  {
+   "xlx": "220",
+   "file": "dmr-xlx/xlx220.txt",
+   "entries": 26,
+   "names": "Miyazaki Japan Int., Miyazaki Japan Regiona, Miyazaki Japan "
+  },
+  {
+   "xlx": "221",
+   "file": "dmr-xlx/xlx221.txt",
+   "entries": 10,
+   "names": "Alpha, Bravo, Charlie, Delta, Echo, Foxtrot, George, Henry, "
+  },
+  {
+   "xlx": "222",
+   "file": "dmr-xlx/xlx222.txt",
+   "entries": 10,
+   "names": "Bahrain Int., Bahrain Regional, Bahrain National"
+  },
+  {
+   "xlx": "223",
+   "file": "dmr-xlx/xlx223.txt",
+   "entries": 2,
+   "names": "OVARC Local Reflector, OVPD Reflector 444.100"
+  },
+  {
+   "xlx": "224",
+   "file": "dmr-xlx/xlx224.txt",
+   "entries": 3,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "225",
+   "file": "dmr-xlx/xlx225.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "227",
+   "file": "dmr-xlx/xlx227.txt",
+   "entries": 6,
+   "names": "Interlink, Testing / Peanut, YSF 41577, Interlink XLX555D, D"
+  },
+  {
+   "xlx": "228",
+   "file": "dmr-xlx/xlx228.txt",
+   "entries": 3,
+   "names": "Local, YSF, D-Star"
+  },
+  {
+   "xlx": "229",
+   "file": "dmr-xlx/xlx229.txt",
+   "entries": 10,
+   "names": "Östereich, Italien, Deutschland, Schweiz, Lokal, Südtirol, D"
+  },
+  {
+   "xlx": "232",
+   "file": "dmr-xlx/xlx232.txt",
+   "entries": 26,
+   "names": "INT, ITALIA, * LOCALE *, MP T-A.A., * ECHO *"
+  },
+  {
+   "xlx": "233",
+   "file": "dmr-xlx/xlx233.txt",
+   "entries": 3,
+   "names": "UK Int., UK Regional, UK National"
+  },
+  {
+   "xlx": "236",
+   "file": "dmr-xlx/xlx236.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "237",
+   "file": "dmr-xlx/xlx237.txt",
+   "entries": 2,
+   "names": "USA Int., USA Regional"
+  },
+  {
+   "xlx": "238",
+   "file": "dmr-xlx/xlx238.txt",
+   "entries": 1,
+   "names": "DMR DK-TG238"
+  },
+  {
+   "xlx": "239",
+   "file": "dmr-xlx/xlx239.txt",
+   "entries": 5,
+   "names": "Alpha, Bravo, Charlie, Delta, Echo Test"
+  },
+  {
+   "xlx": "240",
+   "file": "dmr-xlx/xlx240.txt",
+   "entries": 26,
+   "names": "HB9V, libre, libre, libre, libre, libre, libre, libre, libre"
+  },
+  {
+   "xlx": "241",
+   "file": "dmr-xlx/xlx241.txt",
+   "entries": 26,
+   "names": "Internacional, REM-ESP, Nacional, Nacional"
+  },
+  {
+   "xlx": "242",
+   "file": "dmr-xlx/xlx242.txt",
+   "entries": 26,
+   "names": "Wales Int., Wales Regional, Wales National"
+  },
+  {
+   "xlx": "243",
+   "file": "dmr-xlx/xlx243.txt",
+   "entries": 4,
+   "names": "SOKY Ragchew, Bravo, Charlie, The Big D"
+  },
+  {
+   "xlx": "244",
+   "file": "dmr-xlx/xlx244.txt",
+   "entries": 4,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "245",
+   "file": "dmr-xlx/xlx245.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, Hitachi TGIF:245"
+  },
+  {
+   "xlx": "247",
+   "file": "dmr-xlx/xlx247.txt",
+   "entries": 26,
+   "names": "SOARC Sherwood Observa, Bravo, OZ-DMR Chat/News-UK, OZ-DMR C"
+  },
+  {
+   "xlx": "248",
+   "file": "dmr-xlx/xlx248.txt",
+   "entries": 26,
+   "names": "13 Colonies / GB13COL, IPSC2 / ChatterBOX / T, IPSC2 / Grant"
+  },
+  {
+   "xlx": "250",
+   "file": "dmr-xlx/xlx250.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "251",
+   "file": "dmr-xlx/xlx251.txt",
+   "entries": 6,
+   "names": "International, Greece Regional, ADN20217-TGIF20217-YSF, BM-T"
+  },
+  {
+   "xlx": "252",
+   "file": "dmr-xlx/xlx252.txt",
+   "entries": 5,
+   "names": "Greece Regional, 20217, 202010, 20218, 20210"
+  },
+  {
+   "xlx": "254",
+   "file": "dmr-xlx/xlx254.txt",
+   "entries": 3,
+   "names": "Link 1, USA Regional, USA National"
+  },
+  {
+   "xlx": "255",
+   "file": "dmr-xlx/xlx255.txt",
+   "entries": 1,
+   "names": "Zakarpatska"
+  },
+  {
+   "xlx": "256",
+   "file": "dmr-xlx/xlx256.txt",
+   "entries": 9,
+   "names": "Odessa 25500 TC, Odessa 25548 TC, Odessa 25516 TC, General 2"
+  },
+  {
+   "xlx": "259",
+   "file": "dmr-xlx/xlx259.txt",
+   "entries": 5,
+   "names": "Ukraine Int."
+  },
+  {
+   "xlx": "260",
+   "file": "dmr-xlx/xlx260.txt",
+   "entries": 3,
+   "names": "DMR, YSF, D-Star, Testing"
+  },
+  {
+   "xlx": "262",
+   "file": "dmr-xlx/xlx262.txt",
+   "entries": 26,
+   "names": "DL-MultiNet, Link XLX015B, DSTAR<->DMR+ TS1/TG110, DSTAR<->D"
+  },
+  {
+   "xlx": "263",
+   "file": "dmr-xlx/xlx263.txt",
+   "entries": 3,
+   "names": "DMR, YSF, D-Star, Testing"
+  },
+  {
+   "xlx": "264",
+   "file": "dmr-xlx/xlx264.txt",
+   "entries": 1,
+   "names": "USA National"
+  },
+  {
+   "xlx": "265",
+   "file": "dmr-xlx/xlx265.txt",
+   "entries": 8,
+   "names": "NASA AUDIO, OHIO TAC, SWOH CHAT, N8EMA TG, NW7RG TG, DODROPI"
+  },
+  {
+   "xlx": "266",
+   "file": "dmr-xlx/xlx266.txt",
+   "entries": 2,
+   "names": "Spain Int., Spain Regional"
+  },
+  {
+   "xlx": "268",
+   "file": "dmr-xlx/xlx268.txt",
+   "entries": 26,
+   "names": "WorldWide, Norte / (TG2681) TC, C4FM-PT / (TG268913) T, Naci"
+  },
+  {
+   "xlx": "269",
+   "file": "dmr-xlx/xlx269.txt",
+   "entries": 1,
+   "names": "Multi Hessen/RLP TC"
+  },
+  {
+   "xlx": "270",
+   "file": "dmr-xlx/xlx270.txt",
+   "entries": 26,
+   "names": "LX/BM TG2701, Chat/BM TG27062, YSF/DMR only pls., Test Modul"
+  },
+  {
+   "xlx": "272",
+   "file": "dmr-xlx/xlx272.txt",
+   "entries": 10,
+   "names": "Trinidad and Int., Trinidad and Regional, Trinidad and Natio"
+  },
+  {
+   "xlx": "273",
+   "file": "dmr-xlx/xlx273.txt",
+   "entries": 10,
+   "names": "Module A, YSF, DStar"
+  },
+  {
+   "xlx": "274",
+   "file": "dmr-xlx/xlx274.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National"
+  },
+  {
+   "xlx": "275",
+   "file": "dmr-xlx/xlx275.txt",
+   "entries": 10,
+   "names": "A, YSF-DSTAR, DSTAR-C, D"
+  },
+  {
+   "xlx": "277",
+   "file": "dmr-xlx/xlx277.txt",
+   "entries": 1,
+   "names": "All mode module TC"
+  },
+  {
+   "xlx": "278",
+   "file": "dmr-xlx/xlx278.txt",
+   "entries": 26,
+   "names": "Test Only., DMR, YSF, Dstar, M17, NXDN, P25"
+  },
+  {
+   "xlx": "279",
+   "file": "dmr-xlx/xlx279.txt",
+   "entries": 5,
+   "names": "Test Only, DMR Chat, YSF Chat, Dstar Chat, Echo Test"
+  },
+  {
+   "xlx": "280",
+   "file": "dmr-xlx/xlx280.txt",
+   "entries": 26,
+   "names": "Italia Int., Italia Regional, Italia National"
+  },
+  {
+   "xlx": "282",
+   "file": "dmr-xlx/xlx282.txt",
+   "entries": 10,
+   "names": "DSTAR Chat, DMR & Fusion Chat / Br, United Kingdom Nationa, "
+  },
+  {
+   "xlx": "283",
+   "file": "dmr-xlx/xlx283.txt",
+   "entries": 5,
+   "names": "Mail, Local, Japan, Delta, Echo Test"
+  },
+  {
+   "xlx": "284",
+   "file": "dmr-xlx/xlx284.txt",
+   "entries": 10,
+   "names": "Bulgaria Regional, Bulgaria National, International"
+  },
+  {
+   "xlx": "285",
+   "file": "dmr-xlx/xlx285.txt",
+   "entries": 4,
+   "names": "Findlay ARTS, The Ham radio Crusader, The Computer Geeks of,"
+  },
+  {
+   "xlx": "286",
+   "file": "dmr-xlx/xlx286.txt",
+   "entries": 4,
+   "names": "DMR YSF C4FM, D-PRS/Resim, D-STAR, DMR YSF D-STAR"
+  },
+  {
+   "xlx": "288",
+   "file": "dmr-xlx/xlx288.txt",
+   "entries": 7,
+   "names": "DSTAR, DSTAR, YSF 22250, DSTAR, DSTAR, DSTAR, DSTAR free use"
+  },
+  {
+   "xlx": "290",
+   "file": "dmr-xlx/xlx290.txt",
+   "entries": 10,
+   "names": "Moderacao, DSTAR IMG, DMR CB, DSTAR, XLX268E, YSF, Testes, M"
+  },
+  {
+   "xlx": "291",
+   "file": "dmr-xlx/xlx291.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "294",
+   "file": "dmr-xlx/xlx294.txt",
+   "entries": 10,
+   "names": "DCS, DMR, YSF"
+  },
+  {
+   "xlx": "295",
+   "file": "dmr-xlx/xlx295.txt",
+   "entries": 10,
+   "names": "D-Star / Peanut, C4FM / Peanut, 7.248 Buckaroos!, DMR Mode, "
+  },
+  {
+   "xlx": "296",
+   "file": "dmr-xlx/xlx296.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, Local, TGIF:245 "
+  },
+  {
+   "xlx": "298",
+   "file": "dmr-xlx/xlx298.txt",
+   "entries": 26,
+   "names": "NAGOYA JAPAN Int., NAGOYA JAPAN Regional, NAGOYA JAPAN Natio"
+  },
+  {
+   "xlx": "299",
+   "file": "dmr-xlx/xlx299.txt",
+   "entries": 3,
+   "names": ""
+  },
+  {
+   "xlx": "302",
+   "file": "dmr-xlx/xlx302.txt",
+   "entries": 10,
+   "names": "Australia Int., Australia Regional, Australia National"
+  },
+  {
+   "xlx": "303",
+   "file": "dmr-xlx/xlx303.txt",
+   "entries": 26,
+   "names": "CO Severe WX / WIRES-X, SuperFreq / WIRES-X 85, Olympic / Mo"
+  },
+  {
+   "xlx": "304",
+   "file": "dmr-xlx/xlx304.txt",
+   "entries": 10,
+   "names": "Canada Int., Canada Regional, Canada National"
+  },
+  {
+   "xlx": "305",
+   "file": "dmr-xlx/xlx305.txt",
+   "entries": 1,
+   "names": "PENNINE HAM"
+  },
+  {
+   "xlx": "306",
+   "file": "dmr-xlx/xlx306.txt",
+   "entries": 2,
+   "names": "D-Star, Fusion"
+  },
+  {
+   "xlx": "307",
+   "file": "dmr-xlx/xlx307.txt",
+   "entries": 4,
+   "names": "QuadNet Array TC, USA Regional, QuadNet Tech Chat"
+  },
+  {
+   "xlx": "308",
+   "file": "dmr-xlx/xlx308.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "309",
+   "file": "dmr-xlx/xlx309.txt",
+   "entries": 8,
+   "names": "DMR Only, C4FM Only, DMR and C4FM, XLX309 D-Star Group, Brid"
+  },
+  {
+   "xlx": "312",
+   "file": "dmr-xlx/xlx312.txt",
+   "entries": 10,
+   "names": "MOT BatChat, TriState, Midwest, WW English, Illinois, Wiscon"
+  },
+  {
+   "xlx": "313",
+   "file": "dmr-xlx/xlx313.txt",
+   "entries": 10,
+   "names": "Italy Int., Italy Regional, Italy National"
+  },
+  {
+   "xlx": "314",
+   "file": "dmr-xlx/xlx314.txt",
+   "entries": 10,
+   "names": "Argentina-Link, D-Star Only, DMR Only, YSF Only"
+  },
+  {
+   "xlx": "315",
+   "file": "dmr-xlx/xlx315.txt",
+   "entries": 1,
+   "names": "Chicago, IL., National"
+  },
+  {
+   "xlx": "317",
+   "file": "dmr-xlx/xlx317.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "318",
+   "file": "dmr-xlx/xlx318.txt",
+   "entries": 26,
+   "names": "Alpha Rm, Barts Rm, Charlies Rm, Dons Rm, Parrot ECHO Test, "
+  },
+  {
+   "xlx": "320",
+   "file": "dmr-xlx/xlx320.txt",
+   "entries": 10,
+   "names": "-ANDALUCIA-, BADAJOZ, CACERES, D-STAR SPAIN, EXTREMADURA"
+  },
+  {
+   "xlx": "321",
+   "file": "dmr-xlx/xlx321.txt",
+   "entries": 26,
+   "names": "Italy Int., Italy Regional, Italy National, Suedtirol Multip"
+  },
+  {
+   "xlx": "323",
+   "file": "dmr-xlx/xlx323.txt",
+   "entries": 3,
+   "names": "DStar, YSF, DMR"
+  },
+  {
+   "xlx": "324",
+   "file": "dmr-xlx/xlx324.txt",
+   "entries": 1,
+   "names": "All mode"
+  },
+  {
+   "xlx": "326",
+   "file": "dmr-xlx/xlx326.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "327",
+   "file": "dmr-xlx/xlx327.txt",
+   "entries": 1,
+   "names": "All Modes"
+  },
+  {
+   "xlx": "328",
+   "file": "dmr-xlx/xlx328.txt",
+   "entries": 4,
+   "names": "SvxLink Swiss Italian, MULTIPROTOCOLLO ITALIA, SCHWEIZ DEUTS"
+  },
+  {
+   "xlx": "329",
+   "file": "dmr-xlx/xlx329.txt",
+   "entries": 26,
+   "names": "Local Peers, Interlink, Nasu Users, Peanut, Group of Tochigi"
+  },
+  {
+   "xlx": "332",
+   "file": "dmr-xlx/xlx332.txt",
+   "entries": 26,
+   "names": "EXPERIMENTAL, XLX ITALY D-STAR, CISAR ITALIA, ITALY MP, ITAL"
+  },
+  {
+   "xlx": "334",
+   "file": "dmr-xlx/xlx334.txt",
+   "entries": 26,
+   "names": "Alabama Statewide, Alabama Link, ALERT Alabama, Talkgroup 8,"
+  },
+  {
+   "xlx": "335",
+   "file": "dmr-xlx/xlx335.txt",
+   "entries": 10,
+   "names": "USA Int., Yaesu Fusion, USA National"
+  },
+  {
+   "xlx": "337",
+   "file": "dmr-xlx/xlx337.txt",
+   "entries": 26,
+   "names": "SKYWARN, SWLARC, SWLA-LINK, General Chat, Allen Parish, Came"
+  },
+  {
+   "xlx": "339",
+   "file": "dmr-xlx/xlx339.txt",
+   "entries": 16,
+   "names": "Weltweit, AmateurfunkRegion Hann, Deutschland, Region Celle,"
+  },
+  {
+   "xlx": "340",
+   "file": "dmr-xlx/xlx340.txt",
+   "entries": 10,
+   "names": "Puerto Rico Int., D-Star, DMR"
+  },
+  {
+   "xlx": "341",
+   "file": "dmr-xlx/xlx341.txt",
+   "entries": 3,
+   "names": "General Traffic, Tac1, Allstar"
+  },
+  {
+   "xlx": "342",
+   "file": "dmr-xlx/xlx342.txt",
+   "entries": 12,
+   "names": "Reserved for 23CM Repe, Reserved for 70CM Repe, Reserved for"
+  },
+  {
+   "xlx": "344",
+   "file": "dmr-xlx/xlx344.txt",
+   "entries": 10,
+   "names": "Open for DStar, K6EGG DMR and C4FM, K6EGG Live Stream"
+  },
+  {
+   "xlx": "346",
+   "file": "dmr-xlx/xlx346.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "347",
+   "file": "dmr-xlx/xlx347.txt",
+   "entries": 26,
+   "names": "Florida USA Int., General, Emergency, G3 TerminalAP, Central"
+  },
+  {
+   "xlx": "349",
+   "file": "dmr-xlx/xlx349.txt",
+   "entries": 9,
+   "names": "Parrot, HKC / BM 3166218 / FRE, BRANDMEISTER / 3166218, FREE"
+  },
+  {
+   "xlx": "350",
+   "file": "dmr-xlx/xlx350.txt",
+   "entries": 26,
+   "names": "Kanazawa Japan Int., Kanazawa Japan Regiona, Kanazawa Japan "
+  },
+  {
+   "xlx": "357",
+   "file": "dmr-xlx/xlx357.txt",
+   "entries": 10,
+   "names": "your_country Int., your_country Regional, your_country Natio"
+  },
+  {
+   "xlx": "358",
+   "file": "dmr-xlx/xlx358.txt",
+   "entries": 10,
+   "names": "United States Int., United States Regional, United States Na"
+  },
+  {
+   "xlx": "359",
+   "file": "dmr-xlx/xlx359.txt",
+   "entries": 3,
+   "names": "D-Star<=>DMR, DMR BM 28411, Montenegro"
+  },
+  {
+   "xlx": "360",
+   "file": "dmr-xlx/xlx360.txt",
+   "entries": 5,
+   "names": "Alpha, Bravo, Charlie, Delta, Echo Test"
+  },
+  {
+   "xlx": "361",
+   "file": "dmr-xlx/xlx361.txt",
+   "entries": 26,
+   "names": "MODULE A, MY UNITED STATES OF WH, MODULE C, MODULE D, ORLAND"
+  },
+  {
+   "xlx": "362",
+   "file": "dmr-xlx/xlx362.txt",
+   "entries": 8,
+   "names": "BM - 222, D-STAR Local, YSF - 32100, TGIF - 32100, Echo Test"
+  },
+  {
+   "xlx": "365",
+   "file": "dmr-xlx/xlx365.txt",
+   "entries": 26,
+   "names": "XLX Module, XLX Module, XLX Module"
+  },
+  {
+   "xlx": "368",
+   "file": "dmr-xlx/xlx368.txt",
+   "entries": 1,
+   "names": "All Modes"
+  },
+  {
+   "xlx": "369",
+   "file": "dmr-xlx/xlx369.txt",
+   "entries": 1,
+   "names": "FUSION Net"
+  },
+  {
+   "xlx": "370",
+   "file": "dmr-xlx/xlx370.txt",
+   "entries": 1,
+   "names": "Italia / D-Star / Only"
+  },
+  {
+   "xlx": "372",
+   "file": "dmr-xlx/xlx372.txt",
+   "entries": 10,
+   "names": "OCTANE NETWORK / XLX73, OPEN ROOM, DSTAR ONLY, KF0LPT / KING"
+  },
+  {
+   "xlx": "373",
+   "file": "dmr-xlx/xlx373.txt",
+   "entries": 26,
+   "names": "Kyoto Japan Int., Kyoto Japan Regional, Kyoto Japan National"
+  },
+  {
+   "xlx": "375",
+   "file": "dmr-xlx/xlx375.txt",
+   "entries": 5,
+   "names": "DMR + YSF + D-Star + P, Диспетчерская, Local chats of real g"
+  },
+  {
+   "xlx": "377",
+   "file": "dmr-xlx/xlx377.txt",
+   "entries": 6,
+   "names": "Locals, International, Transcoding, Transcoding, YSF Bridge"
+  },
+  {
+   "xlx": "379",
+   "file": "dmr-xlx/xlx379.txt",
+   "entries": 1,
+   "names": "Murphys, Ca. Int."
+  },
+  {
+   "xlx": "380",
+   "file": "dmr-xlx/xlx380.txt",
+   "entries": 10,
+   "names": "Canada Int., Canada Regional, Canada National"
+  },
+  {
+   "xlx": "386",
+   "file": "dmr-xlx/xlx386.txt",
+   "entries": 3,
+   "names": "W4EEE Repeater, Bridge, Misc."
+  },
+  {
+   "xlx": "387",
+   "file": "dmr-xlx/xlx387.txt",
+   "entries": 2,
+   "names": "E7 D-Star CQ-1, DMR Test Module"
+  },
+  {
+   "xlx": "388",
+   "file": "dmr-xlx/xlx388.txt",
+   "entries": 6,
+   "names": "Albury Chat, Beacons, Denmark Chat, Arizona Chat"
+  },
+  {
+   "xlx": "389",
+   "file": "dmr-xlx/xlx389.txt",
+   "entries": 8,
+   "names": "On Patrol Live Fri/ Sa, TGIF 31182 Indianapoli, TGIF 31189 T"
+  },
+  {
+   "xlx": "390",
+   "file": "dmr-xlx/xlx390.txt",
+   "entries": 10,
+   "names": "D-STAR TG 22206"
+  },
+  {
+   "xlx": "393",
+   "file": "dmr-xlx/xlx393.txt",
+   "entries": 26,
+   "names": "International, Beacons, Alternative, Maain, WiresX 10mFM Roo"
+  },
+  {
+   "xlx": "395",
+   "file": "dmr-xlx/xlx395.txt",
+   "entries": 1,
+   "names": "R"
+  },
+  {
+   "xlx": "396",
+   "file": "dmr-xlx/xlx396.txt",
+   "entries": 1,
+   "names": "MULTI"
+  },
+  {
+   "xlx": "398",
+   "file": "dmr-xlx/xlx398.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "399",
+   "file": "dmr-xlx/xlx399.txt",
+   "entries": 5,
+   "names": "Alpha, Bravo, Charlie, Boletín Meteo, Echo Test"
+  },
+  {
+   "xlx": "400",
+   "file": "dmr-xlx/xlx400.txt",
+   "entries": 5,
+   "names": "Alpha, Bravo, Charlie, Delta, Echo Test"
+  },
+  {
+   "xlx": "401",
+   "file": "dmr-xlx/xlx401.txt",
+   "entries": 6,
+   "names": "ASL Node 672820, Philadelphia Hub (ASL, PHL Local Hub (ASL 2"
+  },
+  {
+   "xlx": "403",
+   "file": "dmr-xlx/xlx403.txt",
+   "entries": 20,
+   "names": "INTERNATIONAL, XLX PEER, CANADA WIDE, ALBERTA D-STAR, ALBERT"
+  },
+  {
+   "xlx": "404",
+   "file": "dmr-xlx/xlx404.txt",
+   "entries": 10,
+   "names": "Norway National, South-Norway, DV Multi-link, HAM-Tech, East"
+  },
+  {
+   "xlx": "405",
+   "file": "dmr-xlx/xlx405.txt",
+   "entries": 4,
+   "names": "Multi-Reflector, Stratford & Area, Canada National, Chatham "
+  },
+  {
+   "xlx": "406",
+   "file": "dmr-xlx/xlx406.txt",
+   "entries": 5,
+   "names": "D-Star, YSF Studio B, TG-406, DMR, C4FM"
+  },
+  {
+   "xlx": "407",
+   "file": "dmr-xlx/xlx407.txt",
+   "entries": 10,
+   "names": "United States Int., United States Regional, United States Na"
+  },
+  {
+   "xlx": "408",
+   "file": "dmr-xlx/xlx408.txt",
+   "entries": 5,
+   "names": "D-Star, YSF Studio B, TG-406, DMR, C4FM"
+  },
+  {
+   "xlx": "409",
+   "file": "dmr-xlx/xlx409.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "411",
+   "file": "dmr-xlx/xlx411.txt",
+   "entries": 10,
+   "names": "D-Star Bridged to XLX0, D-Star Local, DMR Local, DMR Bridge "
+  },
+  {
+   "xlx": "412",
+   "file": "dmr-xlx/xlx412.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, Peanut"
+  },
+  {
+   "xlx": "413",
+   "file": "dmr-xlx/xlx413.txt",
+   "entries": 26,
+   "names": "Init, Japan Regional, Japan National, Local, Echo Test, DMR "
+  },
+  {
+   "xlx": "414",
+   "file": "dmr-xlx/xlx414.txt",
+   "entries": 26,
+   "names": "LOCALE, DOLOMITI / BM 222345"
+  },
+  {
+   "xlx": "415",
+   "file": "dmr-xlx/xlx415.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "416",
+   "file": "dmr-xlx/xlx416.txt",
+   "entries": 3,
+   "names": "Canada National, GTA Local, Analog Bridge / ASL 22"
+  },
+  {
+   "xlx": "417",
+   "file": "dmr-xlx/xlx417.txt",
+   "entries": 26,
+   "names": "Link to XLX405A - Mult, Stratford and Area, Canada National"
+  },
+  {
+   "xlx": "419",
+   "file": "dmr-xlx/xlx419.txt",
+   "entries": 26,
+   "names": "Alpha, Bravo, Charlie, Delta, Echo Test, Foxtrot, Golf, Hote"
+  },
+  {
+   "xlx": "420",
+   "file": "dmr-xlx/xlx420.txt",
+   "entries": 1,
+   "names": "Transcoded Linked to A"
+  },
+  {
+   "xlx": "421",
+   "file": "dmr-xlx/xlx421.txt",
+   "entries": 26,
+   "names": "D42101, D42102, D42103, D42104, D42105, D42106, D42107, D421"
+  },
+  {
+   "xlx": "423",
+   "file": "dmr-xlx/xlx423.txt",
+   "entries": 2,
+   "names": "OVARC Local Reflector, OVPD Reflector 444.100"
+  },
+  {
+   "xlx": "424",
+   "file": "dmr-xlx/xlx424.txt",
+   "entries": 26,
+   "names": "Dstar 424, DMR 424, C 424, Maroc, Ecrin, POTA-INFO, SOTA-INF"
+  },
+  {
+   "xlx": "425",
+   "file": "dmr-xlx/xlx425.txt",
+   "entries": 26,
+   "names": "Italy INT., D-STAR ITALIA, SIRACUSA, MP ITALIA, CATANIA, PAL"
+  },
+  {
+   "xlx": "426",
+   "file": "dmr-xlx/xlx426.txt",
+   "entries": 1,
+   "names": "Durango"
+  },
+  {
+   "xlx": "427",
+   "file": "dmr-xlx/xlx427.txt",
+   "entries": 3,
+   "names": "D-STAR TEST A, Mult-Ref, D-STAR TEST C"
+  },
+  {
+   "xlx": "428",
+   "file": "dmr-xlx/xlx428.txt",
+   "entries": 4,
+   "names": "D-STAR Gateway / AllSt, United States Regional, United State"
+  },
+  {
+   "xlx": "429",
+   "file": "dmr-xlx/xlx429.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, DMR/YSF, D-Star"
+  },
+  {
+   "xlx": "430",
+   "file": "dmr-xlx/xlx430.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, XLX758/833, XLX9"
+  },
+  {
+   "xlx": "431",
+   "file": "dmr-xlx/xlx431.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "432",
+   "file": "dmr-xlx/xlx432.txt",
+   "entries": 26,
+   "names": "Australia Int., Australia Regional, M17 Project, Worldwide P"
+  },
+  {
+   "xlx": "433",
+   "file": "dmr-xlx/xlx433.txt",
+   "entries": 8,
+   "names": "G3 Terminal Mode, C4FM, D-Star, DMR, D-Star, D-Star, D-Star,"
+  },
+  {
+   "xlx": "434",
+   "file": "dmr-xlx/xlx434.txt",
+   "entries": 2,
+   "names": "Zulú Radio, D-STAR"
+  },
+  {
+   "xlx": "435",
+   "file": "dmr-xlx/xlx435.txt",
+   "entries": 26,
+   "names": "Module A, Module B, Module C, Module D, Module E, Module F, "
+  },
+  {
+   "xlx": "439",
+   "file": "dmr-xlx/xlx439.txt",
+   "entries": 26,
+   "names": "SOLO / D-STAR / NO / T, SOLO / D-STAR / NO / T, SOLO / D-STA"
+  },
+  {
+   "xlx": "440",
+   "file": "dmr-xlx/xlx440.txt",
+   "entries": 10,
+   "names": "OITA Local, Local, Inter Link, Echo Test"
+  },
+  {
+   "xlx": "441",
+   "file": "dmr-xlx/xlx441.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "442",
+   "file": "dmr-xlx/xlx442.txt",
+   "entries": 10,
+   "names": "Alpha-Int., Bravo-Regional, Charlie-National, Default, Echo "
+  },
+  {
+   "xlx": "443",
+   "file": "dmr-xlx/xlx443.txt",
+   "entries": 1,
+   "names": "ex I20 ex I42 DMR<->D*"
+  },
+  {
+   "xlx": "445",
+   "file": "dmr-xlx/xlx445.txt",
+   "entries": 1,
+   "names": "USA Int."
+  },
+  {
+   "xlx": "448",
+   "file": "dmr-xlx/xlx448.txt",
+   "entries": 10,
+   "names": "Wisconsin, USA Int., Wisconsin, USA Regiona, Wisconsin, USA "
+  },
+  {
+   "xlx": "449",
+   "file": "dmr-xlx/xlx449.txt",
+   "entries": 26,
+   "names": "United States Int., United States Regional, United States Na"
+  },
+  {
+   "xlx": "451",
+   "file": "dmr-xlx/xlx451.txt",
+   "entries": 10,
+   "names": "Dies und Das, YSF Room, D-Star Room"
+  },
+  {
+   "xlx": "452",
+   "file": "dmr-xlx/xlx452.txt",
+   "entries": 10,
+   "names": "Murman Int., Murman Regional, Murman National"
+  },
+  {
+   "xlx": "453",
+   "file": "dmr-xlx/xlx453.txt",
+   "entries": 6,
+   "names": "Int.Peers, Hong Kong, Regional, Hong Kong, National, Hong Ko"
+  },
+  {
+   "xlx": "454",
+   "file": "dmr-xlx/xlx454.txt",
+   "entries": 1,
+   "names": "Hong Kong (Local) Tran"
+  },
+  {
+   "xlx": "456",
+   "file": "dmr-xlx/xlx456.txt",
+   "entries": 10,
+   "names": "D*DL-WEST -, D*DL-NORD -, D*OV-O38 -, D*RHEINL. -, D*23CM RP"
+  },
+  {
+   "xlx": "457",
+   "file": "dmr-xlx/xlx457.txt",
+   "entries": 10,
+   "names": "US-KCWide, US-KCLocal"
+  },
+  {
+   "xlx": "458",
+   "file": "dmr-xlx/xlx458.txt",
+   "entries": 1,
+   "names": "KansasCityWide"
+  },
+  {
+   "xlx": "459",
+   "file": "dmr-xlx/xlx459.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "460",
+   "file": "dmr-xlx/xlx460.txt",
+   "entries": 10,
+   "names": "YSF"
+  },
+  {
+   "xlx": "463",
+   "file": "dmr-xlx/xlx463.txt",
+   "entries": 1,
+   "names": "Czech Republic Int."
+  },
+  {
+   "xlx": "470",
+   "file": "dmr-xlx/xlx470.txt",
+   "entries": 1,
+   "names": "OMISS Main"
+  },
+  {
+   "xlx": "475",
+   "file": "dmr-xlx/xlx475.txt",
+   "entries": 1,
+   "names": "EchoTest"
+  },
+  {
+   "xlx": "477",
+   "file": "dmr-xlx/xlx477.txt",
+   "entries": 1,
+   "names": "DSTAR"
+  },
+  {
+   "xlx": "479",
+   "file": "dmr-xlx/xlx479.txt",
+   "entries": 1,
+   "names": "OTR/Walmart"
+  },
+  {
+   "xlx": "480",
+   "file": "dmr-xlx/xlx480.txt",
+   "entries": 5,
+   "names": "Future Ambe, Dstar, Private, Echo Test, Dmr"
+  },
+  {
+   "xlx": "482",
+   "file": "dmr-xlx/xlx482.txt",
+   "entries": 26,
+   "names": "GB Int., Multimode NXDN:TG482, GB National"
+  },
+  {
+   "xlx": "483",
+   "file": "dmr-xlx/xlx483.txt",
+   "entries": 1,
+   "names": "Pine Grove, Int."
+  },
+  {
+   "xlx": "484",
+   "file": "dmr-xlx/xlx484.txt",
+   "entries": 10,
+   "names": "HamTech, LD3TD-speilet, Tønsberg, Horten, Test, ECHO"
+  },
+  {
+   "xlx": "485",
+   "file": "dmr-xlx/xlx485.txt",
+   "entries": 10,
+   "names": "Lounge, Ragchew, CLT Digi-Loop"
+  },
+  {
+   "xlx": "486",
+   "file": "dmr-xlx/xlx486.txt",
+   "entries": 9,
+   "names": "D-STAR, D-STAR, YSF 33486, BM TG 2080071, G3"
+  },
+  {
+   "xlx": "489",
+   "file": "dmr-xlx/xlx489.txt",
+   "entries": 5,
+   "names": "Main TC, USA Regional TC, XLX Module TC, XLX Module TC, XLX "
+  },
+  {
+   "xlx": "490",
+   "file": "dmr-xlx/xlx490.txt",
+   "entries": 5,
+   "names": "International, Regional DStar, DMR, Trans Coding, Module E"
+  },
+  {
+   "xlx": "494",
+   "file": "dmr-xlx/xlx494.txt",
+   "entries": 10,
+   "names": "United States Int., United States Regional, United States Na"
+  },
+  {
+   "xlx": "497",
+   "file": "dmr-xlx/xlx497.txt",
+   "entries": 10,
+   "names": "The Int., The Regional, Algemene conference, Experimental"
+  },
+  {
+   "xlx": "499",
+   "file": "dmr-xlx/xlx499.txt",
+   "entries": 26,
+   "names": "(International), Japan Regional, Japan National, GateWay TES"
+  },
+  {
+   "xlx": "500",
+   "file": "dmr-xlx/xlx500.txt",
+   "entries": 26,
+   "names": "General Use, BM TG5050, BM TG50526, BM TG505, Echo Test, BM "
+  },
+  {
+   "xlx": "501",
+   "file": "dmr-xlx/xlx501.txt",
+   "entries": 3,
+   "names": "D-STAR ONLY, EL SALVADOR, CENTRO AMERICA"
+  },
+  {
+   "xlx": "502",
+   "file": "dmr-xlx/xlx502.txt",
+   "entries": 2,
+   "names": "Regional DSTAR Only, Guatemala National"
+  },
+  {
+   "xlx": "503",
+   "file": "dmr-xlx/xlx503.txt",
+   "entries": 10,
+   "names": "US-KCWide, US-KCLocal"
+  },
+  {
+   "xlx": "504",
+   "file": "dmr-xlx/xlx504.txt",
+   "entries": 3,
+   "names": "HONDURAS - DMR+ TG708, CENTROAMERICA-DMR+ TG7, DSTAR DCS 018"
+  },
+  {
+   "xlx": "505",
+   "file": "dmr-xlx/xlx505.txt",
+   "entries": 2,
+   "names": "Thailand National, Echo"
+  },
+  {
+   "xlx": "506",
+   "file": "dmr-xlx/xlx506.txt",
+   "entries": 26,
+   "names": "Ehime Japan Int., Ehime Japan Regional, Module C, D-STAR Onl"
+  },
+  {
+   "xlx": "507",
+   "file": "dmr-xlx/xlx507.txt",
+   "entries": 4,
+   "names": "PANAMA HUB YSF TC, ZONA HP TC, CENTRO AMERICA TC, BM TG 7147"
+  },
+  {
+   "xlx": "510",
+   "file": "dmr-xlx/xlx510.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "511",
+   "file": "dmr-xlx/xlx511.txt",
+   "entries": 2,
+   "names": "D-Star,YSF,TG29320,WIR, D-Star,YSF,TG293"
+  },
+  {
+   "xlx": "512",
+   "file": "dmr-xlx/xlx512.txt",
+   "entries": 10,
+   "names": "United States Int., United States Regional, United States Na"
+  },
+  {
+   "xlx": "513",
+   "file": "dmr-xlx/xlx513.txt",
+   "entries": 5,
+   "names": "All Modes TC, RadioVampiros TC, Temp Meeting, Enlace, Prueba"
+  },
+  {
+   "xlx": "514",
+   "file": "dmr-xlx/xlx514.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "515",
+   "file": "dmr-xlx/xlx515.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "516",
+   "file": "dmr-xlx/xlx516.txt",
+   "entries": 6,
+   "names": "XLX516A, YSF-46004, XLX055C, XLX516D"
+  },
+  {
+   "xlx": "517",
+   "file": "dmr-xlx/xlx517.txt",
+   "entries": 5,
+   "names": "Multimode, DMR, YSF Chat 2, Y, Temp Meeting"
+  },
+  {
+   "xlx": "518",
+   "file": "dmr-xlx/xlx518.txt",
+   "entries": 26,
+   "names": "International., Germany Regional, Ruhrpott, Test, DMR D-Star"
+  },
+  {
+   "xlx": "519",
+   "file": "dmr-xlx/xlx519.txt",
+   "entries": 10,
+   "names": "Canada Int., Canada Regional, Canada National, French, Solde"
+  },
+  {
+   "xlx": "520",
+   "file": "dmr-xlx/xlx520.txt",
+   "entries": 26,
+   "names": "Module, Module, Module, Module, Module, Module, Module, Modu"
+  },
+  {
+   "xlx": "522",
+   "file": "dmr-xlx/xlx522.txt",
+   "entries": 7,
+   "names": ""
+  },
+  {
+   "xlx": "524",
+   "file": "dmr-xlx/xlx524.txt",
+   "entries": 2,
+   "names": "Lancs-Reflector, NWDG"
+  },
+  {
+   "xlx": "525",
+   "file": "dmr-xlx/xlx525.txt",
+   "entries": 5,
+   "names": "DMR TGIF TG 315 with T, AA4RV DStar Repeaters, Open Use with"
+  },
+  {
+   "xlx": "528",
+   "file": "dmr-xlx/xlx528.txt",
+   "entries": 26,
+   "names": "Mod A Era Valle dei Te, Italia, Caltanissetta, D, Experiment"
+  },
+  {
+   "xlx": "529",
+   "file": "dmr-xlx/xlx529.txt",
+   "entries": 14,
+   "names": "ERA Valle dei Templi, ITALIA, AGRIGENTO, CALTANISSETTA, CATA"
+  },
+  {
+   "xlx": "530",
+   "file": "dmr-xlx/xlx530.txt",
+   "entries": 26,
+   "names": "DStar Only Connections, DStar Only Connections, ZL-530 Natio"
+  },
+  {
+   "xlx": "533",
+   "file": "dmr-xlx/xlx533.txt",
+   "entries": 26,
+   "names": "Belgium Int., Belgique, France, Local, P25, Perroquet, B-ear"
+  },
+  {
+   "xlx": "535",
+   "file": "dmr-xlx/xlx535.txt",
+   "entries": 26,
+   "names": "Alpha, Beacons, YSF Interlink, Main, Echo Test, Foxtrot, Gol"
+  },
+  {
+   "xlx": "538",
+   "file": "dmr-xlx/xlx538.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, National Japan, Dstar<->YSF JP N"
+  },
+  {
+   "xlx": "540",
+   "file": "dmr-xlx/xlx540.txt",
+   "entries": 3,
+   "names": "Monterrey Int., Monterrey Regional, Monterrey National"
+  },
+  {
+   "xlx": "543",
+   "file": "dmr-xlx/xlx543.txt",
+   "entries": 10,
+   "names": "D-star, DMR, C4FM, Transcoding D-STAR,C4F, Prazno, DMR TG219"
+  },
+  {
+   "xlx": "545",
+   "file": "dmr-xlx/xlx545.txt",
+   "entries": 1,
+   "names": "PA State Wide Cross Mo"
+  },
+  {
+   "xlx": "546",
+   "file": "dmr-xlx/xlx546.txt",
+   "entries": 10,
+   "names": "United States Int., United States Regional, United States Na"
+  },
+  {
+   "xlx": "547",
+   "file": "dmr-xlx/xlx547.txt",
+   "entries": 1,
+   "names": "KAPIHAN"
+  },
+  {
+   "xlx": "548",
+   "file": "dmr-xlx/xlx548.txt",
+   "entries": 4,
+   "names": "Module A, Module B, Module C, Module D"
+  },
+  {
+   "xlx": "551",
+   "file": "dmr-xlx/xlx551.txt",
+   "entries": 5,
+   "names": "独立语音, 数据传输, TG460551多模互联, 其他, 鹦鹉模式"
+  },
+  {
+   "xlx": "555",
+   "file": "dmr-xlx/xlx555.txt",
+   "entries": 6,
+   "names": "International, DB0NDR D-Star Hamburg-, HotSpot-Chat, Interli"
+  },
+  {
+   "xlx": "559",
+   "file": "dmr-xlx/xlx559.txt",
+   "entries": 10,
+   "names": "Inter., DMR, C4FM, D-Star"
+  },
+  {
+   "xlx": "560",
+   "file": "dmr-xlx/xlx560.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "561",
+   "file": "dmr-xlx/xlx561.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "564",
+   "file": "dmr-xlx/xlx564.txt",
+   "entries": 5,
+   "names": "Alpha, Bravo, Charlie, Delta, Echo Test"
+  },
+  {
+   "xlx": "565",
+   "file": "dmr-xlx/xlx565.txt",
+   "entries": 10,
+   "names": "General Use, BVARS YSF DMR, BVARS D-STAR, D-Star, Chat 1, Ch"
+  },
+  {
+   "xlx": "567",
+   "file": "dmr-xlx/xlx567.txt",
+   "entries": 6,
+   "names": "DMR, YSF, D-Star, Free to use, Free to use, Free to use"
+  },
+  {
+   "xlx": "568",
+   "file": "dmr-xlx/xlx568.txt",
+   "entries": 5,
+   "names": "Module, Module, Suratthani, Module, Module"
+  },
+  {
+   "xlx": "569",
+   "file": "dmr-xlx/xlx569.txt",
+   "entries": 9,
+   "names": "Internazionale, Nazionale, Siracusa, Libero, Catania, Palerm"
+  },
+  {
+   "xlx": "573",
+   "file": "dmr-xlx/xlx573.txt",
+   "entries": 3,
+   "names": "DMR, YSF, OTHER"
+  },
+  {
+   "xlx": "575",
+   "file": "dmr-xlx/xlx575.txt",
+   "entries": 10,
+   "names": "New Mexico / Multiprot, Northern / New Mexico, KD8IFI D-STAR"
+  },
+  {
+   "xlx": "578",
+   "file": "dmr-xlx/xlx578.txt",
+   "entries": 3,
+   "names": "Module A Transcoding, Module B, Module C"
+  },
+  {
+   "xlx": "580",
+   "file": "dmr-xlx/xlx580.txt",
+   "entries": 26,
+   "names": "Kanazawa Japan Int., Kanazawa Japan Regiona, Kanazawa Japan "
+  },
+  {
+   "xlx": "581",
+   "file": "dmr-xlx/xlx581.txt",
+   "entries": 5,
+   "names": "YSF - BR-XLX581, BEACONS, D-STAR - Voice, D-STAR - Data, ECH"
+  },
+  {
+   "xlx": "583",
+   "file": "dmr-xlx/xlx583.txt",
+   "entries": 26,
+   "names": "JAPAN Int., JAPAN Regional, JAPAN National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "585",
+   "file": "dmr-xlx/xlx585.txt",
+   "entries": 26,
+   "names": "MODULO TECNICO 💡🛠️🧠💪🚧, ITALIA D-STAR, IT-MULTI-NET, ITALIA D"
+  },
+  {
+   "xlx": "587",
+   "file": "dmr-xlx/xlx587.txt",
+   "entries": 3,
+   "names": "USA Int., USA National"
+  },
+  {
+   "xlx": "590",
+   "file": "dmr-xlx/xlx590.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National"
+  },
+  {
+   "xlx": "595",
+   "file": "dmr-xlx/xlx595.txt",
+   "entries": 10,
+   "names": "ERA Valle dei Templi, XLX-BAT MP, Cisar Italia, D-Star FVG, "
+  },
+  {
+   "xlx": "598",
+   "file": "dmr-xlx/xlx598.txt",
+   "entries": 5,
+   "names": "Local Traffic, YSF Traffic, DMR Traffic, Allstarlink, D-Star"
+  },
+  {
+   "xlx": "599",
+   "file": "dmr-xlx/xlx599.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "601",
+   "file": "dmr-xlx/xlx601.txt",
+   "entries": 1,
+   "names": "Alpha"
+  },
+  {
+   "xlx": "602",
+   "file": "dmr-xlx/xlx602.txt",
+   "entries": 26,
+   "names": "Local, Private, Local, DMR-France, Reserve, Reserve, Reserve"
+  },
+  {
+   "xlx": "604",
+   "file": "dmr-xlx/xlx604.txt",
+   "entries": 26,
+   "names": "Scotland Int., Scotland Regional, Camb-Dstar, FM-Link, Scot "
+  },
+  {
+   "xlx": "607",
+   "file": "dmr-xlx/xlx607.txt",
+   "entries": 10,
+   "names": "DMR/YSF Default"
+  },
+  {
+   "xlx": "608",
+   "file": "dmr-xlx/xlx608.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "610",
+   "file": "dmr-xlx/xlx610.txt",
+   "entries": 10,
+   "names": "International, DSTAR Trieste, DSTAR FVG, DMR Trieste, DMR FV"
+  },
+  {
+   "xlx": "616",
+   "file": "dmr-xlx/xlx616.txt",
+   "entries": 26,
+   "names": "China Int., China Regional, China National"
+  },
+  {
+   "xlx": "618",
+   "file": "dmr-xlx/xlx618.txt",
+   "entries": 26,
+   "names": "XLX886A Link, East Coast Reflector S, CQ UK, Fireside Networ"
+  },
+  {
+   "xlx": "620",
+   "file": "dmr-xlx/xlx620.txt",
+   "entries": 2,
+   "names": "Yamato DMR (4004), Peanut"
+  },
+  {
+   "xlx": "621",
+   "file": "dmr-xlx/xlx621.txt",
+   "entries": 1,
+   "names": "HRCCLINK"
+  },
+  {
+   "xlx": "626",
+   "file": "dmr-xlx/xlx626.txt",
+   "entries": 3,
+   "names": "INACTIVE, 3.907 Group, INACTIVE"
+  },
+  {
+   "xlx": "630",
+   "file": "dmr-xlx/xlx630.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "632",
+   "file": "dmr-xlx/xlx632.txt",
+   "entries": 10,
+   "names": "Minnesota, CG Aux"
+  },
+  {
+   "xlx": "634",
+   "file": "dmr-xlx/xlx634.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "635",
+   "file": "dmr-xlx/xlx635.txt",
+   "entries": 3,
+   "names": "Lokal TC, Linktest TC, Echo TC"
+  },
+  {
+   "xlx": "636",
+   "file": "dmr-xlx/xlx636.txt",
+   "entries": 1,
+   "names": "Digital MultiMode"
+  },
+  {
+   "xlx": "637",
+   "file": "dmr-xlx/xlx637.txt",
+   "entries": 5,
+   "names": "Alpha, Bravo, Charlie, Delta, Echo Test"
+  },
+  {
+   "xlx": "639",
+   "file": "dmr-xlx/xlx639.txt",
+   "entries": 26,
+   "names": "International, Beacons, Alternative, Maain"
+  },
+  {
+   "xlx": "640",
+   "file": "dmr-xlx/xlx640.txt",
+   "entries": 1,
+   "names": "Canada Regional"
+  },
+  {
+   "xlx": "647",
+   "file": "dmr-xlx/xlx647.txt",
+   "entries": 26,
+   "names": "Thailand Int., Thailand Regional, Dstar only, Peering XLX911"
+  },
+  {
+   "xlx": "649",
+   "file": "dmr-xlx/xlx649.txt",
+   "entries": 1,
+   "names": "United States Int."
+  },
+  {
+   "xlx": "655",
+   "file": "dmr-xlx/xlx655.txt",
+   "entries": 6,
+   "names": "International, South Africa Regional, South Africa National,"
+  },
+  {
+   "xlx": "656",
+   "file": "dmr-xlx/xlx656.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "660",
+   "file": "dmr-xlx/xlx660.txt",
+   "entries": 26,
+   "names": "DStar Sub., DStar Sub., DStar Sub., DMR main, Test (No Echo)"
+  },
+  {
+   "xlx": "661",
+   "file": "dmr-xlx/xlx661.txt",
+   "entries": 26,
+   "names": "Sub, Sub, Main, DMR Main, DStar Main, YSF XLX661"
+  },
+  {
+   "xlx": "662",
+   "file": "dmr-xlx/xlx662.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "665",
+   "file": "dmr-xlx/xlx665.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "666",
+   "file": "dmr-xlx/xlx666.txt",
+   "entries": 26,
+   "names": "International, Wales Regional, Wales National, Wales, Extend"
+  },
+  {
+   "xlx": "667",
+   "file": "dmr-xlx/xlx667.txt",
+   "entries": 7,
+   "names": "DStar-ARN, Bravo, YSF-DMR-DStar, DStar Only, Echo Test, Foxt"
+  },
+  {
+   "xlx": "668",
+   "file": "dmr-xlx/xlx668.txt",
+   "entries": 3,
+   "names": "US-WCARS-CROSSMODE-URF, US-WCARS-DMR-URF668, ECHO"
+  },
+  {
+   "xlx": "669",
+   "file": "dmr-xlx/xlx669.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "672",
+   "file": "dmr-xlx/xlx672.txt",
+   "entries": 5,
+   "names": "Module A, Module B, Module C, Module D, Pi-Star Multi"
+  },
+  {
+   "xlx": "673",
+   "file": "dmr-xlx/xlx673.txt",
+   "entries": 26,
+   "names": "45 Peers(JP), 50 Peers(JP), 50 Peers(JP), Echo Test, 37 Peer"
+  },
+  {
+   "xlx": "676",
+   "file": "dmr-xlx/xlx676.txt",
+   "entries": 4,
+   "names": "All-Call, MRR 1, MRR 2, Midwest Chat"
+  },
+  {
+   "xlx": "678",
+   "file": "dmr-xlx/xlx678.txt",
+   "entries": 18,
+   "names": "General, Peanut, GB7RN, Chat 1, Chat 2, Chat 3, Chat 4, Chat"
+  },
+  {
+   "xlx": "679",
+   "file": "dmr-xlx/xlx679.txt",
+   "entries": 2,
+   "names": "United States Int., United States Regional"
+  },
+  {
+   "xlx": "680",
+   "file": "dmr-xlx/xlx680.txt",
+   "entries": 26,
+   "names": "Kanazawa Japan Int., Kanazawa Japan Regiona, Kanazawa Japan "
+  },
+  {
+   "xlx": "681",
+   "file": "dmr-xlx/xlx681.txt",
+   "entries": 10,
+   "names": "Alpha, Bravo, Charlie, Delta, Echo Test, Foxtrot, Golf, Hote"
+  },
+  {
+   "xlx": "687",
+   "file": "dmr-xlx/xlx687.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "690",
+   "file": "dmr-xlx/xlx690.txt",
+   "entries": 26,
+   "names": "ODC YSF Reflector, ODC D-Star Data, ODC - Experemental, ODC "
+  },
+  {
+   "xlx": "697",
+   "file": "dmr-xlx/xlx697.txt",
+   "entries": 4,
+   "names": "ICOM D-STAR MODE ROOM, YAESU YSF MODE ROOM, DMR MODE ROOM, O"
+  },
+  {
+   "xlx": "698",
+   "file": "dmr-xlx/xlx698.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, Echo Test, DMR+4"
+  },
+  {
+   "xlx": "699",
+   "file": "dmr-xlx/xlx699.txt",
+   "entries": 26,
+   "names": "Worldwide, SM Ragchew B, SM Call only, Delta, Traffic 1, SM "
+  },
+  {
+   "xlx": "701",
+   "file": "dmr-xlx/xlx701.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "704",
+   "file": "dmr-xlx/xlx704.txt",
+   "entries": 4,
+   "names": "D-STAR-LINK, D-STAR-STANDALONE, PIPELINE YSF, DMR-704-D-TG-6"
+  },
+  {
+   "xlx": "705",
+   "file": "dmr-xlx/xlx705.txt",
+   "entries": 26,
+   "names": "Local, Japan Regional, Japan National, G/W Test, Echo Test, "
+  },
+  {
+   "xlx": "706",
+   "file": "dmr-xlx/xlx706.txt",
+   "entries": 7,
+   "names": "A RC CRAS / El Salvado, B, C 773RG TG222059 / YSF, D TEST, E"
+  },
+  {
+   "xlx": "708",
+   "file": "dmr-xlx/xlx708.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "711",
+   "file": "dmr-xlx/xlx711.txt",
+   "entries": 10,
+   "names": "PARKING, NETS, CONNECTED USERS, CLASSIFIED"
+  },
+  {
+   "xlx": "713",
+   "file": "dmr-xlx/xlx713.txt",
+   "entries": 3,
+   "names": "Technical, Ragchew, Testing"
+  },
+  {
+   "xlx": "714",
+   "file": "dmr-xlx/xlx714.txt",
+   "entries": 26,
+   "names": "International, C4FM XCD, DMR XCD, DStar XCD"
+  },
+  {
+   "xlx": "715",
+   "file": "dmr-xlx/xlx715.txt",
+   "entries": 10,
+   "names": "DPLUS, CATALUNYA Regional, BM-TG21460"
+  },
+  {
+   "xlx": "716",
+   "file": "dmr-xlx/xlx716.txt",
+   "entries": 10,
+   "names": "Peru Int., Rimay TG 7160, Peru National"
+  },
+  {
+   "xlx": "718",
+   "file": "dmr-xlx/xlx718.txt",
+   "entries": 16,
+   "names": "10|Tgif 22406 dgid_10, 18|YCS222-BM 2220066*, 12|Bar Mario c"
+  },
+  {
+   "xlx": "719",
+   "file": "dmr-xlx/xlx719.txt",
+   "entries": 10,
+   "names": "Costa Rica Int., Costa Rica Regional, Costa Rica National"
+  },
+  {
+   "xlx": "721",
+   "file": "dmr-xlx/xlx721.txt",
+   "entries": 1,
+   "names": "Transcode Module"
+  },
+  {
+   "xlx": "722",
+   "file": "dmr-xlx/xlx722.txt",
+   "entries": 4,
+   "names": "RKARES (Bridged), Dstar, DMR, YSF"
+  },
+  {
+   "xlx": "723",
+   "file": "dmr-xlx/xlx723.txt",
+   "entries": 7,
+   "names": "Greece Int., Greece Regional, Greece National, DMR/Data, Tes"
+  },
+  {
+   "xlx": "727",
+   "file": "dmr-xlx/xlx727.txt",
+   "entries": 26,
+   "names": "Thailand Regional, D*<=>YSF<=>DMR, XLX Nexus / YSF 57146"
+  },
+  {
+   "xlx": "729",
+   "file": "dmr-xlx/xlx729.txt",
+   "entries": 26,
+   "names": ""
+  },
+  {
+   "xlx": "730",
+   "file": "dmr-xlx/xlx730.txt",
+   "entries": 5,
+   "names": "D-Star, EMCOMM, BM730, CHILE-LINK, CL-LINK"
+  },
+  {
+   "xlx": "732",
+   "file": "dmr-xlx/xlx732.txt",
+   "entries": 10,
+   "names": "XLX732 MAIN / ASL 5924, D-STAR / ONLY / DG-ID:, Charlie / / "
+  },
+  {
+   "xlx": "734",
+   "file": "dmr-xlx/xlx734.txt",
+   "entries": 4,
+   "names": "Main TC, Venezuela Regional TC, International TC, test TC"
+  },
+  {
+   "xlx": "737",
+   "file": "dmr-xlx/xlx737.txt",
+   "entries": 4,
+   "names": "Greece Int., Greece Regional, Greece National, ECHO"
+  },
+  {
+   "xlx": "738",
+   "file": "dmr-xlx/xlx738.txt",
+   "entries": 10,
+   "names": "Main, Local Chat, Echo Test"
+  },
+  {
+   "xlx": "741",
+   "file": "dmr-xlx/xlx741.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "742",
+   "file": "dmr-xlx/xlx742.txt",
+   "entries": 3,
+   "names": "ADN TC, BM TC, Local TC"
+  },
+  {
+   "xlx": "743",
+   "file": "dmr-xlx/xlx743.txt",
+   "entries": 3,
+   "names": "DStar, Fusion, AMERINET NETWORK BRIDG"
+  },
+  {
+   "xlx": "745",
+   "file": "dmr-xlx/xlx745.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, Peanut"
+  },
+  {
+   "xlx": "747",
+   "file": "dmr-xlx/xlx747.txt",
+   "entries": 10,
+   "names": "Germany Int., Germany Regional, Germany National"
+  },
+  {
+   "xlx": "748",
+   "file": "dmr-xlx/xlx748.txt",
+   "entries": 26,
+   "names": "Links, Beacons, Secondary, Main, Echo"
+  },
+  {
+   "xlx": "749",
+   "file": "dmr-xlx/xlx749.txt",
+   "entries": 26,
+   "names": "D*STAR Connect, Waffle Group, DX-LINK, WDRG XLX042D, Experim"
+  },
+  {
+   "xlx": "750",
+   "file": "dmr-xlx/xlx750.txt",
+   "entries": 26,
+   "names": "TG53020, DMR+ WW TG1, XLX751 TG53050, XLX750 TG53099, Blind "
+  },
+  {
+   "xlx": "751",
+   "file": "dmr-xlx/xlx751.txt",
+   "entries": 10,
+   "names": "Australia Int., Australia Regional, Australia National"
+  },
+  {
+   "xlx": "755",
+   "file": "dmr-xlx/xlx755.txt",
+   "entries": 6,
+   "names": "XLX International (int, XLX France (interlinks, D-Star Franc"
+  },
+  {
+   "xlx": "757",
+   "file": "dmr-xlx/xlx757.txt",
+   "entries": 2,
+   "names": "QuadNet Array, QuadNet Tech Chat"
+  },
+  {
+   "xlx": "758",
+   "file": "dmr-xlx/xlx758.txt",
+   "entries": 2,
+   "names": "D-STAR, YSF-room"
+  },
+  {
+   "xlx": "759",
+   "file": "dmr-xlx/xlx759.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, Sendai, Echo Tes"
+  },
+  {
+   "xlx": "760",
+   "file": "dmr-xlx/xlx760.txt",
+   "entries": 1,
+   "names": "Halo-Halo Network DSta"
+  },
+  {
+   "xlx": "767",
+   "file": "dmr-xlx/xlx767.txt",
+   "entries": 26,
+   "names": "Local, XLX/Peanut, YSF onry"
+  },
+  {
+   "xlx": "768",
+   "file": "dmr-xlx/xlx768.txt",
+   "entries": 10,
+   "names": "Portugal Int., Portugal Regional, Portugal National, DMR"
+  },
+  {
+   "xlx": "770",
+   "file": "dmr-xlx/xlx770.txt",
+   "entries": 26,
+   "names": "Abroad, JA room, JA peer, JA peer, Echo, JPHC"
+  },
+  {
+   "xlx": "771",
+   "file": "dmr-xlx/xlx771.txt",
+   "entries": 26,
+   "names": "Korea Int., Korea Regional, Korea National"
+  },
+  {
+   "xlx": "772",
+   "file": "dmr-xlx/xlx772.txt",
+   "entries": 10,
+   "names": "Korea Int., Korea Regional, Korea National"
+  },
+  {
+   "xlx": "773",
+   "file": "dmr-xlx/xlx773.txt",
+   "entries": 26,
+   "names": "Test, Italia / DSTAR PURO, 773 Local TG222773, Italia MP, RN"
+  },
+  {
+   "xlx": "774",
+   "file": "dmr-xlx/xlx774.txt",
+   "entries": 10,
+   "names": "D-Star 1.2 Ghz, South Western Quebec |, ADK Multimode Reflec"
+  },
+  {
+   "xlx": "775",
+   "file": "dmr-xlx/xlx775.txt",
+   "entries": 26,
+   "names": "ARI BM / TG22288, NO APP! TG222888, ECHO TEST, HB9FG RAF Mul"
+  },
+  {
+   "xlx": "776",
+   "file": "dmr-xlx/xlx776.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National"
+  },
+  {
+   "xlx": "777",
+   "file": "dmr-xlx/xlx777.txt",
+   "entries": 2,
+   "names": "Digital MultiMode, ECHO"
+  },
+  {
+   "xlx": "778",
+   "file": "dmr-xlx/xlx778.txt",
+   "entries": 4,
+   "names": "PL HBLink / DMR, D-Sta, HBLink / lokalny, Multi-Room /, Kutn"
+  },
+  {
+   "xlx": "781",
+   "file": "dmr-xlx/xlx781.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "786",
+   "file": "dmr-xlx/xlx786.txt",
+   "entries": 3,
+   "names": "K9LVN D-STAR / AllStar, BrandMeister parrot 99, TGIF parrot "
+  },
+  {
+   "xlx": "787",
+   "file": "dmr-xlx/xlx787.txt",
+   "entries": 8,
+   "names": "· D-Star Austria Net, · D-Star Secondary Net, · D-Star / DMR"
+  },
+  {
+   "xlx": "790",
+   "file": "dmr-xlx/xlx790.txt",
+   "entries": 8,
+   "names": "Netherlands Int., Netherlands Regional, Netherlands National"
+  },
+  {
+   "xlx": "792",
+   "file": "dmr-xlx/xlx792.txt",
+   "entries": 2,
+   "names": "Local, Test"
+  },
+  {
+   "xlx": "794",
+   "file": "dmr-xlx/xlx794.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "797",
+   "file": "dmr-xlx/xlx797.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "798",
+   "file": "dmr-xlx/xlx798.txt",
+   "entries": 4,
+   "names": "Local, Bulgaria Regional, Bulgaria National, Free conversati"
+  },
+  {
+   "xlx": "799",
+   "file": "dmr-xlx/xlx799.txt",
+   "entries": 10,
+   "names": "XLX Module, FreeDMR-BG, ADN-BG"
+  },
+  {
+   "xlx": "800",
+   "file": "dmr-xlx/xlx800.txt",
+   "entries": 1,
+   "names": "Mixed"
+  },
+  {
+   "xlx": "801",
+   "file": "dmr-xlx/xlx801.txt",
+   "entries": 3,
+   "names": "DMR, C4FM Fusion, DSTAR"
+  },
+  {
+   "xlx": "803",
+   "file": "dmr-xlx/xlx803.txt",
+   "entries": 8,
+   "names": "D-Star AMBE Transcodin, YSF & DMR Ragchew Mult, HangOut, 1:1"
+  },
+  {
+   "xlx": "804",
+   "file": "dmr-xlx/xlx804.txt",
+   "entries": 8,
+   "names": "D-Star Only, YSF & DMR Ragchew Mult, HangOut, 1:1 Private Ch"
+  },
+  {
+   "xlx": "807",
+   "file": "dmr-xlx/xlx807.txt",
+   "entries": 2,
+   "names": "Japan Regional, YSF-DMR"
+  },
+  {
+   "xlx": "808",
+   "file": "dmr-xlx/xlx808.txt",
+   "entries": 26,
+   "names": "Alpha, Beacons, YSF Interlink, Main, Echo Test, Foxtrot, Gol"
+  },
+  {
+   "xlx": "810",
+   "file": "dmr-xlx/xlx810.txt",
+   "entries": 26,
+   "names": "Analog<->Digital<->Tra, Bravo, Charlie, Delta, Echo, Foxtrot"
+  },
+  {
+   "xlx": "812",
+   "file": "dmr-xlx/xlx812.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, LOCAL,"
+  },
+  {
+   "xlx": "814",
+   "file": "dmr-xlx/xlx814.txt",
+   "entries": 10,
+   "names": "General, Repeaters and YSF, Club Events, D-STAR, Emergency E"
+  },
+  {
+   "xlx": "817",
+   "file": "dmr-xlx/xlx817.txt",
+   "entries": 1,
+   "names": "Transcoding"
+  },
+  {
+   "xlx": "818",
+   "file": "dmr-xlx/xlx818.txt",
+   "entries": 26,
+   "names": "Thailand Int., Thailand Regional, D-star, Chiang Mai / / DMR"
+  },
+  {
+   "xlx": "820",
+   "file": "dmr-xlx/xlx820.txt",
+   "entries": 5,
+   "names": "Australia Int., Australia Regional, Australia National, Cent"
+  },
+  {
+   "xlx": "822",
+   "file": "dmr-xlx/xlx822.txt",
+   "entries": 26,
+   "names": ""
+  },
+  {
+   "xlx": "823",
+   "file": "dmr-xlx/xlx823.txt",
+   "entries": 26,
+   "names": "USA Int., USA Regional, USA National, Allstar 680541 TGIF 40"
+  },
+  {
+   "xlx": "824",
+   "file": "dmr-xlx/xlx824.txt",
+   "entries": 5,
+   "names": "Australia Int., Australia Regional, Australia National, YSF"
+  },
+  {
+   "xlx": "825",
+   "file": "dmr-xlx/xlx825.txt",
+   "entries": 2,
+   "names": "All digital modes - NW"
+  },
+  {
+   "xlx": "827",
+   "file": "dmr-xlx/xlx827.txt",
+   "entries": 7,
+   "names": "HOU_8207, BRZ_8288, CHAT, TEST, GOAT"
+  },
+  {
+   "xlx": "828",
+   "file": "dmr-xlx/xlx828.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "829",
+   "file": "dmr-xlx/xlx829.txt",
+   "entries": 10,
+   "names": "Interlink, USA Regional, YSF, DSTAR"
+  },
+  {
+   "xlx": "831",
+   "file": "dmr-xlx/xlx831.txt",
+   "entries": 26,
+   "names": "DMR (Tentative), C4FM/YSF Primary, D-Star Primary"
+  },
+  {
+   "xlx": "833",
+   "file": "dmr-xlx/xlx833.txt",
+   "entries": 1,
+   "names": "Z"
+  },
+  {
+   "xlx": "834",
+   "file": "dmr-xlx/xlx834.txt",
+   "entries": 1,
+   "names": "UHF"
+  },
+  {
+   "xlx": "835",
+   "file": "dmr-xlx/xlx835.txt",
+   "entries": 2,
+   "names": "D-STAR, YSF, DMR-TG-6, P25, NX"
+  },
+  {
+   "xlx": "836",
+   "file": "dmr-xlx/xlx836.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "839",
+   "file": "dmr-xlx/xlx839.txt",
+   "entries": 10,
+   "names": "Alpaha, Bravo, Charlie, Delta, ECHO / PARROT, Foxtrot, Georg"
+  },
+  {
+   "xlx": "840",
+   "file": "dmr-xlx/xlx840.txt",
+   "entries": 1,
+   "names": "GB-SW-LANCS"
+  },
+  {
+   "xlx": "841",
+   "file": "dmr-xlx/xlx841.txt",
+   "entries": 26,
+   "names": "Korea Int., Korea Regional, Korea National"
+  },
+  {
+   "xlx": "844",
+   "file": "dmr-xlx/xlx844.txt",
+   "entries": 2,
+   "names": "Rheinland / R, Rheinland"
+  },
+  {
+   "xlx": "845",
+   "file": "dmr-xlx/xlx845.txt",
+   "entries": 10,
+   "names": "Admin, POTA HOME"
+  },
+  {
+   "xlx": "847",
+   "file": "dmr-xlx/xlx847.txt",
+   "entries": 1,
+   "names": ""
+  },
+  {
+   "xlx": "858",
+   "file": "dmr-xlx/xlx858.txt",
+   "entries": 1,
+   "names": "US-Arizona AllStar Hub"
+  },
+  {
+   "xlx": "859",
+   "file": "dmr-xlx/xlx859.txt",
+   "entries": 26,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "860",
+   "file": "dmr-xlx/xlx860.txt",
+   "entries": 26,
+   "names": "DL-Multinet-Bridge, Germany Regional, Germany National, Allg"
+  },
+  {
+   "xlx": "862",
+   "file": "dmr-xlx/xlx862.txt",
+   "entries": 3,
+   "names": "AGRIGENTO / TG2231381, P.I.R.S. SICILIA / TG, SICILIA / TG22"
+  },
+  {
+   "xlx": "867",
+   "file": "dmr-xlx/xlx867.txt",
+   "entries": 4,
+   "names": "Pembroke,NH - no repea, NH Geeks All mode no r, OTR Bandits "
+  },
+  {
+   "xlx": "870",
+   "file": "dmr-xlx/xlx870.txt",
+   "entries": 5,
+   "names": "A, B Babbelbox, C, D, E Echo Test"
+  },
+  {
+   "xlx": "878",
+   "file": "dmr-xlx/xlx878.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Ecto T"
+  },
+  {
+   "xlx": "883",
+   "file": "dmr-xlx/xlx883.txt",
+   "entries": 5,
+   "names": "Abroad, JA Room, JA Peer, JA Peer, ECHO"
+  },
+  {
+   "xlx": "885",
+   "file": "dmr-xlx/xlx885.txt",
+   "entries": 26,
+   "names": "Int. Peering Module, Italy National, Domestic, Linked, UMBRI"
+  },
+  {
+   "xlx": "888",
+   "file": "dmr-xlx/xlx888.txt",
+   "entries": 5,
+   "names": "Alpha, Bravo, Charlie, Delta, Echo Test"
+  },
+  {
+   "xlx": "891",
+   "file": "dmr-xlx/xlx891.txt",
+   "entries": 10,
+   "names": "Available, Gregski24 YSF62424, XLX891 General, Hemet Hangout"
+  },
+  {
+   "xlx": "893",
+   "file": "dmr-xlx/xlx893.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, Delta, Echo, Fox"
+  },
+  {
+   "xlx": "894",
+   "file": "dmr-xlx/xlx894.txt",
+   "entries": 1,
+   "names": "USA Regional"
+  },
+  {
+   "xlx": "895",
+   "file": "dmr-xlx/xlx895.txt",
+   "entries": 3,
+   "names": "Global, Private"
+  },
+  {
+   "xlx": "897",
+   "file": "dmr-xlx/xlx897.txt",
+   "entries": 10,
+   "names": "RF Int., RF Regional, RF National"
+  },
+  {
+   "xlx": "898",
+   "file": "dmr-xlx/xlx898.txt",
+   "entries": 13,
+   "names": "World (Interlink) - Pe, Brabant Wallon, Module principal : D"
+  },
+  {
+   "xlx": "900",
+   "file": "dmr-xlx/xlx900.txt",
+   "entries": 10,
+   "names": "Bulgaria Int., Bulgaria Regional, Bulgaria National"
+  },
+  {
+   "xlx": "901",
+   "file": "dmr-xlx/xlx901.txt",
+   "entries": 10,
+   "names": "DPLUS, CATALUNYA Regional, BM-TG214009"
+  },
+  {
+   "xlx": "902",
+   "file": "dmr-xlx/xlx902.txt",
+   "entries": 26,
+   "names": "General, Bravo, Charlie, Delta, Echo Test, Foxtrot, Golf, Ho"
+  },
+  {
+   "xlx": "904",
+   "file": "dmr-xlx/xlx904.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "905",
+   "file": "dmr-xlx/xlx905.txt",
+   "entries": 26,
+   "names": "OE Austria, Burgenland, DL Deutschland, HB Schweiz, OE Emerg"
+  },
+  {
+   "xlx": "906",
+   "file": "dmr-xlx/xlx906.txt",
+   "entries": 3,
+   "names": "D-STAR, DMR, C4FM"
+  },
+  {
+   "xlx": "909",
+   "file": "dmr-xlx/xlx909.txt",
+   "entries": 26,
+   "names": "Sub Module, Sub Module, Sub Module, Main Module"
+  },
+  {
+   "xlx": "910",
+   "file": "dmr-xlx/xlx910.txt",
+   "entries": 26,
+   "names": "Multiprotocol"
+  },
+  {
+   "xlx": "911",
+   "file": "dmr-xlx/xlx911.txt",
+   "entries": 26,
+   "names": "Thailand Int., Thailand Regional, The DXer, DStar/DMR/YSF Li"
+  },
+  {
+   "xlx": "913",
+   "file": "dmr-xlx/xlx913.txt",
+   "entries": 7,
+   "names": "AL ARES, SouthEast Link, GA ARES, Catawba Valley ARS, TN ARE"
+  },
+  {
+   "xlx": "917",
+   "file": "dmr-xlx/xlx917.txt",
+   "entries": 4,
+   "names": "D-Star, DMR, YSF, D-Star Data"
+  },
+  {
+   "xlx": "918",
+   "file": "dmr-xlx/xlx918.txt",
+   "entries": 5,
+   "names": "Local, Thailand Regional, REF Peered, Main"
+  },
+  {
+   "xlx": "920",
+   "file": "dmr-xlx/xlx920.txt",
+   "entries": 1,
+   "names": "United States Int."
+  },
+  {
+   "xlx": "921",
+   "file": "dmr-xlx/xlx921.txt",
+   "entries": 1,
+   "names": "Cumbria CQ Network"
+  },
+  {
+   "xlx": "922",
+   "file": "dmr-xlx/xlx922.txt",
+   "entries": 9,
+   "names": "CUMBRIA CQ / DG-ID 10, SCOTLAND / DG-ID 11, CQ-WORLD / DG-ID"
+  },
+  {
+   "xlx": "923",
+   "file": "dmr-xlx/xlx923.txt",
+   "entries": 1,
+   "names": "SouthEast Link"
+  },
+  {
+   "xlx": "924",
+   "file": "dmr-xlx/xlx924.txt",
+   "entries": 10,
+   "names": "Svizzera Int., Svizzera Regional, Svizzera National"
+  },
+  {
+   "xlx": "925",
+   "file": "dmr-xlx/xlx925.txt",
+   "entries": 5,
+   "names": "NWAG, T-CARS, ALASKA NET, NWMG, IRELAND DSTAR"
+  },
+  {
+   "xlx": "927",
+   "file": "dmr-xlx/xlx927.txt",
+   "entries": 10,
+   "names": "D-Star / W2XRX 444.825, Default Module with Ha, DMR to DMR, "
+  },
+  {
+   "xlx": "928",
+   "file": "dmr-xlx/xlx928.txt",
+   "entries": 5,
+   "names": "Fusion, DMR, D-Star, Crosslinked, Testing"
+  },
+  {
+   "xlx": "929",
+   "file": "dmr-xlx/xlx929.txt",
+   "entries": 10,
+   "names": "MICH-EXP / ASL 41001, United States Regional, United States "
+  },
+  {
+   "xlx": "930",
+   "file": "dmr-xlx/xlx930.txt",
+   "entries": 26,
+   "names": "Italy Int., Italia, Test, Italia MP, Test, Test, Lazio, Sard"
+  },
+  {
+   "xlx": "931",
+   "file": "dmr-xlx/xlx931.txt",
+   "entries": 5,
+   "names": "Alpha, Beacons, YSF Interlink, Main, Echo Test"
+  },
+  {
+   "xlx": "932",
+   "file": "dmr-xlx/xlx932.txt",
+   "entries": 10,
+   "names": "Italia Int., Italia Regional, Italia National"
+  },
+  {
+   "xlx": "933",
+   "file": "dmr-xlx/xlx933.txt",
+   "entries": 26,
+   "names": "International, Europe, France D-Star, TG208 IPSC2 France3, N"
+  },
+  {
+   "xlx": "934",
+   "file": "dmr-xlx/xlx934.txt",
+   "entries": 2,
+   "names": "DSTAR IV3/9 DG-ID 13 -, BM TG 22231 DG-ID 23 -"
+  },
+  {
+   "xlx": "935",
+   "file": "dmr-xlx/xlx935.txt",
+   "entries": 10,
+   "names": "USA Regional, N6LKA Repeater Analog"
+  },
+  {
+   "xlx": "936",
+   "file": "dmr-xlx/xlx936.txt",
+   "entries": 3,
+   "names": "Local Traffic, YSF Traffic, AllstarLink"
+  },
+  {
+   "xlx": "937",
+   "file": "dmr-xlx/xlx937.txt",
+   "entries": 26,
+   "names": "D-STAR / DMR TG2502, HF (SCED, Manpack, ALE, For parking, Pr"
+  },
+  {
+   "xlx": "938",
+   "file": "dmr-xlx/xlx938.txt",
+   "entries": 2,
+   "names": "DMR & YSF, DStar"
+  },
+  {
+   "xlx": "940",
+   "file": "dmr-xlx/xlx940.txt",
+   "entries": 1,
+   "names": "W0SV Club Room"
+  },
+  {
+   "xlx": "942",
+   "file": "dmr-xlx/xlx942.txt",
+   "entries": 10,
+   "names": "Dstar, YSF, DMR TGIF 23579, Bridged *, DMR, Raynet (DMR), CQ"
+  },
+  {
+   "xlx": "943",
+   "file": "dmr-xlx/xlx943.txt",
+   "entries": 1,
+   "names": "PARC Digital"
+  },
+  {
+   "xlx": "944",
+   "file": "dmr-xlx/xlx944.txt",
+   "entries": 26,
+   "names": "Japan Int., 45 Peers(JP), 57 Peers(JP), 55 Peers(JP), Echo T"
+  },
+  {
+   "xlx": "947",
+   "file": "dmr-xlx/xlx947.txt",
+   "entries": 3,
+   "names": "XLX947-A, XLX947-B, XLX947-C"
+  },
+  {
+   "xlx": "948",
+   "file": "dmr-xlx/xlx948.txt",
+   "entries": 1,
+   "names": "Module A"
+  },
+  {
+   "xlx": "949",
+   "file": "dmr-xlx/xlx949.txt",
+   "entries": 2,
+   "names": "DSTAR, DMR/YSF"
+  },
+  {
+   "xlx": "950",
+   "file": "dmr-xlx/xlx950.txt",
+   "entries": 26,
+   "names": "Luxembourg Int., Interlink to XLX270, Luxembourg National"
+  },
+  {
+   "xlx": "951",
+   "file": "dmr-xlx/xlx951.txt",
+   "entries": 1,
+   "names": "D"
+  },
+  {
+   "xlx": "953",
+   "file": "dmr-xlx/xlx953.txt",
+   "entries": 10,
+   "names": "Canada Int., Canada Regional, Canada National"
+  },
+  {
+   "xlx": "956",
+   "file": "dmr-xlx/xlx956.txt",
+   "entries": 10,
+   "names": "DR4W, Misc"
+  },
+  {
+   "xlx": "957",
+   "file": "dmr-xlx/xlx957.txt",
+   "entries": 10,
+   "names": "Italy Int., Italy Regional, Italy National, Local, Interlink"
+  },
+  {
+   "xlx": "958",
+   "file": "dmr-xlx/xlx958.txt",
+   "entries": 10,
+   "names": "UK Int., UK Regional, UK National"
+  },
+  {
+   "xlx": "959",
+   "file": "dmr-xlx/xlx959.txt",
+   "entries": 26,
+   "names": "Japan Int., Japan Regional, Japan National, G/W Test, Echo T"
+  },
+  {
+   "xlx": "960",
+   "file": "dmr-xlx/xlx960.txt",
+   "entries": 1,
+   "names": "Murphys, Ca. Int."
+  },
+  {
+   "xlx": "969",
+   "file": "dmr-xlx/xlx969.txt",
+   "entries": 3,
+   "names": "Linked to 31555 Chica, Temp TC"
+  },
+  {
+   "xlx": "972",
+   "file": "dmr-xlx/xlx972.txt",
+   "entries": 26,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "975",
+   "file": "dmr-xlx/xlx975.txt",
+   "entries": 3,
+   "names": "XLX975-A, XLX975-B, XLX975-C"
+  },
+  {
+   "xlx": "976",
+   "file": "dmr-xlx/xlx976.txt",
+   "entries": 26,
+   "names": "Franco-Suisse, Experimental, Peanut XLX976C, Francophonie, B"
+  },
+  {
+   "xlx": "977",
+   "file": "dmr-xlx/xlx977.txt",
+   "entries": 10,
+   "names": "NWRG HubAll ModesYSF D, NWAG HubAll ModesYSF D"
+  },
+  {
+   "xlx": "978",
+   "file": "dmr-xlx/xlx978.txt",
+   "entries": 26,
+   "names": "Peanut:XLX978A Nets:Ca, REF050C via XLX351, Maine Statewide "
+  },
+  {
+   "xlx": "979",
+   "file": "dmr-xlx/xlx979.txt",
+   "entries": 10,
+   "names": "USA Int., USA Regional, USA National"
+  },
+  {
+   "xlx": "980",
+   "file": "dmr-xlx/xlx980.txt",
+   "entries": 1,
+   "names": "D-STAR"
+  },
+  {
+   "xlx": "984",
+   "file": "dmr-xlx/xlx984.txt",
+   "entries": 8,
+   "names": "denhax, Private<br />K0RAP, Private<br />AE0OF, Private<br /"
+  },
+  {
+   "xlx": "985",
+   "file": "dmr-xlx/xlx985.txt",
+   "entries": 5,
+   "names": "Netherlands Int., Netherlands Regional, Netherlands National"
+  },
+  {
+   "xlx": "987",
+   "file": "dmr-xlx/xlx987.txt",
+   "entries": 3,
+   "names": "USA Int., USA Regional, CT-RI-ROOM"
+  },
+  {
+   "xlx": "988",
+   "file": "dmr-xlx/xlx988.txt",
+   "entries": 26,
+   "names": "DMR+ 4900, JA3YYR/JE4YPM/JE4YQG D, YSF XLX988"
+  },
+  {
+   "xlx": "989",
+   "file": "dmr-xlx/xlx989.txt",
+   "entries": 20,
+   "names": "D-Star, Hub TC, Peanut TC"
+  },
+  {
+   "xlx": "990",
+   "file": "dmr-xlx/xlx990.txt",
+   "entries": 26,
+   "names": "Japan Int., JA Room, JA Peers"
+  },
+  {
+   "xlx": "991",
+   "file": "dmr-xlx/xlx991.txt",
+   "entries": 2,
+   "names": "All Modes, M17 Chat"
+  },
+  {
+   "xlx": "992",
+   "file": "dmr-xlx/xlx992.txt",
+   "entries": 3,
+   "names": "Multimodo BM21414 YSF#, Multimodo D-STAR YSF D, Repetidor C4"
+  },
+  {
+   "xlx": "993",
+   "file": "dmr-xlx/xlx993.txt",
+   "entries": 10,
+   "names": "United States Int., United States Regional, United States Na"
+  },
+  {
+   "xlx": "994",
+   "file": "dmr-xlx/xlx994.txt",
+   "entries": 2,
+   "names": "Multi-mode transcoded, DMR Chat"
+  },
+  {
+   "xlx": "995",
+   "file": "dmr-xlx/xlx995.txt",
+   "entries": 5,
+   "names": "TG250618, Bravo, Charlie, Delta, Echo Test"
+  },
+  {
+   "xlx": "997",
+   "file": "dmr-xlx/xlx997.txt",
+   "entries": 1,
+   "names": "D-Star Lodi XLX997"
+  },
+  {
+   "xlx": "998",
+   "file": "dmr-xlx/xlx998.txt",
+   "entries": 4,
+   "names": "D-Star, DMR, YSF, DMR <> YSF"
+  },
+  {
+   "xlx": "999",
+   "file": "dmr-xlx/xlx999.txt",
+   "entries": 26,
+   "names": "FreeDMR TG 22200, DStar Italia, FreeDMR TG 222995, Test, Fre"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+# XLX647 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+# Reflector data provided by DVRef — https://dvref.com/ (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/; acceptable use: https://dvref.com/aup/). Descriptions trimmed to fit.
+64001;A Thailand Int.;TH · XLX647 launched the M17 - MREF Refl
+64002;B Thailand Regional;TH · XLX647 launched the M17 - MREF Refl
+64003;C Dstar only;TH · XLX647 launched the M17 - MREF Refl
+64004;D Peering XLX911 Module ;TH · XLX647 launched the M17 - MREF Refl
+64005;E;TH · XLX647 launched the M17 - MREF Refl
+64006;F;TH · XLX647 launched the M17 - MREF Refl
+64007;G;TH · XLX647 launched the M17 - MREF Refl
+64008;H;TH · XLX647 launched the M17 - MREF Refl
+64009;I;TH · XLX647 launched the M17 - MREF Refl
+64010;J;TH · XLX647 launched the M17 - MREF Refl
+64011;K;TH · XLX647 launched the M17 - MREF Refl
+64012;L;TH · XLX647 launched the M17 - MREF Refl
+64013;M;TH · XLX647 launched the M17 - MREF Refl
+64014;N;TH · XLX647 launched the M17 - MREF Refl
+64015;O;TH · XLX647 launched the M17 - MREF Refl
+64016;P;TH · XLX647 launched the M17 - MREF Refl
+64017;Q;TH · XLX647 launched the M17 - MREF Refl
+64018;R;TH · XLX647 launched the M17 - MREF Refl
+64019;S;TH · XLX647 launched the M17 - MREF Refl
+64020;T;TH · XLX647 launched the M17 - MREF Refl
+64021;U;TH · XLX647 launched the M17 - MREF Refl
+64022;V;TH · XLX647 launched the M17 - MREF Refl
+64023;W;TH · XLX647 launched the M17 - MREF Refl
+64024;X Peering XLX138 Module ;TH · XLX647 launched the M17 - MREF Refl
+64025;Y;TH · XLX647 launched the M17 - MREF Refl
+64026;Z;TH · XLX647 launched the M17 - MREF Refl

@@ -1,0 +1,29 @@
+# XLX303 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+# Reflector data provided by DVRef — https://dvref.com/ (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/; acceptable use: https://dvref.com/aup/). Descriptions trimmed to fit.
+64001;A CO Severe WX / WIRES-X;US · XLX303 Colorado Digital Multiprotoc
+64002;B SuperFreq / WIRES-X 85;US · XLX303 Colorado Digital Multiprotoc
+64003;C Olympic / Mountain Dig;US · XLX303 Colorado Digital Multiprotoc
+64004;D Colorado HD / WIRES-X ;US · XLX303 Colorado Digital Multiprotoc
+64005;E NoCO / WIRES-X 80851 /;US · XLX303 Colorado Digital Multiprotoc
+64006;F Mountain Skynet / BM 3;US · XLX303 Colorado Digital Multiprotoc
+64007;G Pi-Star Chat / BM 3167;US · XLX303 Colorado Digital Multiprotoc
+64008;H Venture Overland / WIR;US · XLX303 Colorado Digital Multiprotoc
+64009;I Interlink / AmComm 310;US · XLX303 Colorado Digital Multiprotoc
+64010;J;US · XLX303 Colorado Digital Multiprotoc
+64011;K Special K / TGIF 420 /;US · XLX303 Colorado Digital Multiprotoc
+64012;L;US · XLX303 Colorado Digital Multiprotoc
+64013;M VHF+ / Weak Signal Net;US · XLX303 Colorado Digital Multiprotoc
+64014;N;US · XLX303 Colorado Digital Multiprotoc
+64015;O;US · XLX303 Colorado Digital Multiprotoc
+64016;P;US · XLX303 Colorado Digital Multiprotoc
+64017;Q;US · XLX303 Colorado Digital Multiprotoc
+64018;R;US · XLX303 Colorado Digital Multiprotoc
+64019;S;US · XLX303 Colorado Digital Multiprotoc
+64020;T;US · XLX303 Colorado Digital Multiprotoc
+64021;U;US · XLX303 Colorado Digital Multiprotoc
+64022;V;US · XLX303 Colorado Digital Multiprotoc
+64023;W WARS / AllStar 40442 /;US · XLX303 Colorado Digital Multiprotoc
+64024;X;US · XLX303 Colorado Digital Multiprotoc
+64025;Y;US · XLX303 Colorado Digital Multiprotoc
+64026;Z;US · XLX303 Colorado Digital Multiprotoc

@@ -1,0 +1,28 @@
+# XLX748 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Links;US · Multi-Mode Reflector
+64002;B Beacons;US · Multi-Mode Reflector
+64003;C Secondary;US · Multi-Mode Reflector
+64004;D Main;US · Multi-Mode Reflector
+64005;E Echo;US · Multi-Mode Reflector
+64006;F;US · Multi-Mode Reflector
+64007;G;US · Multi-Mode Reflector
+64008;H;US · Multi-Mode Reflector
+64009;I;US · Multi-Mode Reflector
+64010;J;US · Multi-Mode Reflector
+64011;K;US · Multi-Mode Reflector
+64012;L;US · Multi-Mode Reflector
+64013;M;US · Multi-Mode Reflector
+64014;N;US · Multi-Mode Reflector
+64015;O;US · Multi-Mode Reflector
+64016;P;US · Multi-Mode Reflector
+64017;Q;US · Multi-Mode Reflector
+64018;R;US · Multi-Mode Reflector
+64019;S;US · Multi-Mode Reflector
+64020;T;US · Multi-Mode Reflector
+64021;U;US · Multi-Mode Reflector
+64022;V;US · Multi-Mode Reflector
+64023;W;US · Multi-Mode Reflector
+64024;X;US · Multi-Mode Reflector
+64025;Y;US · Multi-Mode Reflector
+64026;Z;US · Multi-Mode Reflector

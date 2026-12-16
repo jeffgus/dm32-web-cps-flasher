@@ -1,0 +1,24 @@
+# XLX005 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64002;B UK FreeDMR Central TG ;GB · Welcome to XLX005 Now with YSF
+64003;C UK FreeDMR Chat 1 TG 2;GB · Welcome to XLX005 Now with YSF
+64004;D UK FreeDMR Chat 2 TG 2;GB · Welcome to XLX005 Now with YSF
+64005;E UK FreeDMR East Mids T;GB · Welcome to XLX005 Now with YSF
+64006;F UK FreeDMR East Anglia;GB · Welcome to XLX005 Now with YSF
+64007;G UK FreeDMR Chat 3 TG 2;GB · Welcome to XLX005 Now with YSF
+64008;H UK FreeDMR West Mids T;GB · Welcome to XLX005 Now with YSF
+64009;I UK FreeDMR N Ireland T;GB · Welcome to XLX005 Now with YSF
+64010;J UK FreeDMR JOTA TG 907;GB · Welcome to XLX005 Now with YSF
+64011;K UK FreeDMR Kernow Ch I;GB · Welcome to XLX005 Now with YSF
+64012;L UK FreeDMR London TG 2;GB · Welcome to XLX005 Now with YSF
+64013;M UK FreeDMR Isle of Man;GB · Welcome to XLX005 Now with YSF
+64014;N UK FreeDMR North West ;GB · Welcome to XLX005 Now with YSF
+64015;O UK FreeDMR North East ;GB · Welcome to XLX005 Now with YSF
+64016;P UK FreeDMR Chat 4 TG 2;GB · Welcome to XLX005 Now with YSF
+64017;Q UK FreeDMR Chat 5 TG 2;GB · Welcome to XLX005 Now with YSF
+64018;R UK FreeDMR South West ;GB · Welcome to XLX005 Now with YSF
+64019;S UK FreeDMR South East ;GB · Welcome to XLX005 Now with YSF
+64020;T UK FreeDMR Scotland TG;GB · Welcome to XLX005 Now with YSF
+64021;U UK FreeDMR Chat 6 TG 2;GB · Welcome to XLX005 Now with YSF
+64023;W UK FreeDMR Wales TG 23;GB · Welcome to XLX005 Now with YSF
+64025;Y UK FreeDMR Yorkshire T;GB · Welcome to XLX005 Now with YSF

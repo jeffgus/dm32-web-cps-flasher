@@ -1,0 +1,28 @@
+# XLX902 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A General;US · -Puxa Asturies- kj4ebe
+64002;B Bravo;US · -Puxa Asturies- kj4ebe
+64003;C Charlie;US · -Puxa Asturies- kj4ebe
+64004;D Delta;US · -Puxa Asturies- kj4ebe
+64005;E Echo Test;US · -Puxa Asturies- kj4ebe
+64006;F Foxtrot;US · -Puxa Asturies- kj4ebe
+64007;G Golf;US · -Puxa Asturies- kj4ebe
+64008;H Hotel;US · -Puxa Asturies- kj4ebe
+64009;I India;US · -Puxa Asturies- kj4ebe
+64010;J Juliet;US · -Puxa Asturies- kj4ebe
+64011;K Kilo;US · -Puxa Asturies- kj4ebe
+64012;L Lima;US · -Puxa Asturies- kj4ebe
+64013;M Mike;US · -Puxa Asturies- kj4ebe
+64014;N November;US · -Puxa Asturies- kj4ebe
+64015;O Oscsr;US · -Puxa Asturies- kj4ebe
+64016;P Papa;US · -Puxa Asturies- kj4ebe
+64017;Q Quebeq;US · -Puxa Asturies- kj4ebe
+64018;R Romeo;US · -Puxa Asturies- kj4ebe
+64019;S Sierra;US · -Puxa Asturies- kj4ebe
+64020;T Tango;US · -Puxa Asturies- kj4ebe
+64021;U Uniform;US · -Puxa Asturies- kj4ebe
+64022;V Victor;US · -Puxa Asturies- kj4ebe
+64023;W Whiskey;US · -Puxa Asturies- kj4ebe
+64024;X X-ray;US · -Puxa Asturies- kj4ebe
+64025;Y Yankee;US · -Puxa Asturies- kj4ebe
+64026;Z Echo;US · -Puxa Asturies- kj4ebe

@@ -1,0 +1,7 @@
+# XLX018 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Local;BR · ref018.dstar.com.br
+64002;B DStar CrossMode;BR · ref018.dstar.com.br
+64003;C DStar Nacional;BR · ref018.dstar.com.br
+64004;D Data-IMG;BR · ref018.dstar.com.br
+64005;E EchoTest;BR · ref018.dstar.com.br

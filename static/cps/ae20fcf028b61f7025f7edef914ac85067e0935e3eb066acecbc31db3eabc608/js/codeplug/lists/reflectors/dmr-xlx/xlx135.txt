@@ -1,0 +1,22 @@
+# XLX135 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A United Kingdom Int.;GB · XLX135 -- 6 Channels Transcoding --
+64002;B United Kingdom Regiona;GB · XLX135 -- 6 Channels Transcoding --
+64003;C United Kingdom Nationa;GB · XLX135 -- 6 Channels Transcoding --
+64004;D RFC RC;GB · XLX135 -- 6 Channels Transcoding --
+64005;E RFC RC Technical/Site;GB · XLX135 -- 6 Channels Transcoding --
+64006;F Yaesu System Fusion;GB · XLX135 -- 6 Channels Transcoding --
+64007;G D-Star;GB · XLX135 -- 6 Channels Transcoding --
+64008;H DMR;GB · XLX135 -- 6 Channels Transcoding --
+64009;I NXDN;GB · XLX135 -- 6 Channels Transcoding --
+64010;J M17 Cross Link;GB · XLX135 -- 6 Channels Transcoding --
+64011;K NARS;GB · XLX135 -- 6 Channels Transcoding --
+64012;L;GB · XLX135 -- 6 Channels Transcoding --
+64013;M;GB · XLX135 -- 6 Channels Transcoding --
+64014;N Nets;GB · XLX135 -- 6 Channels Transcoding --
+64015;O XLX Testing / Help and;GB · XLX135 -- 6 Channels Transcoding --
+64016;P;GB · XLX135 -- 6 Channels Transcoding --
+64017;Q;GB · XLX135 -- 6 Channels Transcoding --
+64018;R Raynet Wales Use Only;GB · XLX135 -- 6 Channels Transcoding --
+64019;S Raynet National;GB · XLX135 -- 6 Channels Transcoding --
+64020;T Raynet Wales Technical;GB · XLX135 -- 6 Channels Transcoding --

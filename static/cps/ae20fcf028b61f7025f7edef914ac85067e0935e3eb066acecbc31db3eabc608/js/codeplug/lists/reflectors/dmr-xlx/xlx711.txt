@@ -1,0 +1,12 @@
+# XLX711 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A PARKING;US · Zombie Apocalypse Command Resource
+64002;B NETS;US · Zombie Apocalypse Command Resource
+64003;C CONNECTED USERS;US · Zombie Apocalypse Command Resource
+64004;D CLASSIFIED;US · Zombie Apocalypse Command Resource
+64005;E;US · Zombie Apocalypse Command Resource
+64006;F;US · Zombie Apocalypse Command Resource
+64007;G;US · Zombie Apocalypse Command Resource
+64008;H;US · Zombie Apocalypse Command Resource
+64009;I;US · Zombie Apocalypse Command Resource
+64010;J;US · Zombie Apocalypse Command Resource

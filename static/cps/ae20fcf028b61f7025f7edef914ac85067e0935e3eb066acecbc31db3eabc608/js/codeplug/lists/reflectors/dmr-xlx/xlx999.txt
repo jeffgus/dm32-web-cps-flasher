@@ -1,0 +1,28 @@
+# XLX999 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A FreeDMR TG 22200;IT · Welcome to IW1ELO's Reflector
+64002;B DStar Italia;IT · Welcome to IW1ELO's Reflector
+64003;C FreeDMR TG 222995;IT · Welcome to IW1ELO's Reflector
+64004;D Test;IT · Welcome to IW1ELO's Reflector
+64005;E FreeDMR TG 22276;IT · Welcome to IW1ELO's Reflector
+64006;F FreeDMR TG 222958;IT · Welcome to IW1ELO's Reflector
+64007;G Lazio;IT · Welcome to IW1ELO's Reflector
+64008;H Sardegna;IT · Welcome to IW1ELO's Reflector
+64009;I Umbria;IT · Welcome to IW1ELO's Reflector
+64010;J Liguria;IT · Welcome to IW1ELO's Reflector
+64011;K Piemonte;IT · Welcome to IW1ELO's Reflector
+64012;L Valle d'Aosta;IT · Welcome to IW1ELO's Reflector
+64013;M Lombardia;IT · Welcome to IW1ELO's Reflector
+64014;N Friuli V.G.;IT · Welcome to IW1ELO's Reflector
+64015;O Trentino A.A.;IT · Welcome to IW1ELO's Reflector
+64016;P Veneto;IT · Welcome to IW1ELO's Reflector
+64017;Q E.Romagna;IT · Welcome to IW1ELO's Reflector
+64018;R Toscana;IT · Welcome to IW1ELO's Reflector
+64019;S Abruzzo;IT · Welcome to IW1ELO's Reflector
+64020;T Marche;IT · Welcome to IW1ELO's Reflector
+64021;U Puglia;IT · Welcome to IW1ELO's Reflector
+64022;V Basilicata;IT · Welcome to IW1ELO's Reflector
+64023;W Calabria;IT · Welcome to IW1ELO's Reflector
+64024;X Campania;IT · Welcome to IW1ELO's Reflector
+64025;Y Molise;IT · Welcome to IW1ELO's Reflector
+64026;Z Sicilia;IT · Welcome to IW1ELO's Reflector

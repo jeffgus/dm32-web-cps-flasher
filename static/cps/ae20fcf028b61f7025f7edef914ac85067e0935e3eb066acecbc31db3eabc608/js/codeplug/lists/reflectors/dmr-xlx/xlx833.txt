@@ -1,0 +1,3 @@
+# XLX833 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64024;X Z;JP · Aichi Digital Communication HC /JJ2

@@ -1,0 +1,20 @@
+# XLX678 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A General;GB · XLX678 by M0LXQ - Peanut enabled!
+64002;B Peanut;GB · XLX678 by M0LXQ - Peanut enabled!
+64003;C GB7RN;GB · XLX678 by M0LXQ - Peanut enabled!
+64004;D Chat 1;GB · XLX678 by M0LXQ - Peanut enabled!
+64005;E Chat 2;GB · XLX678 by M0LXQ - Peanut enabled!
+64006;F Chat 3;GB · XLX678 by M0LXQ - Peanut enabled!
+64007;G Chat 4;GB · XLX678 by M0LXQ - Peanut enabled!
+64008;H Chat 5;GB · XLX678 by M0LXQ - Peanut enabled!
+64009;I Chat 6;GB · XLX678 by M0LXQ - Peanut enabled!
+64010;J Chat 7;GB · XLX678 by M0LXQ - Peanut enabled!
+64011;K Chat 8;GB · XLX678 by M0LXQ - Peanut enabled!
+64012;L Chat 9;GB · XLX678 by M0LXQ - Peanut enabled!
+64013;M Chat 10;GB · XLX678 by M0LXQ - Peanut enabled!
+64014;N Chat 11;GB · XLX678 by M0LXQ - Peanut enabled!
+64015;O Chat 12;GB · XLX678 by M0LXQ - Peanut enabled!
+64016;P Testing 1;GB · XLX678 by M0LXQ - Peanut enabled!
+64017;Q Testing 2;GB · XLX678 by M0LXQ - Peanut enabled!
+64018;R Testing 3;GB · XLX678 by M0LXQ - Peanut enabled!

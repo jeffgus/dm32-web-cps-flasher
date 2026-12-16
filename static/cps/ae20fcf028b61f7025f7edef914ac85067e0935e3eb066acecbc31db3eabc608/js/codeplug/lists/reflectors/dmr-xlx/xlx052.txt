@@ -1,0 +1,28 @@
+# XLX052 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Japan Int.;JP · Hosted by JR8EKN in Sapporo-City, H
+64002;B Japan Regional;JP · Hosted by JR8EKN in Sapporo-City, H
+64003;C Japan National;JP · Hosted by JR8EKN in Sapporo-City, H
+64004;D G/W Test;JP · Hosted by JR8EKN in Sapporo-City, H
+64005;E;JP · Hosted by JR8EKN in Sapporo-City, H
+64006;F;JP · Hosted by JR8EKN in Sapporo-City, H
+64007;G;JP · Hosted by JR8EKN in Sapporo-City, H
+64008;H Peanut;JP · Hosted by JR8EKN in Sapporo-City, H
+64009;I;JP · Hosted by JR8EKN in Sapporo-City, H
+64010;J Local-0;JP · Hosted by JR8EKN in Sapporo-City, H
+64011;K Local-1;JP · Hosted by JR8EKN in Sapporo-City, H
+64012;L Local-2;JP · Hosted by JR8EKN in Sapporo-City, H
+64013;M Mobile;JP · Hosted by JR8EKN in Sapporo-City, H
+64014;N;JP · Hosted by JR8EKN in Sapporo-City, H
+64015;O;JP · Hosted by JR8EKN in Sapporo-City, H
+64016;P APRS;JP · Hosted by JR8EKN in Sapporo-City, H
+64017;Q;JP · Hosted by JR8EKN in Sapporo-City, H
+64018;R;JP · Hosted by JR8EKN in Sapporo-City, H
+64019;S;JP · Hosted by JR8EKN in Sapporo-City, H
+64020;T;JP · Hosted by JR8EKN in Sapporo-City, H
+64021;U;JP · Hosted by JR8EKN in Sapporo-City, H
+64022;V;JP · Hosted by JR8EKN in Sapporo-City, H
+64023;W;JP · Hosted by JR8EKN in Sapporo-City, H
+64024;X;JP · Hosted by JR8EKN in Sapporo-City, H
+64025;Y;JP · Hosted by JR8EKN in Sapporo-City, H
+64026;Z;JP · Hosted by JR8EKN in Sapporo-City, H

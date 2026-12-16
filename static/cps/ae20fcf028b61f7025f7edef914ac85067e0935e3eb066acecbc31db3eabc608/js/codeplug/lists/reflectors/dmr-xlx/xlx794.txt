@@ -1,0 +1,28 @@
+# XLX794 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Japan Int.;JP · Hosted by JH5YUN in Ehime-Pref
+64002;B Japan Regional;JP · Hosted by JH5YUN in Ehime-Pref
+64003;C Japan National;JP · Hosted by JH5YUN in Ehime-Pref
+64004;D G/W Test;JP · Hosted by JH5YUN in Ehime-Pref
+64005;E Echo Test;JP · Hosted by JH5YUN in Ehime-Pref
+64006;F Freedom;JP · Hosted by JH5YUN in Ehime-Pref
+64007;G;JP · Hosted by JH5YUN in Ehime-Pref
+64008;H;JP · Hosted by JH5YUN in Ehime-Pref
+64009;I Imabari;JP · Hosted by JH5YUN in Ehime-Pref
+64010;J;JP · Hosted by JH5YUN in Ehime-Pref
+64011;K;JP · Hosted by JH5YUN in Ehime-Pref
+64012;L;JP · Hosted by JH5YUN in Ehime-Pref
+64013;M Matsuyama;JP · Hosted by JH5YUN in Ehime-Pref
+64014;N;JP · Hosted by JH5YUN in Ehime-Pref
+64015;O;JP · Hosted by JH5YUN in Ehime-Pref
+64016;P Peanut;JP · Hosted by JH5YUN in Ehime-Pref
+64017;Q;JP · Hosted by JH5YUN in Ehime-Pref
+64018;R;JP · Hosted by JH5YUN in Ehime-Pref
+64019;S;JP · Hosted by JH5YUN in Ehime-Pref
+64020;T;JP · Hosted by JH5YUN in Ehime-Pref
+64021;U;JP · Hosted by JH5YUN in Ehime-Pref
+64022;V;JP · Hosted by JH5YUN in Ehime-Pref
+64023;W Local;JP · Hosted by JH5YUN in Ehime-Pref
+64024;X;JP · Hosted by JH5YUN in Ehime-Pref
+64025;Y;JP · Hosted by JH5YUN in Ehime-Pref
+64026;Z;JP · Hosted by JH5YUN in Ehime-Pref

@@ -1,0 +1,29 @@
+# XLX149 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+# Reflector data provided by DVRef — https://dvref.com/ (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/; acceptable use: https://dvref.com/aup/). Descriptions trimmed to fit.
+64001;A NXDN:<=>ASL<=>TGif;TH · M17-149 Thailand
+64002;B Buriram(ASL);TH · M17-149 Thailand
+64003;C NXDN:DMR:C4FM:P25=XLX;TH · M17-149 Thailand
+64004;D;TH · M17-149 Thailand
+64005;E;TH · M17-149 Thailand
+64006;F;TH · M17-149 Thailand
+64007;G;TH · M17-149 Thailand
+64008;H;TH · M17-149 Thailand
+64009;I;TH · M17-149 Thailand
+64010;J Phichit-HS6AJ(ASL);TH · M17-149 Thailand
+64011;K Khon Kaen-TGIF;TH · M17-149 Thailand
+64012;L Alliance Link;TH · M17-149 Thailand
+64013;M;TH · M17-149 Thailand
+64014;N 520N=D*XLX149;TH · M17-149 Thailand
+64015;O;TH · M17-149 Thailand
+64016;P;TH · M17-149 Thailand
+64017;Q;TH · M17-149 Thailand
+64018;R TGiF<=>P25<=>ASL;TH · M17-149 Thailand
+64019;S TGIF<=>=ASL;TH · M17-149 Thailand
+64020;T;TH · M17-149 Thailand
+64021;U Uthai Thani-HS6AU(ASL);TH · M17-149 Thailand
+64022;V;TH · M17-149 Thailand
+64023;W;TH · M17-149 Thailand
+64024;X YSF:NXDN:P25;TH · M17-149 Thailand
+64025;Y 520YSF=D*XLX149;TH · M17-149 Thailand
+64026;Z;TH · M17-149 Thailand

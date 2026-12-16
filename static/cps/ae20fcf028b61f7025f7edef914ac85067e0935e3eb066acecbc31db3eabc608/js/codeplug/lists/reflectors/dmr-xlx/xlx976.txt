@@ -1,0 +1,29 @@
+# XLX976 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+# Reflector data provided by DVRef — https://dvref.com/ (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/; acceptable use: https://dvref.com/aup/). Descriptions trimmed to fit.
+64001;A Franco-Suisse;FR · new XLXd supporting M17
+64002;B Experimental;FR · new XLXd supporting M17
+64003;C Peanut XLX976C;FR · new XLXd supporting M17
+64004;D Francophonie;FR · new XLXd supporting M17
+64005;E BM 208976;FR · new XLXd supporting M17
+64006;F Breizh Network;FR · new XLXd supporting M17
+64007;G Link XLX209;FR · new XLXd supporting M17
+64008;H ADN 20862;FR · new XLXd supporting M17
+64009;I YSF Reunion;FR · new XLXd supporting M17
+64010;J YSF Mayenne;FR · new XLXd supporting M17
+64011;K YSF KC-Wide;FR · new XLXd supporting M17
+64012;L;FR · new XLXd supporting M17
+64013;M France Multiprotocole;FR · new XLXd supporting M17
+64014;N;FR · new XLXd supporting M17
+64015;O ASL 615710;FR · new XLXd supporting M17
+64016;P ASL 56681;FR · new XLXd supporting M17
+64017;Q;FR · new XLXd supporting M17
+64018;R Peanut DMR976;FR · new XLXd supporting M17
+64019;S;FR · new XLXd supporting M17
+64020;T Tests;FR · new XLXd supporting M17
+64021;U;FR · new XLXd supporting M17
+64022;V;FR · new XLXd supporting M17
+64023;W;FR · new XLXd supporting M17
+64024;X;FR · new XLXd supporting M17
+64025;Y YSF France 71;FR · new XLXd supporting M17
+64026;Z Echo;FR · new XLXd supporting M17

@@ -1,0 +1,12 @@
+# XLX312 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A MOT BatChat;US · TriStateDMR.org MultiMode (IL, IN,
+64002;B TriState;US · TriStateDMR.org MultiMode (IL, IN,
+64003;C Midwest;US · TriStateDMR.org MultiMode (IL, IN,
+64004;D WW English;US · TriStateDMR.org MultiMode (IL, IN,
+64005;E Illinois;US · TriStateDMR.org MultiMode (IL, IN,
+64006;F Wisconsin;US · TriStateDMR.org MultiMode (IL, IN,
+64007;G Indiana;US · TriStateDMR.org MultiMode (IL, IN,
+64008;H;US · TriStateDMR.org MultiMode (IL, IN,
+64009;I;US · TriStateDMR.org MultiMode (IL, IN,
+64010;J;US · TriStateDMR.org MultiMode (IL, IN,

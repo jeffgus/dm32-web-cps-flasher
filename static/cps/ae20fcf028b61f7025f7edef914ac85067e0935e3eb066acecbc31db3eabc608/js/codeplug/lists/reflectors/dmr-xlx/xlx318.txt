@@ -1,0 +1,28 @@
+# XLX318 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Alpha Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64002;B Barts Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64003;C Charlies Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64004;D Dons Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64005;E Parrot ECHO Test;US · HemetMultiMode XLX318 YSF59173 Wire
+64006;F Foxtrot Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64007;G Gregs Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64008;H Hemet Hangout;US · HemetMultiMode XLX318 YSF59173 Wire
+64009;I ARES RACES ERC Linked ;US · HemetMultiMode XLX318 YSF59173 Wire
+64010;J LDARC Chat Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64011;K Larrys Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64012;L LDARC AnalogRPT;US · HemetMultiMode XLX318 YSF59173 Wire
+64013;M Mega Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64014;N Neptune Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64015;O Oscar Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64016;P Palm Springs Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64017;Q Quebec Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64018;R Ricks Rm Linked;US · HemetMultiMode XLX318 YSF59173 Wire
+64019;S Schnookums Party Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64020;T Terrys Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64021;U Uniform Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64022;V Victor Rm;US · HemetMultiMode XLX318 YSF59173 Wire
+64023;W Wolfes Lair;US · HemetMultiMode XLX318 YSF59173 Wire
+64024;X Tac 2;US · HemetMultiMode XLX318 YSF59173 Wire
+64025;Y Tac 3;US · HemetMultiMode XLX318 YSF59173 Wire
+64026;Z Z Room;US · HemetMultiMode XLX318 YSF59173 Wire

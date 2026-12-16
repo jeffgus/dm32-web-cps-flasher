@@ -1,0 +1,28 @@
+# XLX822 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A;TH · XLX822 Thailand reflector hosted fo
+64002;B;TH · XLX822 Thailand reflector hosted fo
+64003;C;TH · XLX822 Thailand reflector hosted fo
+64004;D;TH · XLX822 Thailand reflector hosted fo
+64005;E;TH · XLX822 Thailand reflector hosted fo
+64006;F;TH · XLX822 Thailand reflector hosted fo
+64007;G;TH · XLX822 Thailand reflector hosted fo
+64008;H;TH · XLX822 Thailand reflector hosted fo
+64009;I;TH · XLX822 Thailand reflector hosted fo
+64010;J;TH · XLX822 Thailand reflector hosted fo
+64011;K;TH · XLX822 Thailand reflector hosted fo
+64012;L;TH · XLX822 Thailand reflector hosted fo
+64013;M;TH · XLX822 Thailand reflector hosted fo
+64014;N;TH · XLX822 Thailand reflector hosted fo
+64015;O;TH · XLX822 Thailand reflector hosted fo
+64016;P;TH · XLX822 Thailand reflector hosted fo
+64017;Q;TH · XLX822 Thailand reflector hosted fo
+64018;R;TH · XLX822 Thailand reflector hosted fo
+64019;S;TH · XLX822 Thailand reflector hosted fo
+64020;T;TH · XLX822 Thailand reflector hosted fo
+64021;U;TH · XLX822 Thailand reflector hosted fo
+64022;V;TH · XLX822 Thailand reflector hosted fo
+64023;W;TH · XLX822 Thailand reflector hosted fo
+64024;X;TH · XLX822 Thailand reflector hosted fo
+64025;Y;TH · XLX822 Thailand reflector hosted fo
+64026;Z;TH · XLX822 Thailand reflector hosted fo

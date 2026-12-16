@@ -1,0 +1,28 @@
+# XLX157 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A TEST;IT · Calabria XLX157 Multiprotocol Syste
+64002;B D-STAR / ITALIA;IT · Calabria XLX157 Multiprotocol Syste
+64003;C ITALY CENTRO / DIGILAN;IT · Calabria XLX157 Multiprotocol Syste
+64004;D ITALIA / MP;IT · Calabria XLX157 Multiprotocol Syste
+64005;E TEST LOCALI;IT · Calabria XLX157 Multiprotocol Syste
+64006;F TEST LOCALI;IT · Calabria XLX157 Multiprotocol Syste
+64007;G LAZIO / MP;IT · Calabria XLX157 Multiprotocol Syste
+64008;H SARDEGNA / MP;IT · Calabria XLX157 Multiprotocol Syste
+64009;I UMBRIA / MP;IT · Calabria XLX157 Multiprotocol Syste
+64010;J LIGURIA / MP;IT · Calabria XLX157 Multiprotocol Syste
+64011;K PIEMONTE / MP;IT · Calabria XLX157 Multiprotocol Syste
+64012;L VALLE D.AOSTA / MP;IT · Calabria XLX157 Multiprotocol Syste
+64013;M LOMBARIA / MP;IT · Calabria XLX157 Multiprotocol Syste
+64014;N FRIULI V.G. / MP;IT · Calabria XLX157 Multiprotocol Syste
+64015;O TRENTINO ALTO A. / MP;IT · Calabria XLX157 Multiprotocol Syste
+64016;P VENETO / MP;IT · Calabria XLX157 Multiprotocol Syste
+64017;Q EMILIA ROMAGNA / MP;IT · Calabria XLX157 Multiprotocol Syste
+64018;R TOSCANA / MP;IT · Calabria XLX157 Multiprotocol Syste
+64019;S ABRUZZO / MP;IT · Calabria XLX157 Multiprotocol Syste
+64020;T MARCHE / MP;IT · Calabria XLX157 Multiprotocol Syste
+64021;U PUGLIA / MP;IT · Calabria XLX157 Multiprotocol Syste
+64022;V BASILICATA / MP;IT · Calabria XLX157 Multiprotocol Syste
+64023;W CALABRIA / MP;IT · Calabria XLX157 Multiprotocol Syste
+64024;X CAMPANIA / MP;IT · Calabria XLX157 Multiprotocol Syste
+64025;Y MOLISE / MP;IT · Calabria XLX157 Multiprotocol Syste
+64026;Z SICILIA / MP;IT · Calabria XLX157 Multiprotocol Syste

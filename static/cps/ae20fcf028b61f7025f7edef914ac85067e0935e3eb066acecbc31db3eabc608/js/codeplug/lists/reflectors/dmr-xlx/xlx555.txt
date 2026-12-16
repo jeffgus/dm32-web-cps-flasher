@@ -1,0 +1,8 @@
+# XLX555 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A International;DE · DB0NDR Hamburg-City, D-Star Module
+64002;B DB0NDR D-Star Hamburg-;DE · DB0NDR Hamburg-City, D-Star Module
+64003;C HotSpot-Chat;DE · DB0NDR Hamburg-City, D-Star Module
+64004;D Interlink XLX;DE · DB0NDR Hamburg-City, D-Star Module
+64005;E Picture-Exchange;DE · DB0NDR Hamburg-City, D-Star Module
+64006;F Echo Test;DE · DB0NDR Hamburg-City, D-Star Module

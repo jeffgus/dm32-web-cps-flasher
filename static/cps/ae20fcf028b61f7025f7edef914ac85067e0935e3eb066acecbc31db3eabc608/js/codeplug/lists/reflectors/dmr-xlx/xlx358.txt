@@ -1,0 +1,12 @@
+# XLX358 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A United States Int.;US · XLX358 bridge to TG 358 DMR TGIF.NE
+64002;B United States Regional;US · XLX358 bridge to TG 358 DMR TGIF.NE
+64003;C United States National;US · XLX358 bridge to TG 358 DMR TGIF.NE
+64004;D D-Star;US · XLX358 bridge to TG 358 DMR TGIF.NE
+64005;E YSF;US · XLX358 bridge to TG 358 DMR TGIF.NE
+64006;F DMR;US · XLX358 bridge to TG 358 DMR TGIF.NE
+64007;G;US · XLX358 bridge to TG 358 DMR TGIF.NE
+64008;H;US · XLX358 bridge to TG 358 DMR TGIF.NE
+64009;I;US · XLX358 bridge to TG 358 DMR TGIF.NE
+64010;J;US · XLX358 bridge to TG 358 DMR TGIF.NE

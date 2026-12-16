@@ -1,0 +1,28 @@
+# XLX247 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A SOARC Sherwood Observa;GB · OZ-DMR NETWORK - Digital Voice Your
+64002;B Bravo;GB · OZ-DMR NETWORK - Digital Voice Your
+64003;C OZ-DMR Chat/News-UK;GB · OZ-DMR NETWORK - Digital Voice Your
+64004;D OZ-DMR Chat/News-AU;GB · OZ-DMR NETWORK - Digital Voice Your
+64005;E Echo;GB · OZ-DMR NETWORK - Digital Voice Your
+64006;F Foxtrot;GB · OZ-DMR NETWORK - Digital Voice Your
+64007;G Greece;GB · OZ-DMR NETWORK - Digital Voice Your
+64008;H Hotel;GB · OZ-DMR NETWORK - Digital Voice Your
+64009;I India;GB · OZ-DMR NETWORK - Digital Voice Your
+64010;J Juliet;GB · OZ-DMR NETWORK - Digital Voice Your
+64011;K GR KERKYRA DV;GB · OZ-DMR NETWORK - Digital Voice Your
+64012;L Lima;GB · OZ-DMR NETWORK - Digital Voice Your
+64013;M Mike;GB · OZ-DMR NETWORK - Digital Voice Your
+64014;N Netoholics Network;GB · OZ-DMR NETWORK - Digital Voice Your
+64015;O Oscar;GB · OZ-DMR NETWORK - Digital Voice Your
+64016;P Papa;GB · OZ-DMR NETWORK - Digital Voice Your
+64017;Q Quebec;GB · OZ-DMR NETWORK - Digital Voice Your
+64018;R Romeo;GB · OZ-DMR NETWORK - Digital Voice Your
+64019;S Australia SA;GB · OZ-DMR NETWORK - Digital Voice Your
+64020;T Tango;GB · OZ-DMR NETWORK - Digital Voice Your
+64021;U Uniform;GB · OZ-DMR NETWORK - Digital Voice Your
+64022;V Victor;GB · OZ-DMR NETWORK - Digital Voice Your
+64023;W Whiskey;GB · OZ-DMR NETWORK - Digital Voice Your
+64024;X X-ray;GB · OZ-DMR NETWORK - Digital Voice Your
+64025;Y Yankee;GB · OZ-DMR NETWORK - Digital Voice Your
+64026;Z Zulu;GB · OZ-DMR NETWORK - Digital Voice Your

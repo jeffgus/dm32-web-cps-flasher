@@ -1,0 +1,12 @@
+# XLX089 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A General Talk;US · Backup, Use XLX097 Reflector NewEng
+64002;B Wolfsden;US · Backup, Use XLX097 Reflector NewEng
+64003;C Massachusetts;US · Backup, Use XLX097 Reflector NewEng
+64004;D Rhode Island;US · Backup, Use XLX097 Reflector NewEng
+64005;E;US · Backup, Use XLX097 Reflector NewEng
+64006;F Connecticut;US · Backup, Use XLX097 Reflector NewEng
+64007;G New Hampshire;US · Backup, Use XLX097 Reflector NewEng
+64008;H Vermont;US · Backup, Use XLX097 Reflector NewEng
+64009;I Main;US · Backup, Use XLX097 Reflector NewEng
+64010;J NC3M Only Link to XLX0;US · Backup, Use XLX097 Reflector NewEng

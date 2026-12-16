@@ -1,0 +1,12 @@
+# XLX503 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A US-KCWide;US · Welcome
+64002;B US-KCLocal;US · Welcome
+64003;C;US · Welcome
+64004;D;US · Welcome
+64005;E;US · Welcome
+64006;F;US · Welcome
+64007;G;US · Welcome
+64008;H;US · Welcome
+64009;I;US · Welcome
+64010;J;US · Welcome

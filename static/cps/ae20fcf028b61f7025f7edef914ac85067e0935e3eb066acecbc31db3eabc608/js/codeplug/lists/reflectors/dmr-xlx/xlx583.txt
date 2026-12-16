@@ -1,0 +1,28 @@
+# XLX583 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A JAPAN Int.;JP · Hosted by JR2POZ in Susono City, Sh
+64002;B JAPAN Regional;JP · Hosted by JR2POZ in Susono City, Sh
+64003;C JAPAN National;JP · Hosted by JR2POZ in Susono City, Sh
+64004;D G/W Test;JP · Hosted by JR2POZ in Susono City, Sh
+64005;E Echo Test;JP · Hosted by JR2POZ in Susono City, Sh
+64006;F Freedom;JP · Hosted by JR2POZ in Susono City, Sh
+64007;G;JP · Hosted by JR2POZ in Susono City, Sh
+64008;H;JP · Hosted by JR2POZ in Susono City, Sh
+64009;I;JP · Hosted by JR2POZ in Susono City, Sh
+64010;J;JP · Hosted by JR2POZ in Susono City, Sh
+64011;K;JP · Hosted by JR2POZ in Susono City, Sh
+64012;L;JP · Hosted by JR2POZ in Susono City, Sh
+64013;M DMR Community;JP · Hosted by JR2POZ in Susono City, Sh
+64014;N Norakuro;JP · Hosted by JR2POZ in Susono City, Sh
+64015;O;JP · Hosted by JR2POZ in Susono City, Sh
+64016;P;JP · Hosted by JR2POZ in Susono City, Sh
+64017;Q;JP · Hosted by JR2POZ in Susono City, Sh
+64018;R;JP · Hosted by JR2POZ in Susono City, Sh
+64019;S;JP · Hosted by JR2POZ in Susono City, Sh
+64020;T;JP · Hosted by JR2POZ in Susono City, Sh
+64021;U URANOHOSHI;JP · Hosted by JR2POZ in Susono City, Sh
+64022;V;JP · Hosted by JR2POZ in Susono City, Sh
+64023;W;JP · Hosted by JR2POZ in Susono City, Sh
+64024;X;JP · Hosted by JR2POZ in Susono City, Sh
+64025;Y;JP · Hosted by JR2POZ in Susono City, Sh
+64026;Z;JP · Hosted by JR2POZ in Susono City, Sh

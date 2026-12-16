@@ -1,0 +1,29 @@
+# XLX500 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+# Reflector data provided by DVRef — https://dvref.com/ (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/; acceptable use: https://dvref.com/aup/). Descriptions trimmed to fit.
+64001;A General Use;AU · XLX500 currently D-Star, DMR, YSF
+64002;B BM TG5050;AU · XLX500 currently D-Star, DMR, YSF
+64003;C BM TG50526;AU · XLX500 currently D-Star, DMR, YSF
+64004;D BM TG505;AU · XLX500 currently D-Star, DMR, YSF
+64005;E Echo Test;AU · XLX500 currently D-Star, DMR, YSF
+64006;F BM TG50525;AU · XLX500 currently D-Star, DMR, YSF
+64007;G General Use;AU · XLX500 currently D-Star, DMR, YSF
+64008;H BM TG50529;AU · XLX500 currently D-Star, DMR, YSF
+64009;I BM TG505005;AU · XLX500 currently D-Star, DMR, YSF
+64010;J;AU · XLX500 currently D-Star, DMR, YSF
+64011;K;AU · XLX500 currently D-Star, DMR, YSF
+64012;L;AU · XLX500 currently D-Star, DMR, YSF
+64013;M;AU · XLX500 currently D-Star, DMR, YSF
+64014;N BM TG5052-NSW;AU · XLX500 currently D-Star, DMR, YSF
+64015;O;AU · XLX500 currently D-Star, DMR, YSF
+64016;P;AU · XLX500 currently D-Star, DMR, YSF
+64017;Q BM TG5054-QLD;AU · XLX500 currently D-Star, DMR, YSF
+64018;R;AU · XLX500 currently D-Star, DMR, YSF
+64019;S;AU · XLX500 currently D-Star, DMR, YSF
+64020;T;AU · XLX500 currently D-Star, DMR, YSF
+64021;U;AU · XLX500 currently D-Star, DMR, YSF
+64022;V BM TG5053-VIC;AU · XLX500 currently D-Star, DMR, YSF
+64023;W;AU · XLX500 currently D-Star, DMR, YSF
+64024;X BM TG505205;AU · XLX500 currently D-Star, DMR, YSF
+64025;Y YSF;AU · XLX500 currently D-Star, DMR, YSF
+64026;Z BM TG5052110;AU · XLX500 currently D-Star, DMR, YSF

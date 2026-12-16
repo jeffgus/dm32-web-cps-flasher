@@ -1,0 +1,28 @@
+# XLX618 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A XLX886A Link;US · USHemetHangout XLX618 YSF59073 Wire
+64002;B East Coast Reflector S;US · USHemetHangout XLX618 YSF59073 Wire
+64003;C CQ UK;US · USHemetHangout XLX618 YSF59073 Wire
+64004;D Fireside Network;US · USHemetHangout XLX618 YSF59073 Wire
+64005;E Parrot Echo Test;US · USHemetHangout XLX618 YSF59073 Wire
+64006;F Foxtrot;US · USHemetHangout XLX618 YSF59073 Wire
+64007;G Golf Rm;US · USHemetHangout XLX618 YSF59073 Wire
+64008;H Hemet Hangout RPT C4FM;US · USHemetHangout XLX618 YSF59073 Wire
+64009;I ARES RACES ERC Linked ;US · USHemetHangout XLX618 YSF59073 Wire
+64010;J J Rm;US · USHemetHangout XLX618 YSF59073 Wire
+64011;K Larrys Rm;US · USHemetHangout XLX618 YSF59073 Wire
+64012;L LDARC AnalogRPT;US · USHemetHangout XLX618 YSF59073 Wire
+64013;M Mike;US · USHemetHangout XLX618 YSF59073 Wire
+64014;N November;US · USHemetHangout XLX618 YSF59073 Wire
+64015;O Oscsr;US · USHemetHangout XLX618 YSF59073 Wire
+64016;P Papa Sys;US · USHemetHangout XLX618 YSF59073 Wire
+64017;Q Quebeq;US · USHemetHangout XLX618 YSF59073 Wire
+64018;R Ricks Rm;US · USHemetHangout XLX618 YSF59073 Wire
+64019;S San Jacinto Rm;US · USHemetHangout XLX618 YSF59073 Wire
+64020;T AmComm TG 321 - Tech C;US · USHemetHangout XLX618 YSF59073 Wire
+64021;U US America Link;US · USHemetHangout XLX618 YSF59073 Wire
+64022;V Victor;US · USHemetHangout XLX618 YSF59073 Wire
+64023;W Wolfe Lair;US · USHemetHangout XLX618 YSF59073 Wire
+64024;X ChatterBox;US · USHemetHangout XLX618 YSF59073 Wire
+64025;Y Alabama Link;US · USHemetHangout XLX618 YSF59073 Wire
+64026;Z Zulu;US · USHemetHangout XLX618 YSF59073 Wire

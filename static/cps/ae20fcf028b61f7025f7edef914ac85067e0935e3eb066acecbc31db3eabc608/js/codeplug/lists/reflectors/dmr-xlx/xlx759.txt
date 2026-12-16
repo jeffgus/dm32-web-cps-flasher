@@ -1,0 +1,28 @@
+# XLX759 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Japan Int.;JP · XLX759 Reflector JQ7FQA
+64002;B Japan Regional;JP · XLX759 Reflector JQ7FQA
+64003;C Japan National;JP · XLX759 Reflector JQ7FQA
+64004;D Sendai;JP · XLX759 Reflector JQ7FQA
+64005;E Echo Test;JP · XLX759 Reflector JQ7FQA
+64006;F Modem;JP · XLX759 Reflector JQ7FQA
+64007;G;JP · XLX759 Reflector JQ7FQA
+64008;H;JP · XLX759 Reflector JQ7FQA
+64009;I;JP · XLX759 Reflector JQ7FQA
+64010;J;JP · XLX759 Reflector JQ7FQA
+64011;K;JP · XLX759 Reflector JQ7FQA
+64012;L;JP · XLX759 Reflector JQ7FQA
+64013;M;JP · XLX759 Reflector JQ7FQA
+64014;N;JP · XLX759 Reflector JQ7FQA
+64015;O;JP · XLX759 Reflector JQ7FQA
+64016;P;JP · XLX759 Reflector JQ7FQA
+64017;Q;JP · XLX759 Reflector JQ7FQA
+64018;R;JP · XLX759 Reflector JQ7FQA
+64019;S;JP · XLX759 Reflector JQ7FQA
+64020;T;JP · XLX759 Reflector JQ7FQA
+64021;U;JP · XLX759 Reflector JQ7FQA
+64022;V;JP · XLX759 Reflector JQ7FQA
+64023;W;JP · XLX759 Reflector JQ7FQA
+64024;X;JP · XLX759 Reflector JQ7FQA
+64025;Y;JP · XLX759 Reflector JQ7FQA
+64026;Z;JP · XLX759 Reflector JQ7FQA

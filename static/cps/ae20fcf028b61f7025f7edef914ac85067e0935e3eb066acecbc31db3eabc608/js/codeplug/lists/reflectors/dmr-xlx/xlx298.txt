@@ -1,0 +1,28 @@
+# XLX298 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A NAGOYA JAPAN Int.;JP · JF2ANH Test
+64002;B NAGOYA JAPAN Regional;JP · JF2ANH Test
+64003;C NAGOYA JAPAN National;JP · JF2ANH Test
+64004;D XLX LINK;JP · JF2ANH Test
+64005;E REF064 G/W;JP · JF2ANH Test
+64006;F;JP · JF2ANH Test
+64007;G DMR/YSF/ASL/WIRES;JP · JF2ANH Test
+64008;H;JP · JF2ANH Test
+64009;I;JP · JF2ANH Test
+64010;J;JP · JF2ANH Test
+64011;K;JP · JF2ANH Test
+64012;L;JP · JF2ANH Test
+64013;M;JP · JF2ANH Test
+64014;N;JP · JF2ANH Test
+64015;O;JP · JF2ANH Test
+64016;P;JP · JF2ANH Test
+64017;Q;JP · JF2ANH Test
+64018;R;JP · JF2ANH Test
+64019;S;JP · JF2ANH Test
+64020;T;JP · JF2ANH Test
+64021;U;JP · JF2ANH Test
+64022;V;JP · JF2ANH Test
+64023;W;JP · JF2ANH Test
+64024;X;JP · JF2ANH Test
+64025;Y TGIF/M17/NXDN/YSF2;JP · JF2ANH Test
+64026;Z;JP · JF2ANH Test

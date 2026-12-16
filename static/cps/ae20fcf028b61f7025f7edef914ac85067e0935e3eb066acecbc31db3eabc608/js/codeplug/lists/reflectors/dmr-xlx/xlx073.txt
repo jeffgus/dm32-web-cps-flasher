@@ -1,0 +1,28 @@
+# XLX073 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A USA Int.;US · Multimode in the FOG Module F - FOG
+64002;B USA Regional;US · Multimode in the FOG Module F - FOG
+64003;C USA National;US · Multimode in the FOG Module F - FOG
+64004;D;US · Multimode in the FOG Module F - FOG
+64005;E ECHO / / YSF DG-ID 14;US · Multimode in the FOG Module F - FOG
+64006;F The FOG / TGIF 3175 P2;US · Multimode in the FOG Module F - FOG
+64007;G Allstar 21791 TGIF 317;US · Multimode in the FOG Module F - FOG
+64008;H;US · Multimode in the FOG Module F - FOG
+64009;I;US · Multimode in the FOG Module F - FOG
+64010;J SCARSVOIP / / TGIF 265;US · Multimode in the FOG Module F - FOG
+64011;K;US · Multimode in the FOG Module F - FOG
+64012;L;US · Multimode in the FOG Module F - FOG
+64013;M;US · Multimode in the FOG Module F - FOG
+64014;N;US · Multimode in the FOG Module F - FOG
+64015;O;US · Multimode in the FOG Module F - FOG
+64016;P;US · Multimode in the FOG Module F - FOG
+64017;Q;US · Multimode in the FOG Module F - FOG
+64018;R;US · Multimode in the FOG Module F - FOG
+64019;S;US · Multimode in the FOG Module F - FOG
+64020;T;US · Multimode in the FOG Module F - FOG
+64021;U;US · Multimode in the FOG Module F - FOG
+64022;V;US · Multimode in the FOG Module F - FOG
+64023;W;US · Multimode in the FOG Module F - FOG
+64024;X;US · Multimode in the FOG Module F - FOG
+64025;Y;US · Multimode in the FOG Module F - FOG
+64026;Z;US · Multimode in the FOG Module F - FOG

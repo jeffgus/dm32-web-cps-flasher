@@ -1,0 +1,28 @@
+# XLX412 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Japan Int.;JP · Hosted by JH4UVQ , Japan
+64002;B Japan Regional;JP · Hosted by JH4UVQ , Japan
+64003;C Japan National;JP · Hosted by JH4UVQ , Japan
+64004;D;JP · Hosted by JH4UVQ , Japan
+64005;E;JP · Hosted by JH4UVQ , Japan
+64006;F;JP · Hosted by JH4UVQ , Japan
+64007;G;JP · Hosted by JH4UVQ , Japan
+64008;H;JP · Hosted by JH4UVQ , Japan
+64009;I;JP · Hosted by JH4UVQ , Japan
+64010;J;JP · Hosted by JH4UVQ , Japan
+64011;K;JP · Hosted by JH4UVQ , Japan
+64012;L;JP · Hosted by JH4UVQ , Japan
+64013;M;JP · Hosted by JH4UVQ , Japan
+64014;N;JP · Hosted by JH4UVQ , Japan
+64015;O;JP · Hosted by JH4UVQ , Japan
+64016;P Peanut;JP · Hosted by JH4UVQ , Japan
+64017;Q;JP · Hosted by JH4UVQ , Japan
+64018;R;JP · Hosted by JH4UVQ , Japan
+64019;S;JP · Hosted by JH4UVQ , Japan
+64020;T;JP · Hosted by JH4UVQ , Japan
+64021;U;JP · Hosted by JH4UVQ , Japan
+64022;V;JP · Hosted by JH4UVQ , Japan
+64023;W;JP · Hosted by JH4UVQ , Japan
+64024;X;JP · Hosted by JH4UVQ , Japan
+64025;Y;JP · Hosted by JH4UVQ , Japan
+64026;Z;JP · Hosted by JH4UVQ , Japan

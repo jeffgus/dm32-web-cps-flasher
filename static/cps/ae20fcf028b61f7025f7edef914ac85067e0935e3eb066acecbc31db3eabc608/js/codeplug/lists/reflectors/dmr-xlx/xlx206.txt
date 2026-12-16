@@ -1,0 +1,12 @@
+# XLX206 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A BM TG 2722 (IE Calling;IE · Shannon Basin Radio Club | Multi Mo
+64002;B BM TG 2724 (YSF-IE);IE · Shannon Basin Radio Club | Multi Mo
+64003;C BM TG 2729 (AREN);IE · Shannon Basin Radio Club | Multi Mo
+64004;D BM TG 2723 (IE Chat);IE · Shannon Basin Radio Club | Multi Mo
+64005;E BM TG 272 (Ireland);IE · Shannon Basin Radio Club | Multi Mo
+64006;F BM TG 92 (Europe);IE · Shannon Basin Radio Club | Multi Mo
+64007;G YSF CQ-UK;IE · Shannon Basin Radio Club | Multi Mo
+64008;H YSF CQ-N-Ireland;IE · Shannon Basin Radio Club | Multi Mo
+64009;I;IE · Shannon Basin Radio Club | Multi Mo
+64010;J Parrot / Echo Test;IE · Shannon Basin Radio Club | Multi Mo

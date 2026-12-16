@@ -1,0 +1,9 @@
+# XLX071 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Daegu, South Int.;KR · Thank you for visit XLX071 Reflecto
+64002;B Daegu, South Regional;KR · Thank you for visit XLX071 Reflecto
+64003;C Daegu, South National;KR · Thank you for visit XLX071 Reflecto
+64008;H DGDstar;KR · Thank you for visit XLX071 Reflecto
+64012;L 6L0LO#1;KR · Thank you for visit XLX071 Reflecto
+64013;M 6L0LO#2;KR · Thank you for visit XLX071 Reflecto
+64021;U US-Net;KR · Thank you for visit XLX071 Reflecto

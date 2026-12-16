@@ -1,0 +1,28 @@
+# XLX749 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A D*STAR Connect;US · World Wide DX-Link System
+64002;B Waffle Group;US · World Wide DX-Link System
+64003;C DX-LINK;US · World Wide DX-Link System
+64004;D WDRG XLX042D;US · World Wide DX-Link System
+64005;E Experimental;US · World Wide DX-Link System
+64006;F D*STAR Freeway;US · World Wide DX-Link System
+64007;G CQ-UK;US · World Wide DX-Link System
+64008;H;US · World Wide DX-Link System
+64009;I;US · World Wide DX-Link System
+64010;J;US · World Wide DX-Link System
+64011;K Steel Highway;US · World Wide DX-Link System
+64012;L;US · World Wide DX-Link System
+64013;M;US · World Wide DX-Link System
+64014;N;US · World Wide DX-Link System
+64015;O;US · World Wide DX-Link System
+64016;P;US · World Wide DX-Link System
+64017;Q;US · World Wide DX-Link System
+64018;R;US · World Wide DX-Link System
+64019;S;US · World Wide DX-Link System
+64020;T QRV73.com;US · World Wide DX-Link System
+64021;U;US · World Wide DX-Link System
+64022;V;US · World Wide DX-Link System
+64023;W;US · World Wide DX-Link System
+64024;X FreeStar;US · World Wide DX-Link System
+64025;Y;US · World Wide DX-Link System
+64026;Z;US · World Wide DX-Link System

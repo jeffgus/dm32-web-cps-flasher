@@ -1,0 +1,12 @@
+# XLX056 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A SCMIDLANDS;US · scmidlands.network, YSF 90443, XLX0
+64002;B Ham Tech Chat;US · scmidlands.network, YSF 90443, XLX0
+64003;C;US · scmidlands.network, YSF 90443, XLX0
+64004;D;US · scmidlands.network, YSF 90443, XLX0
+64005;E;US · scmidlands.network, YSF 90443, XLX0
+64006;F;US · scmidlands.network, YSF 90443, XLX0
+64007;G;US · scmidlands.network, YSF 90443, XLX0
+64008;H;US · scmidlands.network, YSF 90443, XLX0
+64009;I;US · scmidlands.network, YSF 90443, XLX0
+64010;J;US · scmidlands.network, YSF 90443, XLX0

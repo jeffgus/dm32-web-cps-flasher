@@ -1,0 +1,12 @@
+# XLX069 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A ELITE;ES · Grupo ELITE
+64002;B D-STAR;ES · Grupo ELITE
+64003;C ZULURADIO;ES · Grupo ELITE
+64004;D CQ-DX;ES · Grupo ELITE
+64005;E IBERIA;ES · Grupo ELITE
+64006;F 112;ES · Grupo ELITE
+64007;G DURANGO;ES · Grupo ELITE
+64008;H EXPERIMENTAL;ES · Grupo ELITE
+64009;I EXPERIMENTAL;ES · Grupo ELITE
+64010;J EXPERIMENTAL;ES · Grupo ELITE

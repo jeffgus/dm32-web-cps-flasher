@@ -1,0 +1,28 @@
+# XLX240 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A HB9V;CH · Réflecteur Multi-mode Français HB9V
+64002;B libre;CH · Réflecteur Multi-mode Français HB9V
+64003;C libre;CH · Réflecteur Multi-mode Français HB9V
+64004;D libre;CH · Réflecteur Multi-mode Français HB9V
+64005;E libre;CH · Réflecteur Multi-mode Français HB9V
+64006;F libre;CH · Réflecteur Multi-mode Français HB9V
+64007;G libre;CH · Réflecteur Multi-mode Français HB9V
+64008;H libre;CH · Réflecteur Multi-mode Français HB9V
+64009;I libre;CH · Réflecteur Multi-mode Français HB9V
+64010;J libre;CH · Réflecteur Multi-mode Français HB9V
+64011;K libre;CH · Réflecteur Multi-mode Français HB9V
+64012;L libre;CH · Réflecteur Multi-mode Français HB9V
+64013;M libre;CH · Réflecteur Multi-mode Français HB9V
+64014;N libre;CH · Réflecteur Multi-mode Français HB9V
+64015;O libre;CH · Réflecteur Multi-mode Français HB9V
+64016;P libre;CH · Réflecteur Multi-mode Français HB9V
+64017;Q libre;CH · Réflecteur Multi-mode Français HB9V
+64018;R libre;CH · Réflecteur Multi-mode Français HB9V
+64019;S libre;CH · Réflecteur Multi-mode Français HB9V
+64020;T libre;CH · Réflecteur Multi-mode Français HB9V
+64021;U libre;CH · Réflecteur Multi-mode Français HB9V
+64022;V libre;CH · Réflecteur Multi-mode Français HB9V
+64023;W libre;CH · Réflecteur Multi-mode Français HB9V
+64024;X libre;CH · Réflecteur Multi-mode Français HB9V
+64025;Y libre;CH · Réflecteur Multi-mode Français HB9V
+64026;Z libre;CH · Réflecteur Multi-mode Français HB9V

@@ -1,0 +1,28 @@
+# XLX499 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A (International);JP · Hosted by CQHAMNET / PRUG - Linked
+64002;B Japan Regional;JP · Hosted by CQHAMNET / PRUG - Linked
+64003;C Japan National;JP · Hosted by CQHAMNET / PRUG - Linked
+64004;D GateWay TEST;JP · Hosted by CQHAMNET / PRUG - Linked
+64005;E Echo TEST;JP · Hosted by CQHAMNET / PRUG - Linked
+64006;F Miscellaneous;JP · Hosted by CQHAMNET / PRUG - Linked
+64007;G DMR;JP · Hosted by CQHAMNET / PRUG - Linked
+64008;H Local TEST;JP · Hosted by CQHAMNET / PRUG - Linked
+64009;I Local TEST;JP · Hosted by CQHAMNET / PRUG - Linked
+64010;J Local TEST;JP · Hosted by CQHAMNET / PRUG - Linked
+64011;K Local TEST;JP · Hosted by CQHAMNET / PRUG - Linked
+64012;L DPRS/D-RATS;JP · Hosted by CQHAMNET / PRUG - Linked
+64013;M;JP · Hosted by CQHAMNET / PRUG - Linked
+64014;N;JP · Hosted by CQHAMNET / PRUG - Linked
+64015;O;JP · Hosted by CQHAMNET / PRUG - Linked
+64016;P D-Star Parrot;JP · Hosted by CQHAMNET / PRUG - Linked
+64017;Q;JP · Hosted by CQHAMNET / PRUG - Linked
+64018;R;JP · Hosted by CQHAMNET / PRUG - Linked
+64019;S;JP · Hosted by CQHAMNET / PRUG - Linked
+64020;T;JP · Hosted by CQHAMNET / PRUG - Linked
+64021;U;JP · Hosted by CQHAMNET / PRUG - Linked
+64022;V SFR DIGI;JP · Hosted by CQHAMNET / PRUG - Linked
+64023;W NoraExtCon TEST;JP · Hosted by CQHAMNET / PRUG - Linked
+64024;X XLX YSF ->;JP · Hosted by CQHAMNET / PRUG - Linked
+64025;Y <- DMR;JP · Hosted by CQHAMNET / PRUG - Linked
+64026;Z DMR Parrot;JP · Hosted by CQHAMNET / PRUG - Linked

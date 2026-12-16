@@ -1,0 +1,28 @@
+# XLX058 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Japan Int.;JP · Hosted by VoIP Gifu Net Ham Club (J
+64002;B Japan Regional;JP · Hosted by VoIP Gifu Net Ham Club (J
+64003;C Japan National;JP · Hosted by VoIP Gifu Net Ham Club (J
+64004;D G/W Test;JP · Hosted by VoIP Gifu Net Ham Club (J
+64005;E Echo Test;JP · Hosted by VoIP Gifu Net Ham Club (J
+64006;F Freedom;JP · Hosted by VoIP Gifu Net Ham Club (J
+64007;G;JP · Hosted by VoIP Gifu Net Ham Club (J
+64008;H;JP · Hosted by VoIP Gifu Net Ham Club (J
+64009;I;JP · Hosted by VoIP Gifu Net Ham Club (J
+64010;J;JP · Hosted by VoIP Gifu Net Ham Club (J
+64011;K;JP · Hosted by VoIP Gifu Net Ham Club (J
+64012;L Peanut;JP · Hosted by VoIP Gifu Net Ham Club (J
+64013;M;JP · Hosted by VoIP Gifu Net Ham Club (J
+64014;N;JP · Hosted by VoIP Gifu Net Ham Club (J
+64015;O;JP · Hosted by VoIP Gifu Net Ham Club (J
+64016;P Local;JP · Hosted by VoIP Gifu Net Ham Club (J
+64017;Q;JP · Hosted by VoIP Gifu Net Ham Club (J
+64018;R;JP · Hosted by VoIP Gifu Net Ham Club (J
+64019;S;JP · Hosted by VoIP Gifu Net Ham Club (J
+64020;T;JP · Hosted by VoIP Gifu Net Ham Club (J
+64021;U;JP · Hosted by VoIP Gifu Net Ham Club (J
+64022;V;JP · Hosted by VoIP Gifu Net Ham Club (J
+64023;W;JP · Hosted by VoIP Gifu Net Ham Club (J
+64024;X;JP · Hosted by VoIP Gifu Net Ham Club (J
+64025;Y;JP · Hosted by VoIP Gifu Net Ham Club (J
+64026;Z Private;JP · Hosted by VoIP Gifu Net Ham Club (J

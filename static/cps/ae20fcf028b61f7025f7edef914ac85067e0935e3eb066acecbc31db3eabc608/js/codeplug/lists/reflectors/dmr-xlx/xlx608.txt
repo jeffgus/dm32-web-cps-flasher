@@ -1,0 +1,28 @@
+# XLX608 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Japan Int.;JP · WELCOME XRF608 Reflector by JR6PUE
+64002;B Japan Regional;JP · WELCOME XRF608 Reflector by JR6PUE
+64003;C Japan National;JP · WELCOME XRF608 Reflector by JR6PUE
+64004;D G/W Test;JP · WELCOME XRF608 Reflector by JR6PUE
+64005;E Echo Test;JP · WELCOME XRF608 Reflector by JR6PUE
+64006;F Freedom;JP · WELCOME XRF608 Reflector by JR6PUE
+64007;G;JP · WELCOME XRF608 Reflector by JR6PUE
+64008;H;JP · WELCOME XRF608 Reflector by JR6PUE
+64009;I;JP · WELCOME XRF608 Reflector by JR6PUE
+64010;J;JP · WELCOME XRF608 Reflector by JR6PUE
+64011;K Kita-Kyushu;JP · WELCOME XRF608 Reflector by JR6PUE
+64012;L;JP · WELCOME XRF608 Reflector by JR6PUE
+64013;M;JP · WELCOME XRF608 Reflector by JR6PUE
+64014;N;JP · WELCOME XRF608 Reflector by JR6PUE
+64015;O;JP · WELCOME XRF608 Reflector by JR6PUE
+64016;P;JP · WELCOME XRF608 Reflector by JR6PUE
+64017;Q;JP · WELCOME XRF608 Reflector by JR6PUE
+64018;R;JP · WELCOME XRF608 Reflector by JR6PUE
+64019;S;JP · WELCOME XRF608 Reflector by JR6PUE
+64020;T;JP · WELCOME XRF608 Reflector by JR6PUE
+64021;U;JP · WELCOME XRF608 Reflector by JR6PUE
+64022;V;JP · WELCOME XRF608 Reflector by JR6PUE
+64023;W;JP · WELCOME XRF608 Reflector by JR6PUE
+64024;X Local;JP · WELCOME XRF608 Reflector by JR6PUE
+64025;Y;JP · WELCOME XRF608 Reflector by JR6PUE
+64026;Z Private;JP · WELCOME XRF608 Reflector by JR6PUE

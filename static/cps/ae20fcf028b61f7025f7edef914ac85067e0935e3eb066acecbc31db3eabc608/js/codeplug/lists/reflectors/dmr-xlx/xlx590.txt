@@ -1,0 +1,28 @@
+# XLX590 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Japan Int.;JP · experiment
+64002;B Japan Regional;JP · experiment
+64003;C Japan National;JP · experiment
+64004;D;JP · experiment
+64005;E;JP · experiment
+64006;F;JP · experiment
+64007;G;JP · experiment
+64008;H;JP · experiment
+64009;I;JP · experiment
+64010;J;JP · experiment
+64011;K;JP · experiment
+64012;L;JP · experiment
+64013;M;JP · experiment
+64014;N;JP · experiment
+64015;O;JP · experiment
+64016;P;JP · experiment
+64017;Q;JP · experiment
+64018;R;JP · experiment
+64019;S;JP · experiment
+64020;T;JP · experiment
+64021;U;JP · experiment
+64022;V;JP · experiment
+64023;W;JP · experiment
+64024;X;JP · experiment
+64025;Y;JP · experiment
+64026;Z;JP · experiment

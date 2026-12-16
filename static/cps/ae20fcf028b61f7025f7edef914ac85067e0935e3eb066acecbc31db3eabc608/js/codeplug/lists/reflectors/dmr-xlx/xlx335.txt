@@ -1,0 +1,12 @@
+# XLX335 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A USA Int.;US · Fusion soon Linked to Wires-x room
+64002;B Yaesu Fusion;US · Fusion soon Linked to Wires-x room
+64003;C USA National;US · Fusion soon Linked to Wires-x room
+64004;D;US · Fusion soon Linked to Wires-x room
+64005;E;US · Fusion soon Linked to Wires-x room
+64006;F;US · Fusion soon Linked to Wires-x room
+64007;G;US · Fusion soon Linked to Wires-x room
+64008;H;US · Fusion soon Linked to Wires-x room
+64009;I;US · Fusion soon Linked to Wires-x room
+64010;J;US · Fusion soon Linked to Wires-x room

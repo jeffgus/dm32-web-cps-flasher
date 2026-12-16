@@ -1,0 +1,9 @@
+# XLX827 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A HOU_8207;US · Houston Area XLX Reflector
+64002;B BRZ_8288;US · Houston Area XLX Reflector
+64003;C CHAT;US · Houston Area XLX Reflector
+64004;D TEST;US · Houston Area XLX Reflector
+64005;E;US · Houston Area XLX Reflector
+64006;F;US · Houston Area XLX Reflector
+64007;G GOAT;US · Houston Area XLX Reflector

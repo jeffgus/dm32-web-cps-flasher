@@ -1,0 +1,28 @@
+# XLX781 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Japan Int.;JP · Welcome to XLX781 Reflector Tosa-Ko
+64002;B Japan Regional;JP · Welcome to XLX781 Reflector Tosa-Ko
+64003;C Japan National;JP · Welcome to XLX781 Reflector Tosa-Ko
+64004;D G/W Test;JP · Welcome to XLX781 Reflector Tosa-Ko
+64005;E Echo Test;JP · Welcome to XLX781 Reflector Tosa-Ko
+64006;F Freedom;JP · Welcome to XLX781 Reflector Tosa-Ko
+64007;G DMR+ 4900;JP · Welcome to XLX781 Reflector Tosa-Ko
+64008;H X431&X781;JP · Welcome to XLX781 Reflector Tosa-Ko
+64009;I;JP · Welcome to XLX781 Reflector Tosa-Ko
+64010;J;JP · Welcome to XLX781 Reflector Tosa-Ko
+64011;K KOCHI;JP · Welcome to XLX781 Reflector Tosa-Ko
+64012;L;JP · Welcome to XLX781 Reflector Tosa-Ko
+64013;M;JP · Welcome to XLX781 Reflector Tosa-Ko
+64014;N;JP · Welcome to XLX781 Reflector Tosa-Ko
+64015;O;JP · Welcome to XLX781 Reflector Tosa-Ko
+64016;P;JP · Welcome to XLX781 Reflector Tosa-Ko
+64017;Q;JP · Welcome to XLX781 Reflector Tosa-Ko
+64018;R Ryoma;JP · Welcome to XLX781 Reflector Tosa-Ko
+64019;S Shikoku;JP · Welcome to XLX781 Reflector Tosa-Ko
+64020;T;JP · Welcome to XLX781 Reflector Tosa-Ko
+64021;U;JP · Welcome to XLX781 Reflector Tosa-Ko
+64022;V VoIP-Digipeat;JP · Welcome to XLX781 Reflector Tosa-Ko
+64023;W;JP · Welcome to XLX781 Reflector Tosa-Ko
+64024;X;JP · Welcome to XLX781 Reflector Tosa-Ko
+64025;Y YSF/DSTAR;JP · Welcome to XLX781 Reflector Tosa-Ko
+64026;Z;JP · Welcome to XLX781 Reflector Tosa-Ko

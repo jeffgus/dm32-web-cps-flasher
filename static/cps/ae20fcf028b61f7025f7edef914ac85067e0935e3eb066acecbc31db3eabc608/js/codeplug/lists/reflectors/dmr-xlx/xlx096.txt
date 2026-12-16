@@ -1,0 +1,28 @@
+# XLX096 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A KOREA Int.;KR · Busan DV Research Group
+64002;B KOREA Regional;KR · Busan DV Research Group
+64003;C KOREA National;KR · Busan DV Research Group
+64004;D;KR · Busan DV Research Group
+64005;E;KR · Busan DV Research Group
+64006;F;KR · Busan DV Research Group
+64007;G;KR · Busan DV Research Group
+64008;H;KR · Busan DV Research Group
+64009;I;KR · Busan DV Research Group
+64010;J;KR · Busan DV Research Group
+64011;K;KR · Busan DV Research Group
+64012;L;KR · Busan DV Research Group
+64013;M;KR · Busan DV Research Group
+64014;N;KR · Busan DV Research Group
+64015;O;KR · Busan DV Research Group
+64016;P;KR · Busan DV Research Group
+64017;Q;KR · Busan DV Research Group
+64018;R;KR · Busan DV Research Group
+64019;S;KR · Busan DV Research Group
+64020;T;KR · Busan DV Research Group
+64021;U;KR · Busan DV Research Group
+64022;V;KR · Busan DV Research Group
+64023;W;KR · Busan DV Research Group
+64024;X;KR · Busan DV Research Group
+64025;Y;KR · Busan DV Research Group
+64026;Z;KR · Busan DV Research Group

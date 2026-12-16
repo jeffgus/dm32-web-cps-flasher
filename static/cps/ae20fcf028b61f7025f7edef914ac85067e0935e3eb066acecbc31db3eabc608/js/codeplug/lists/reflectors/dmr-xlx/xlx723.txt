@@ -1,0 +1,9 @@
+# XLX723 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Greece Int.;GR · Testing... Interlinks are welcomed
+64002;B Greece Regional;GR · Testing... Interlinks are welcomed
+64003;C Greece National;GR · Testing... Interlinks are welcomed
+64004;D DMR/Data;GR · Testing... Interlinks are welcomed
+64005;E Test1;GR · Testing... Interlinks are welcomed
+64006;F Test2;GR · Testing... Interlinks are welcomed
+64007;G Test3;GR · Testing... Interlinks are welcomed

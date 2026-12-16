@@ -1,0 +1,28 @@
+# XLX810 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Analog<->Digital<->Tra;US · 810 Network: KW4BET-L, XLX810A-Tran
+64002;B Bravo;US · 810 Network: KW4BET-L, XLX810A-Tran
+64003;C Charlie;US · 810 Network: KW4BET-L, XLX810A-Tran
+64004;D Delta;US · 810 Network: KW4BET-L, XLX810A-Tran
+64005;E Echo;US · 810 Network: KW4BET-L, XLX810A-Tran
+64006;F Foxtrot;US · 810 Network: KW4BET-L, XLX810A-Tran
+64007;G Golf;US · 810 Network: KW4BET-L, XLX810A-Tran
+64008;H Hotel;US · 810 Network: KW4BET-L, XLX810A-Tran
+64009;I India;US · 810 Network: KW4BET-L, XLX810A-Tran
+64010;J Juilet;US · 810 Network: KW4BET-L, XLX810A-Tran
+64011;K Kilo;US · 810 Network: KW4BET-L, XLX810A-Tran
+64012;L Lima;US · 810 Network: KW4BET-L, XLX810A-Tran
+64013;M Mike;US · 810 Network: KW4BET-L, XLX810A-Tran
+64014;N Novenber;US · 810 Network: KW4BET-L, XLX810A-Tran
+64015;O Oscar;US · 810 Network: KW4BET-L, XLX810A-Tran
+64016;P Papa;US · 810 Network: KW4BET-L, XLX810A-Tran
+64017;Q Quebec;US · 810 Network: KW4BET-L, XLX810A-Tran
+64018;R Romeo;US · 810 Network: KW4BET-L, XLX810A-Tran
+64019;S Sierra;US · 810 Network: KW4BET-L, XLX810A-Tran
+64020;T Tango;US · 810 Network: KW4BET-L, XLX810A-Tran
+64021;U Uniform;US · 810 Network: KW4BET-L, XLX810A-Tran
+64022;V Victor;US · 810 Network: KW4BET-L, XLX810A-Tran
+64023;W Whiskey;US · 810 Network: KW4BET-L, XLX810A-Tran
+64024;X X-ray;US · 810 Network: KW4BET-L, XLX810A-Tran
+64025;Y Yankee;US · 810 Network: KW4BET-L, XLX810A-Tran
+64026;Z Zulu;US · 810 Network: KW4BET-L, XLX810A-Tran

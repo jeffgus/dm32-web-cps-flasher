@@ -1,0 +1,16 @@
+# XLX898 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+# Reflector data provided by DVRef — https://dvref.com/ (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/; acceptable use: https://dvref.com/aup/). Descriptions trimmed to fit.
+64001;A World (Interlink) - Pe;World (Interlink) - Peer with XLX933
+64002;B Brabant Wallon;BE · XLX Wallonie - Belgique francophone
+64003;C Module principal : DMR;Module principal : DMR, YSF & NXDN
+64005;E Echo;BE · XLX Wallonie - Belgique francophone
+64008;H Hainaut;BE · XLX Wallonie - Belgique francophone
+64012;L Liège;BE · XLX Wallonie - Belgique francophone
+64013;M M-17 (expérimental);BE · XLX Wallonie - Belgique francophone
+64014;N Namur;BE · XLX Wallonie - Belgique francophone
+64020;T Tests;BE · XLX Wallonie - Belgique francophone
+64021;U LUxembourg;BE · XLX Wallonie - Belgique francophone
+64023;W Peer with XLX933;BE · XLX Wallonie - Belgique francophone
+64024;X BruXelles;BE · XLX Wallonie - Belgique francophone
+64026;Z BlaBla;BE · XLX Wallonie - Belgique francophone

@@ -1,0 +1,28 @@
+# XLX321 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Italy Int.;IT · Dolomites Radio Club - HAMNET ONLY
+64002;B Italy Regional;IT · Dolomites Radio Club - HAMNET ONLY
+64003;C Italy National;IT · Dolomites Radio Club - HAMNET ONLY
+64004;D;IT · Dolomites Radio Club - HAMNET ONLY
+64005;E;IT · Dolomites Radio Club - HAMNET ONLY
+64006;F Suedtirol Multiprotoco;IT · Dolomites Radio Club - HAMNET ONLY
+64007;G;IT · Dolomites Radio Club - HAMNET ONLY
+64008;H;IT · Dolomites Radio Club - HAMNET ONLY
+64009;I;IT · Dolomites Radio Club - HAMNET ONLY
+64010;J;IT · Dolomites Radio Club - HAMNET ONLY
+64011;K;IT · Dolomites Radio Club - HAMNET ONLY
+64012;L;IT · Dolomites Radio Club - HAMNET ONLY
+64013;M;IT · Dolomites Radio Club - HAMNET ONLY
+64014;N;IT · Dolomites Radio Club - HAMNET ONLY
+64015;O;IT · Dolomites Radio Club - HAMNET ONLY
+64016;P;IT · Dolomites Radio Club - HAMNET ONLY
+64017;Q;IT · Dolomites Radio Club - HAMNET ONLY
+64018;R;IT · Dolomites Radio Club - HAMNET ONLY
+64019;S;IT · Dolomites Radio Club - HAMNET ONLY
+64020;T;IT · Dolomites Radio Club - HAMNET ONLY
+64021;U;IT · Dolomites Radio Club - HAMNET ONLY
+64022;V;IT · Dolomites Radio Club - HAMNET ONLY
+64023;W;IT · Dolomites Radio Club - HAMNET ONLY
+64024;X;IT · Dolomites Radio Club - HAMNET ONLY
+64025;Y;IT · Dolomites Radio Club - HAMNET ONLY
+64026;Z;IT · Dolomites Radio Club - HAMNET ONLY

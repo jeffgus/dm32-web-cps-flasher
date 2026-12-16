@@ -1,0 +1,8 @@
+# XLX197 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A CANADA;CA · Welcome Ottawa/Calgary tri-mode ref
+64002;B World Wide Multi;CA · Welcome Ottawa/Calgary tri-mode ref
+64003;C Alberta;CA · Welcome Ottawa/Calgary tri-mode ref
+64004;D ACS/ARES;CA · Welcome Ottawa/Calgary tri-mode ref
+64005;E Canada East Coast;CA · Welcome Ottawa/Calgary tri-mode ref
+64011;K KARG DG-ID 20;CA · Welcome Ottawa/Calgary tri-mode ref

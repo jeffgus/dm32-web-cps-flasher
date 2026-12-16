@@ -1,0 +1,28 @@
+# XLX750 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A TG53020;NZ · Digital Radio Group NZ
+64002;B DMR+ WW TG1;NZ · Digital Radio Group NZ
+64003;C XLX751 TG53050;NZ · Digital Radio Group NZ
+64004;D XLX750 TG53099;NZ · Digital Radio Group NZ
+64005;E Blind Hams TG87;NZ · Digital Radio Group NZ
+64006;F ZL3 Region TG5303;NZ · Digital Radio Group NZ
+64007;G CQ-UK DMR+ TG22;NZ · Digital Radio Group NZ
+64008;H;NZ · Digital Radio Group NZ
+64009;I;NZ · Digital Radio Group NZ
+64010;J;NZ · Digital Radio Group NZ
+64011;K DMR+ TG530;NZ · Digital Radio Group NZ
+64012;L UK Chatterbox;NZ · Digital Radio Group NZ
+64013;M N.S.W TG5052;NZ · Digital Radio Group NZ
+64014;N Victoria TG5053;NZ · Digital Radio Group NZ
+64015;O Sth Australia TG5055;NZ · Digital Radio Group NZ
+64016;P Tasmania TG5057;NZ · Digital Radio Group NZ
+64017;Q Queensland TG5054;NZ · Digital Radio Group NZ
+64018;R;NZ · Digital Radio Group NZ
+64019;S TG530530;NZ · Digital Radio Group NZ
+64020;T TARC TG53060;NZ · Digital Radio Group NZ
+64021;U;NZ · Digital Radio Group NZ
+64022;V Australia TG505;NZ · Digital Radio Group NZ
+64023;W Quadnet TG320;NZ · Digital Radio Group NZ
+64024;X FreeStar;NZ · Digital Radio Group NZ
+64025;Y XLX750 YSF;NZ · Digital Radio Group NZ
+64026;Z BM TG530;NZ · Digital Radio Group NZ

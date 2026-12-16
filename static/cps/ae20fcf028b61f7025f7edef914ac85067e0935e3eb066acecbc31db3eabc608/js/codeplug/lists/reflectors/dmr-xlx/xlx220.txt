@@ -1,0 +1,28 @@
+# XLX220 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Miyazaki Japan Int.;JP · Welcome to XLX220 in Miyakonojo-Cit
+64002;B Miyazaki Japan Regiona;JP · Welcome to XLX220 in Miyakonojo-Cit
+64003;C Miyazaki Japan Nationa;JP · Welcome to XLX220 in Miyakonojo-Cit
+64004;D;JP · Welcome to XLX220 in Miyakonojo-Cit
+64005;E;JP · Welcome to XLX220 in Miyakonojo-Cit
+64006;F;JP · Welcome to XLX220 in Miyakonojo-Cit
+64007;G;JP · Welcome to XLX220 in Miyakonojo-Cit
+64008;H;JP · Welcome to XLX220 in Miyakonojo-Cit
+64009;I;JP · Welcome to XLX220 in Miyakonojo-Cit
+64010;J;JP · Welcome to XLX220 in Miyakonojo-Cit
+64011;K;JP · Welcome to XLX220 in Miyakonojo-Cit
+64012;L Local;JP · Welcome to XLX220 in Miyakonojo-Cit
+64013;M Miyakonojo;JP · Welcome to XLX220 in Miyakonojo-Cit
+64014;N;JP · Welcome to XLX220 in Miyakonojo-Cit
+64015;O;JP · Welcome to XLX220 in Miyakonojo-Cit
+64016;P Peanut Room;JP · Welcome to XLX220 in Miyakonojo-Cit
+64017;Q;JP · Welcome to XLX220 in Miyakonojo-Cit
+64018;R;JP · Welcome to XLX220 in Miyakonojo-Cit
+64019;S;JP · Welcome to XLX220 in Miyakonojo-Cit
+64020;T;JP · Welcome to XLX220 in Miyakonojo-Cit
+64021;U;JP · Welcome to XLX220 in Miyakonojo-Cit
+64022;V;JP · Welcome to XLX220 in Miyakonojo-Cit
+64023;W;JP · Welcome to XLX220 in Miyakonojo-Cit
+64024;X YSF Miyakonojo;JP · Welcome to XLX220 in Miyakonojo-Cit
+64025;Y YSF/D-Star;JP · Welcome to XLX220 in Miyakonojo-Cit
+64026;Z;JP · Welcome to XLX220 in Miyakonojo-Cit

@@ -1,0 +1,29 @@
+# XLX209 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+# Reflector data provided by DVRef — https://dvref.com/ (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/; acceptable use: https://dvref.com/aup/). Descriptions trimmed to fit.
+64001;A Link REF077 A;US · New XLXd supporting M17
+64002;B Link REF077 B;US · New XLXd supporting M17
+64003;C Link REF077 C;US · New XLXd supporting M17
+64004;D;US · New XLXd supporting M17
+64005;E;US · New XLXd supporting M17
+64006;F;US · New XLXd supporting M17
+64007;G XLX209<>XLX976;US · New XLXd supporting M17
+64008;H;US · New XLXd supporting M17
+64009;I;US · New XLXd supporting M17
+64010;J;US · New XLXd supporting M17
+64011;K;US · New XLXd supporting M17
+64012;L;US · New XLXd supporting M17
+64013;M;US · New XLXd supporting M17
+64014;N;US · New XLXd supporting M17
+64015;O;US · New XLXd supporting M17
+64016;P;US · New XLXd supporting M17
+64017;Q;US · New XLXd supporting M17
+64018;R;US · New XLXd supporting M17
+64019;S;US · New XLXd supporting M17
+64020;T YSF31473 TAC System;US · New XLXd supporting M17
+64021;U;US · New XLXd supporting M17
+64022;V YSF32592 America Link;US · New XLXd supporting M17
+64023;W YSF32453 KC-Wide;US · New XLXd supporting M17
+64024;X;US · New XLXd supporting M17
+64025;Y;US · New XLXd supporting M17
+64026;Z Echo;US · New XLXd supporting M17

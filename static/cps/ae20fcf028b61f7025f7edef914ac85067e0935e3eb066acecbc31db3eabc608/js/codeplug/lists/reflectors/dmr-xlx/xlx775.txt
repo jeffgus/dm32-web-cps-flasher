@@ -1,0 +1,29 @@
+# XLX775 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+# Reflector data provided by DVRef — https://dvref.com/ (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/; acceptable use: https://dvref.com/aup/). Descriptions trimmed to fit.
+64001;A;IT · Regionale Lombardia TG22221 | No Ap
+64002;B;IT · Regionale Lombardia TG22221 | No Ap
+64003;C ARI BM / TG22288;IT · Regionale Lombardia TG22221 | No Ap
+64004;D NO APP! TG222888;IT · Regionale Lombardia TG22221 | No Ap
+64005;E ECHO TEST;IT · Regionale Lombardia TG22221 | No Ap
+64006;F HB9FG RAF Multi / BM T;IT · Regionale Lombardia TG22221 | No Ap
+64007;G;IT · Regionale Lombardia TG22221 | No Ap
+64008;H;IT · Regionale Lombardia TG22221 | No Ap
+64009;I;IT · Regionale Lombardia TG22221 | No Ap
+64010;J;IT · Regionale Lombardia TG22221 | No Ap
+64011;K;IT · Regionale Lombardia TG22221 | No Ap
+64012;L;IT · Regionale Lombardia TG22221 | No Ap
+64013;M Talkgroup Lombardia;IT · Regionale Lombardia TG22221 | No Ap
+64014;N;IT · Regionale Lombardia TG22221 | No Ap
+64015;O;IT · Regionale Lombardia TG22221 | No Ap
+64016;P;IT · Regionale Lombardia TG22221 | No Ap
+64017;Q;IT · Regionale Lombardia TG22221 | No Ap
+64018;R;IT · Regionale Lombardia TG22221 | No Ap
+64019;S;IT · Regionale Lombardia TG22221 | No Ap
+64020;T;IT · Regionale Lombardia TG22221 | No Ap
+64021;U;IT · Regionale Lombardia TG22221 | No Ap
+64022;V;IT · Regionale Lombardia TG22221 | No Ap
+64023;W;IT · Regionale Lombardia TG22221 | No Ap
+64024;X;IT · Regionale Lombardia TG22221 | No Ap
+64025;Y;IT · Regionale Lombardia TG22221 | No Ap
+64026;Z;IT · Regionale Lombardia TG22221 | No Ap

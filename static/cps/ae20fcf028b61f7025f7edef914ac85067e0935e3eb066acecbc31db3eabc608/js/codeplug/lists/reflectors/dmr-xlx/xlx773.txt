@@ -1,0 +1,28 @@
+# XLX773 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Test;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64002;B Italia / DSTAR PURO;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64003;C 773 Local TG222773;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64004;D Italia MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64005;E RNRE Protezione Civile;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64006;F Test;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64007;G Lazio MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64008;H Sardegna MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64009;I Umbria MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64010;J Liguria MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64011;K Piemonte MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64012;L Valle Aosta MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64013;M Lombardia MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64014;N FVG MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64015;O TAA MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64016;P Veneto MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64017;Q Emilia Romagna MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64018;R Toscana MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64019;S Abruzzo MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64020;T Marche MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64021;U Puglia MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64022;V Basilicata MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64023;W Calabria MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64024;X Campania MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64025;Y Molise MP;IT · ZONA 0 - 773 RadioGroup - Roma - La
+64026;Z Sicilia MP;IT · ZONA 0 - 773 RadioGroup - Roma - La

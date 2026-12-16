@@ -1,0 +1,12 @@
+# XLX314 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Argentina-Link;AR · Argentina Link
+64002;B D-Star Only;AR · Argentina Link
+64003;C DMR Only;AR · Argentina Link
+64004;D YSF Only;AR · Argentina Link
+64005;E;AR · Argentina Link
+64006;F;AR · Argentina Link
+64007;G;AR · Argentina Link
+64008;H;AR · Argentina Link
+64009;I;AR · Argentina Link
+64010;J;AR · Argentina Link

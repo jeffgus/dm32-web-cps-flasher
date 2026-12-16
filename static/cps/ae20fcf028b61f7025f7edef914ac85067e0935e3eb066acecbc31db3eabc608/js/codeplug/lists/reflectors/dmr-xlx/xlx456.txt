@@ -1,0 +1,12 @@
+# XLX456 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64003;C D*DL-WEST -;DE · XLX456 - D-STAR/C4FM/DMR/NXDN for G
+64004;D D*DL-NORD -;DE · XLX456 - D-STAR/C4FM/DMR/NXDN for G
+64008;H D*OV-O38 -;DE · XLX456 - D-STAR/C4FM/DMR/NXDN for G
+64018;R D*RHEINL. -;DE · XLX456 - D-STAR/C4FM/DMR/NXDN for G
+64019;S D*23CM RPT -;DE · XLX456 - D-STAR/C4FM/DMR/NXDN for G
+64020;T TEST -;DE · XLX456 - D-STAR/C4FM/DMR/NXDN for G
+64023;W YSF-93342 -;DE · XLX456 - D-STAR/C4FM/DMR/NXDN for G
+64024;X D*HOTSP3 -;DE · XLX456 - D-STAR/C4FM/DMR/NXDN for G
+64025;Y D*HOTSP4 -;DE · XLX456 - D-STAR/C4FM/DMR/NXDN for G
+64026;Z DMR-NRW-TG6 -;DE · XLX456 - D-STAR/C4FM/DMR/NXDN for G

@@ -1,0 +1,28 @@
+# XLX602 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Local;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64002;B Private;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64003;C Local;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64004;D DMR-France;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64005;E Reserve;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64006;F Reserve;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64007;G Reserve;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64008;H Reserve;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64009;I IMRS;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64010;J Reserve;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64011;K Reserve;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64012;L Reserve;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64013;M M17-XLX;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64014;N NXDN-France;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64015;O Reserve;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64016;P P25-France;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64017;Q Reserve;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64018;R Reserve;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64019;S Reserve;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64020;T Reserve;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64021;U Reserve;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64022;V Reserve;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64023;W Reserve;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64024;X YSF-Multi;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64025;Y YSF-France;FR · Serveur XLX/C4FM/NXDN/P25/M17
+64026;Z Mode Echo;FR · Serveur XLX/C4FM/NXDN/P25/M17

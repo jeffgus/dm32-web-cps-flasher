@@ -1,0 +1,28 @@
+# XLX430 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Japan Int.;JP · Atrandom Kure JCC3502, Link to XLX7
+64002;B Japan Regional;JP · Atrandom Kure JCC3502, Link to XLX7
+64003;C Japan National;JP · Atrandom Kure JCC3502, Link to XLX7
+64004;D;JP · Atrandom Kure JCC3502, Link to XLX7
+64005;E;JP · Atrandom Kure JCC3502, Link to XLX7
+64006;F XLX758/833;JP · Atrandom Kure JCC3502, Link to XLX7
+64007;G;JP · Atrandom Kure JCC3502, Link to XLX7
+64008;H XLX904 Hiroshima;JP · Atrandom Kure JCC3502, Link to XLX7
+64009;I;JP · Atrandom Kure JCC3502, Link to XLX7
+64010;J;JP · Atrandom Kure JCC3502, Link to XLX7
+64011;K XLX904 Kure;JP · Atrandom Kure JCC3502, Link to XLX7
+64012;L;JP · Atrandom Kure JCC3502, Link to XLX7
+64013;M XLX794 Matsuyama;JP · Atrandom Kure JCC3502, Link to XLX7
+64014;N;JP · Atrandom Kure JCC3502, Link to XLX7
+64015;O;JP · Atrandom Kure JCC3502, Link to XLX7
+64016;P;JP · Atrandom Kure JCC3502, Link to XLX7
+64017;Q;JP · Atrandom Kure JCC3502, Link to XLX7
+64018;R;JP · Atrandom Kure JCC3502, Link to XLX7
+64019;S;JP · Atrandom Kure JCC3502, Link to XLX7
+64020;T TGIF791 Tobe DigiP;JP · Atrandom Kure JCC3502, Link to XLX7
+64021;U;JP · Atrandom Kure JCC3502, Link to XLX7
+64022;V;JP · Atrandom Kure JCC3502, Link to XLX7
+64023;W;JP · Atrandom Kure JCC3502, Link to XLX7
+64024;X;JP · Atrandom Kure JCC3502, Link to XLX7
+64025;Y XLX758/833 DMR/YSF;JP · Atrandom Kure JCC3502, Link to XLX7
+64026;Z;JP · Atrandom Kure JCC3502, Link to XLX7

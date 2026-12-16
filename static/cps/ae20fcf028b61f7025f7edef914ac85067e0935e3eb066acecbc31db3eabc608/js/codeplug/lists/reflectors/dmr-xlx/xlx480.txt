@@ -1,0 +1,7 @@
+# XLX480 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Future Ambe;US · AF0WX XLX480 Northeast Arkansas Ref
+64002;B Dstar;US · AF0WX XLX480 Northeast Arkansas Ref
+64003;C Private;US · AF0WX XLX480 Northeast Arkansas Ref
+64004;D Echo Test;US · AF0WX XLX480 Northeast Arkansas Ref
+64005;E Dmr;US · AF0WX XLX480 Northeast Arkansas Ref

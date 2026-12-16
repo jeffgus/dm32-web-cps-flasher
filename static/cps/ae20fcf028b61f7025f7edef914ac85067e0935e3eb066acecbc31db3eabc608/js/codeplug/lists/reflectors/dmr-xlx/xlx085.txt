@@ -1,0 +1,28 @@
+# XLX085 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Japan Int.;JP · Yokohama Tsuzuki Reflector
+64002;B Japan Regional;JP · Yokohama Tsuzuki Reflector
+64003;C Japan National;JP · Yokohama Tsuzuki Reflector
+64004;D;JP · Yokohama Tsuzuki Reflector
+64005;E;JP · Yokohama Tsuzuki Reflector
+64006;F;JP · Yokohama Tsuzuki Reflector
+64007;G;JP · Yokohama Tsuzuki Reflector
+64008;H;JP · Yokohama Tsuzuki Reflector
+64009;I;JP · Yokohama Tsuzuki Reflector
+64010;J;JP · Yokohama Tsuzuki Reflector
+64011;K;JP · Yokohama Tsuzuki Reflector
+64012;L;JP · Yokohama Tsuzuki Reflector
+64013;M;JP · Yokohama Tsuzuki Reflector
+64014;N;JP · Yokohama Tsuzuki Reflector
+64015;O;JP · Yokohama Tsuzuki Reflector
+64016;P;JP · Yokohama Tsuzuki Reflector
+64017;Q;JP · Yokohama Tsuzuki Reflector
+64018;R;JP · Yokohama Tsuzuki Reflector
+64019;S;JP · Yokohama Tsuzuki Reflector
+64020;T;JP · Yokohama Tsuzuki Reflector
+64021;U;JP · Yokohama Tsuzuki Reflector
+64022;V;JP · Yokohama Tsuzuki Reflector
+64023;W;JP · Yokohama Tsuzuki Reflector
+64024;X;JP · Yokohama Tsuzuki Reflector
+64025;Y;JP · Yokohama Tsuzuki Reflector
+64026;Z;JP · Yokohama Tsuzuki Reflector

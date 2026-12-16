@@ -1,0 +1,22 @@
+# XLX403 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A INTERNATIONAL;CA · XLX403 Calgary AB Canada
+64002;B XLX PEER;CA · XLX403 Calgary AB Canada
+64003;C CANADA WIDE;CA · XLX403 Calgary AB Canada
+64004;D ALBERTA D-STAR;CA · XLX403 Calgary AB Canada
+64005;E ALBERTA;CA · XLX403 Calgary AB Canada
+64006;F C4FM-DMR;CA · XLX403 Calgary AB Canada
+64007;G DMR BRANDMEISTER;CA · XLX403 Calgary AB Canada
+64008;H;CA · XLX403 Calgary AB Canada
+64009;I;CA · XLX403 Calgary AB Canada
+64010;J;CA · XLX403 Calgary AB Canada
+64011;K PICTURE EXCHANGE;CA · XLX403 Calgary AB Canada
+64012;L;CA · XLX403 Calgary AB Canada
+64013;M;CA · XLX403 Calgary AB Canada
+64014;N;CA · XLX403 Calgary AB Canada
+64015;O;CA · XLX403 Calgary AB Canada
+64016;P;CA · XLX403 Calgary AB Canada
+64017;Q;CA · XLX403 Calgary AB Canada
+64018;R;CA · XLX403 Calgary AB Canada
+64019;S;CA · XLX403 Calgary AB Canada
+64020;T;CA · XLX403 Calgary AB Canada

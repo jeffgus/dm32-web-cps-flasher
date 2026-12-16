@@ -1,0 +1,28 @@
+# XLX885 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Int. Peering Module;IT · Transcodifica Umbria
+64002;B Italy National;IT · Transcodifica Umbria
+64003;C Domestic;IT · Transcodifica Umbria
+64004;D Linked;IT · Transcodifica Umbria
+64005;E;IT · Transcodifica Umbria
+64006;F;IT · Transcodifica Umbria
+64007;G;IT · Transcodifica Umbria
+64008;H;IT · Transcodifica Umbria
+64009;I UMBRIA MP;IT · Transcodifica Umbria
+64010;J;IT · Transcodifica Umbria
+64011;K;IT · Transcodifica Umbria
+64012;L;IT · Transcodifica Umbria
+64013;M LOMBARDIA MP;IT · Transcodifica Umbria
+64014;N;IT · Transcodifica Umbria
+64015;O;IT · Transcodifica Umbria
+64016;P Testing;IT · Transcodifica Umbria
+64017;Q local;IT · Transcodifica Umbria
+64018;R local;IT · Transcodifica Umbria
+64019;S local;IT · Transcodifica Umbria
+64020;T local;IT · Transcodifica Umbria
+64021;U local;IT · Transcodifica Umbria
+64022;V BASILICATA MP;IT · Transcodifica Umbria
+64023;W CALABRIA MP;IT · Transcodifica Umbria
+64024;X CAMPANIA MP;IT · Transcodifica Umbria
+64025;Y local;IT · Transcodifica Umbria
+64026;Z International;IT · Transcodifica Umbria

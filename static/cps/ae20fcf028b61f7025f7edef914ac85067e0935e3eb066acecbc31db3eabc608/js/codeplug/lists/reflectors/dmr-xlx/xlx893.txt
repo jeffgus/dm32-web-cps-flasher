@@ -1,0 +1,28 @@
+# XLX893 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Japan Int.;JP · Sanyo Packet Doukoukai
+64002;B Japan Regional;JP · Sanyo Packet Doukoukai
+64003;C Japan National;JP · Sanyo Packet Doukoukai
+64004;D Delta;JP · Sanyo Packet Doukoukai
+64005;E Echo;JP · Sanyo Packet Doukoukai
+64006;F Foxtrot;JP · Sanyo Packet Doukoukai
+64007;G Golf;JP · Sanyo Packet Doukoukai
+64008;H Hotel;JP · Sanyo Packet Doukoukai
+64009;I India;JP · Sanyo Packet Doukoukai
+64010;J Juliet;JP · Sanyo Packet Doukoukai
+64011;K Kilo;JP · Sanyo Packet Doukoukai
+64012;L Lima;JP · Sanyo Packet Doukoukai
+64013;M dMr;JP · Sanyo Packet Doukoukai
+64014;N November;JP · Sanyo Packet Doukoukai
+64015;O Oscer;JP · Sanyo Packet Doukoukai
+64016;P Papa;JP · Sanyo Packet Doukoukai
+64017;Q Quebec;JP · Sanyo Packet Doukoukai
+64018;R Romeo;JP · Sanyo Packet Doukoukai
+64019;S d-Star;JP · Sanyo Packet Doukoukai
+64020;T Tango;JP · Sanyo Packet Doukoukai
+64021;U fUsion;JP · Sanyo Packet Doukoukai
+64022;V Victor;JP · Sanyo Packet Doukoukai
+64023;W Wiskey;JP · Sanyo Packet Doukoukai
+64024;X X-ray;JP · Sanyo Packet Doukoukai
+64025;Y Yankee;JP · Sanyo Packet Doukoukai
+64026;Z Zulu;JP · Sanyo Packet Doukoukai

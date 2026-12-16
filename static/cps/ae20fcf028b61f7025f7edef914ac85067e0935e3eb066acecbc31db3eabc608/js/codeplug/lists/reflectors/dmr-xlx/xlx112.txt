@@ -1,0 +1,28 @@
+# XLX112 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Korea, Seoul Int.;KR · Operated by KARL Seoul Headquarters
+64002;B Korea, Seoul Regional;KR · Operated by KARL Seoul Headquarters
+64003;C Call;KR · Operated by KARL Seoul Headquarters
+64004;D;KR · Operated by KARL Seoul Headquarters
+64005;E;KR · Operated by KARL Seoul Headquarters
+64006;F;KR · Operated by KARL Seoul Headquarters
+64007;G;KR · Operated by KARL Seoul Headquarters
+64008;H;KR · Operated by KARL Seoul Headquarters
+64009;I;KR · Operated by KARL Seoul Headquarters
+64010;J;KR · Operated by KARL Seoul Headquarters
+64011;K;KR · Operated by KARL Seoul Headquarters
+64012;L;KR · Operated by KARL Seoul Headquarters
+64013;M;KR · Operated by KARL Seoul Headquarters
+64014;N;KR · Operated by KARL Seoul Headquarters
+64015;O;KR · Operated by KARL Seoul Headquarters
+64016;P;KR · Operated by KARL Seoul Headquarters
+64017;Q;KR · Operated by KARL Seoul Headquarters
+64018;R;KR · Operated by KARL Seoul Headquarters
+64019;S;KR · Operated by KARL Seoul Headquarters
+64020;T;KR · Operated by KARL Seoul Headquarters
+64021;U;KR · Operated by KARL Seoul Headquarters
+64022;V;KR · Operated by KARL Seoul Headquarters
+64023;W;KR · Operated by KARL Seoul Headquarters
+64024;X;KR · Operated by KARL Seoul Headquarters
+64025;Y;KR · Operated by KARL Seoul Headquarters
+64026;Z;KR · Operated by KARL Seoul Headquarters

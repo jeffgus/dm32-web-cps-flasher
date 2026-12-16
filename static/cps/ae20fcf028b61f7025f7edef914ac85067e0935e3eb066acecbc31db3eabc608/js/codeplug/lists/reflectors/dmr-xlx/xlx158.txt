@@ -1,0 +1,28 @@
+# XLX158 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A;JP · YSF-CHIBA Reflector
+64002;B;JP · YSF-CHIBA Reflector
+64003;C;JP · YSF-CHIBA Reflector
+64004;D;JP · YSF-CHIBA Reflector
+64005;E;JP · YSF-CHIBA Reflector
+64006;F YSF-CHIBA;JP · YSF-CHIBA Reflector
+64007;G;JP · YSF-CHIBA Reflector
+64008;H;JP · YSF-CHIBA Reflector
+64009;I;JP · YSF-CHIBA Reflector
+64010;J;JP · YSF-CHIBA Reflector
+64011;K;JP · YSF-CHIBA Reflector
+64012;L;JP · YSF-CHIBA Reflector
+64013;M;JP · YSF-CHIBA Reflector
+64014;N;JP · YSF-CHIBA Reflector
+64015;O;JP · YSF-CHIBA Reflector
+64016;P;JP · YSF-CHIBA Reflector
+64017;Q;JP · YSF-CHIBA Reflector
+64018;R;JP · YSF-CHIBA Reflector
+64019;S;JP · YSF-CHIBA Reflector
+64020;T;JP · YSF-CHIBA Reflector
+64021;U;JP · YSF-CHIBA Reflector
+64022;V;JP · YSF-CHIBA Reflector
+64023;W;JP · YSF-CHIBA Reflector
+64024;X Chiba Local;JP · YSF-CHIBA Reflector
+64025;Y;JP · YSF-CHIBA Reflector
+64026;Z Echo Test;JP · YSF-CHIBA Reflector

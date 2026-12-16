@@ -1,0 +1,28 @@
+# XLX666 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A International;GB · South Wales Digital Group
+64002;B Wales Regional;GB · South Wales Digital Group
+64003;C Wales National;GB · South Wales Digital Group
+64004;D Wales;GB · South Wales Digital Group
+64005;E Extended Freedom Netwo;GB · South Wales Digital Group
+64006;F FOG Network;GB · South Wales Digital Group
+64007;G GetOnAir with D-Star;GB · South Wales Digital Group
+64008;H ANZEL Network;GB · South Wales Digital Group
+64009;I;GB · South Wales Digital Group
+64010;J;GB · South Wales Digital Group
+64011;K;GB · South Wales Digital Group
+64012;L;GB · South Wales Digital Group
+64013;M GetOnAir DV;GB · South Wales Digital Group
+64014;N;GB · South Wales Digital Group
+64015;O;GB · South Wales Digital Group
+64016;P;GB · South Wales Digital Group
+64017;Q;GB · South Wales Digital Group
+64018;R;GB · South Wales Digital Group
+64019;S;GB · South Wales Digital Group
+64020;T;GB · South Wales Digital Group
+64021;U;GB · South Wales Digital Group
+64022;V;GB · South Wales Digital Group
+64023;W;GB · South Wales Digital Group
+64024;X;GB · South Wales Digital Group
+64025;Y;GB · South Wales Digital Group
+64026;Z;GB · South Wales Digital Group

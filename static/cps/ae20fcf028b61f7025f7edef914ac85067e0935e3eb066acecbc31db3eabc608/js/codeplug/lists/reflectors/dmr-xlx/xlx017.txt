@@ -1,0 +1,8 @@
+# XLX017 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A DStar Transcoder;AR · XLX017 Transcoder BM TG 72234 - YSF
+64002;B Bravo TC;AR · XLX017 Transcoder BM TG 72234 - YSF
+64003;C Charly;AR · XLX017 Transcoder BM TG 72234 - YSF
+64004;D Delta;AR · XLX017 Transcoder BM TG 72234 - YSF
+64005;E Echo Test;AR · XLX017 Transcoder BM TG 72234 - YSF
+64013;M;AR · XLX017 Transcoder BM TG 72234 - YSF

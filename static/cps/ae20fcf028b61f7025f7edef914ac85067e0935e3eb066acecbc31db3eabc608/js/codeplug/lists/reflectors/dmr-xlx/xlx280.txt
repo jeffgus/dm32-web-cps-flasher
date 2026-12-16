@@ -1,0 +1,28 @@
+# XLX280 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Italia Int.;IT · XLX280 Transcodifica Modulo W Calab
+64002;B Italia Regional;IT · XLX280 Transcodifica Modulo W Calab
+64003;C Italia National;IT · XLX280 Transcodifica Modulo W Calab
+64004;D;IT · XLX280 Transcodifica Modulo W Calab
+64005;E;IT · XLX280 Transcodifica Modulo W Calab
+64006;F;IT · XLX280 Transcodifica Modulo W Calab
+64007;G;IT · XLX280 Transcodifica Modulo W Calab
+64008;H;IT · XLX280 Transcodifica Modulo W Calab
+64009;I;IT · XLX280 Transcodifica Modulo W Calab
+64010;J;IT · XLX280 Transcodifica Modulo W Calab
+64011;K;IT · XLX280 Transcodifica Modulo W Calab
+64012;L;IT · XLX280 Transcodifica Modulo W Calab
+64013;M;IT · XLX280 Transcodifica Modulo W Calab
+64014;N;IT · XLX280 Transcodifica Modulo W Calab
+64015;O;IT · XLX280 Transcodifica Modulo W Calab
+64016;P;IT · XLX280 Transcodifica Modulo W Calab
+64017;Q;IT · XLX280 Transcodifica Modulo W Calab
+64018;R;IT · XLX280 Transcodifica Modulo W Calab
+64019;S;IT · XLX280 Transcodifica Modulo W Calab
+64020;T;IT · XLX280 Transcodifica Modulo W Calab
+64021;U;IT · XLX280 Transcodifica Modulo W Calab
+64022;V;IT · XLX280 Transcodifica Modulo W Calab
+64023;W;IT · XLX280 Transcodifica Modulo W Calab
+64024;X;IT · XLX280 Transcodifica Modulo W Calab
+64025;Y;IT · XLX280 Transcodifica Modulo W Calab
+64026;Z;IT · XLX280 Transcodifica Modulo W Calab

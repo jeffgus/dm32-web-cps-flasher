@@ -1,0 +1,28 @@
+# XLX520 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Module;US · v2.6.1 Placeholder
+64002;B Module;US · v2.6.1 Placeholder
+64003;C Module;US · v2.6.1 Placeholder
+64004;D Module;US · v2.6.1 Placeholder
+64005;E Module;US · v2.6.1 Placeholder
+64006;F Module;US · v2.6.1 Placeholder
+64007;G Module;US · v2.6.1 Placeholder
+64008;H Module;US · v2.6.1 Placeholder
+64009;I Module;US · v2.6.1 Placeholder
+64010;J Module;US · v2.6.1 Placeholder
+64011;K Module;US · v2.6.1 Placeholder
+64012;L Module;US · v2.6.1 Placeholder
+64013;M Module;US · v2.6.1 Placeholder
+64014;N Module;US · v2.6.1 Placeholder
+64015;O Module;US · v2.6.1 Placeholder
+64016;P Module;US · v2.6.1 Placeholder
+64017;Q Module;US · v2.6.1 Placeholder
+64018;R Module;US · v2.6.1 Placeholder
+64019;S Module;US · v2.6.1 Placeholder
+64020;T Module;US · v2.6.1 Placeholder
+64021;U Module;US · v2.6.1 Placeholder
+64022;V Module;US · v2.6.1 Placeholder
+64023;W Module;US · v2.6.1 Placeholder
+64024;X Module;US · v2.6.1 Placeholder
+64025;Y Module;US · v2.6.1 Placeholder
+64026;Z Module;US · v2.6.1 Placeholder

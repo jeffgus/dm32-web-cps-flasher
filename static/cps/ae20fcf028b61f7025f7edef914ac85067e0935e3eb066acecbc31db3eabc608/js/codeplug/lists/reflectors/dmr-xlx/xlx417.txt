@@ -1,0 +1,28 @@
+# XLX417 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Link to XLX405A - Mult;CA · XLX417 HUB Reflector
+64002;B Stratford and Area;CA · XLX417 HUB Reflector
+64003;C Canada National;CA · XLX417 HUB Reflector
+64004;D;CA · XLX417 HUB Reflector
+64005;E;CA · XLX417 HUB Reflector
+64006;F;CA · XLX417 HUB Reflector
+64007;G;CA · XLX417 HUB Reflector
+64008;H;CA · XLX417 HUB Reflector
+64009;I;CA · XLX417 HUB Reflector
+64010;J;CA · XLX417 HUB Reflector
+64011;K;CA · XLX417 HUB Reflector
+64012;L;CA · XLX417 HUB Reflector
+64013;M;CA · XLX417 HUB Reflector
+64014;N;CA · XLX417 HUB Reflector
+64015;O;CA · XLX417 HUB Reflector
+64016;P;CA · XLX417 HUB Reflector
+64017;Q;CA · XLX417 HUB Reflector
+64018;R;CA · XLX417 HUB Reflector
+64019;S;CA · XLX417 HUB Reflector
+64020;T;CA · XLX417 HUB Reflector
+64021;U;CA · XLX417 HUB Reflector
+64022;V;CA · XLX417 HUB Reflector
+64023;W;CA · XLX417 HUB Reflector
+64024;X;CA · XLX417 HUB Reflector
+64025;Y;CA · XLX417 HUB Reflector
+64026;Z;CA · XLX417 HUB Reflector

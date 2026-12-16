@@ -1,0 +1,28 @@
+# XLX808 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Alpha;TH · XLX808 Thailand Multiprotocol Refle
+64002;B Beacons;TH · XLX808 Thailand Multiprotocol Refle
+64003;C YSF Interlink;TH · XLX808 Thailand Multiprotocol Refle
+64004;D Main;TH · XLX808 Thailand Multiprotocol Refle
+64005;E Echo Test;TH · XLX808 Thailand Multiprotocol Refle
+64006;F Foxtrot;TH · XLX808 Thailand Multiprotocol Refle
+64007;G Golf;TH · XLX808 Thailand Multiprotocol Refle
+64008;H Hotel;TH · XLX808 Thailand Multiprotocol Refle
+64009;I India;TH · XLX808 Thailand Multiprotocol Refle
+64010;J Juliet;TH · XLX808 Thailand Multiprotocol Refle
+64011;K Kilo;TH · XLX808 Thailand Multiprotocol Refle
+64012;L Lima;TH · XLX808 Thailand Multiprotocol Refle
+64013;M Mike;TH · XLX808 Thailand Multiprotocol Refle
+64014;N November;TH · XLX808 Thailand Multiprotocol Refle
+64015;O Oscsr;TH · XLX808 Thailand Multiprotocol Refle
+64016;P Papa;TH · XLX808 Thailand Multiprotocol Refle
+64017;Q Quebeq;TH · XLX808 Thailand Multiprotocol Refle
+64018;R Romeo;TH · XLX808 Thailand Multiprotocol Refle
+64019;S Sierra;TH · XLX808 Thailand Multiprotocol Refle
+64020;T Tango;TH · XLX808 Thailand Multiprotocol Refle
+64021;U Uniform;TH · XLX808 Thailand Multiprotocol Refle
+64022;V Victor;TH · XLX808 Thailand Multiprotocol Refle
+64023;W Whiskey;TH · XLX808 Thailand Multiprotocol Refle
+64024;X X-ray;TH · XLX808 Thailand Multiprotocol Refle
+64025;Y Yankee;TH · XLX808 Thailand Multiprotocol Refle
+64026;Z Zulu;TH · XLX808 Thailand Multiprotocol Refle

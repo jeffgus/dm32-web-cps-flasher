@@ -1,0 +1,22 @@
+# XLX003 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A International;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64002;B DMR;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64003;C C4FM;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64004;D D-Star;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64005;E;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64006;F;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64007;G;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64008;H;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64009;I;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64010;J;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64011;K;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64012;L;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64013;M;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64014;N;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64015;O;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64016;P;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64017;Q;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64018;R;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64019;S;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR
+64020;T;PL · XLX003 Upper Silesia DMR/C4FM/DSTAR

@@ -1,0 +1,28 @@
+# XLX660 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A DStar Sub.;JP · By JL3ZHR North Osaka
+64002;B DStar Sub.;JP · By JL3ZHR North Osaka
+64003;C DStar Sub.;JP · By JL3ZHR North Osaka
+64004;D DMR main;JP · By JL3ZHR North Osaka
+64005;E Test (No Echo);JP · By JL3ZHR North Osaka
+64006;F;JP · By JL3ZHR North Osaka
+64007;G;JP · By JL3ZHR North Osaka
+64008;H Hokkaido Region;JP · By JL3ZHR North Osaka
+64009;I;JP · By JL3ZHR North Osaka
+64010;J;JP · By JL3ZHR North Osaka
+64011;K DStar main;JP · By JL3ZHR North Osaka
+64012;L;JP · By JL3ZHR North Osaka
+64013;M M17 main;JP · By JL3ZHR North Osaka
+64014;N;JP · By JL3ZHR North Osaka
+64015;O;JP · By JL3ZHR North Osaka
+64016;P;JP · By JL3ZHR North Osaka
+64017;Q;JP · By JL3ZHR North Osaka
+64018;R;JP · By JL3ZHR North Osaka
+64019;S SFR main;JP · By JL3ZHR North Osaka
+64020;T;JP · By JL3ZHR North Osaka
+64021;U;JP · By JL3ZHR North Osaka
+64022;V;JP · By JL3ZHR North Osaka
+64023;W;JP · By JL3ZHR North Osaka
+64024;X;JP · By JL3ZHR North Osaka
+64025;Y YSF XLX660;JP · By JL3ZHR North Osaka
+64026;Z;JP · By JL3ZHR North Osaka

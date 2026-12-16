@@ -1,0 +1,28 @@
+# XLX449 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A United States Int.;US · Experimente Siempre
+64002;B United States Regional;US · Experimente Siempre
+64003;C United States National;US · Experimente Siempre
+64004;D;US · Experimente Siempre
+64005;E;US · Experimente Siempre
+64006;F;US · Experimente Siempre
+64007;G;US · Experimente Siempre
+64008;H;US · Experimente Siempre
+64009;I;US · Experimente Siempre
+64010;J;US · Experimente Siempre
+64011;K;US · Experimente Siempre
+64012;L;US · Experimente Siempre
+64013;M;US · Experimente Siempre
+64014;N;US · Experimente Siempre
+64015;O;US · Experimente Siempre
+64016;P;US · Experimente Siempre
+64017;Q;US · Experimente Siempre
+64018;R;US · Experimente Siempre
+64019;S;US · Experimente Siempre
+64020;T;US · Experimente Siempre
+64021;U;US · Experimente Siempre
+64022;V;US · Experimente Siempre
+64023;W;US · Experimente Siempre
+64024;X;US · Experimente Siempre
+64025;Y;US · Experimente Siempre
+64026;Z;US · Experimente Siempre

@@ -1,0 +1,28 @@
+# XLX347 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Florida USA Int.;US · Central FL XLX Multiprotocol Reflec
+64002;B;US · Central FL XLX Multiprotocol Reflec
+64003;C General;US · Central FL XLX Multiprotocol Reflec
+64004;D;US · Central FL XLX Multiprotocol Reflec
+64005;E Emergency;US · Central FL XLX Multiprotocol Reflec
+64006;F;US · Central FL XLX Multiprotocol Reflec
+64007;G G3 TerminalAP;US · Central FL XLX Multiprotocol Reflec
+64008;H;US · Central FL XLX Multiprotocol Reflec
+64009;I;US · Central FL XLX Multiprotocol Reflec
+64010;J;US · Central FL XLX Multiprotocol Reflec
+64011;K;US · Central FL XLX Multiprotocol Reflec
+64012;L;US · Central FL XLX Multiprotocol Reflec
+64013;M;US · Central FL XLX Multiprotocol Reflec
+64014;N;US · Central FL XLX Multiprotocol Reflec
+64015;O;US · Central FL XLX Multiprotocol Reflec
+64016;P Central FL POTA;US · Central FL XLX Multiprotocol Reflec
+64017;Q;US · Central FL XLX Multiprotocol Reflec
+64018;R;US · Central FL XLX Multiprotocol Reflec
+64019;S;US · Central FL XLX Multiprotocol Reflec
+64020;T;US · Central FL XLX Multiprotocol Reflec
+64021;U;US · Central FL XLX Multiprotocol Reflec
+64022;V;US · Central FL XLX Multiprotocol Reflec
+64023;W Weather;US · Central FL XLX Multiprotocol Reflec
+64024;X;US · Central FL XLX Multiprotocol Reflec
+64025;Y C4FM/YSF;US · Central FL XLX Multiprotocol Reflec
+64026;Z;US · Central FL XLX Multiprotocol Reflec

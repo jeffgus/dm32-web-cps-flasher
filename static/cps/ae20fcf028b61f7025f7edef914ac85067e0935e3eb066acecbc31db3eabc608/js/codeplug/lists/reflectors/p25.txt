@@ -1,0 +1,530 @@
+# P25 reflectors, gathered 2026-12-16 by tools/reflectors.py (access.json). Columns: number;name;description.
+# The third column is the server's description: net_write.py shows it as the entry's second line with columns = { line = 2 }.
+# Reflector data provided by DVRef — https://dvref.com/ (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/; acceptable use: https://dvref.com/aup/). Descriptions trimmed to fit.
+13
+14;ANDALUCIA;ES · ANDALUCIA
+18;XLX018 Brazil;BR · ref018.dstar.com.br
+38;XLX138 Thailand;TH · http://xlx138.freeddns.org / M17-13
+49;XLX049 USA;US · new XLXd supporting M17
+69;M17-BKK;TH · Apache2 Debian Default Page: It wor
+70;XLX070 Brazil;BR · xlx.dstar.com.br / c4fm.com.br
+73;M17-073;US · Apache2 Debian Default Page: It wor
+76;XLXDAM US;US · XLXDAM Multiprotocol Reflector by K
+88;M17-VEX;GB
+91;ANDALUCIA;ES · ANDALUCIA
+97;URF097;US · New England Digital Radio KC1VAX
+100;XLX312 USA;US · TriStateDMR.org MultiMode (IL, IN,
+104;URF104 United States;US · KR9RK multi-mode reflector. Linked
+105;XLX105 Brazil;BR · XLX105 <-> REF018C <-> XLX070C
+112;DCS022;ES · Apache2 Debian Default Page: It wor
+116;XLX248 United Kingdom;GB · FreeSTAR Network official M17 Refle
+131;XLX131 United States;US · Central Wisconsin Digital Network
+137;XLX137 USA;US · Coming soon to Hotspots near you!!!
+138;XLX138 Thailand;TH · http://xlx138.freeddns.org / M17-13
+139;XLX139 USA;US · Maine XLX Reflector with YSF/DMR tr
+148;XLX148 Thailand;TH · M17-148 Thailand
+149;XLX149 Thailand;TH · M17-149 Thailand
+165;URF365 pYSF3 DV-GR3;GR · XLX365 Backup Reflector of XLX165 D
+178;URF178 Buxton, GB;GB · Recently upgraded from XLXd, our re
+184;XLXALL Worldwide;US · “M17 module of the XLXALL multi-mod
+186;XLX186 USA;US · FLEX RADIO NETWORK: ALLSTAR, ECHOLI
+199;XLX070 Brazil;BR · xlx.dstar.com.br / c4fm.com.br
+202;XLXQRZ HELLAS Zone;GR · M17-010 HELLAS Zone Reflector!
+204;M17-204;NL · VEX M17 reflector
+208
+210
+213;URF213 Andorra;AD · Andorra Multiprotocol
+214;DCS022;ES · Apache2 Debian Default Page: It wor
+217;URF217 USA;US · Minimalist multimode XLX reflector
+219;URF219 USA;US · K2EJ Reflector Empire
+222
+223
+224;DCS022;ES · Apache2 Debian Default Page: It wor
+226;M17-226;RO · M17 reflector for YO (România), TG
+228
+230;M17-230;CZ · Hobby Test
+233;XLX233 UK;GB · Lowestoft UK
+241;URFBUX Buxton, GB;GB · Welcome. / This is our "test" refle
+255;URF256 Ukraine;UA · URF256 is a multimode digital voice
+256;XLXNAI United States;US · WX4ALA Dashboard
+257;XLX257 Ukraine;UA · M17 entry of XLX257, a multimode re
+260
+276
+278;XLX278 United Kingdom;GB · XLX278 G1INC
+286;URF286 TÜRKİYE;TR · TÜRKİYE URF286 Multi-Mode Reflector
+301;XLX301 Australia;AU · Canberra Reflector
+304
+306;URF306 Australia;AU · Hosted in Perth, Western Australia.
+312;URF312;US · I am building a server that can con
+320;QuadNet Fusion;US · QuadNet P25 Reflector
+327;URF327 US;US · Multi-mode Digital Reflector
+333;M17-NJR;US
+334;ANDALUCIA;ES · ANDALUCIA
+357;XLX545 USA;US · info.pennlinkgroup.com - G3 Termina
+396;XLX396 USA;US · M17 333 Rana QQ
+400;XLX987 USA;US · Rhode Island
+401
+405;XLX405 Canada;CA · Multi-Reflector - BM302050 / YSF172
+419
+420;URF420 Canada;CA · VE2SUS REF420 ve2sus.com
+425;URF425 URF425;US · Parker County Regional Radio & Mesh
+427;XLX427 Canada;CA · VA3UV Multi-Ref - Development Ring,
+441;XLX311;US
+445
+461;XLXPRC China;CN · Foshan Multi-protocol Reflector, on
+478;XLX478 US;US · Ham Radio Village
+482;XLX482 GB;GB · Transcoding XLX
+493;XLX493;US · WPSD/W0CHP VEX493
+517;URF517 US;US · RadioSC Universal Reflector
+524;XLX090 UK;GB · NORTH Reflector
+530;XLX530 New Zealand;NZ · South Island XLX
+533;SWFLYSF21806;US · Southwest Florida YSF Reflector (21
+554;GA900;US · P25 TG555 to YSF55500 (US-555X) x-l
+555
+556
+609;Serving SNJ WW;US · WORLD WIDE MULTIMODE THIS REFLECTOR
+621;URF621 United States;US · HRCC Link is a system of linked DV
+654;XLXFED USA;US · N2FED Multi-Mode Repeater System
+665
+666;XLX008 Brazil;BR · Hosted by PY1IP in Rio de Janeiro,
+690;XLX690 Canada;CA · Welcome to VA3ODC - Ontario's Digit
+693;XLX693 USA;US · XLX693 - QQ-NET
+700;XLX700 The;NL · Experimental Reflector of PD3RFR
+707;RuralMN-707;US · Rural Minnesota 707 Talkgroup, link
+708;ANDALUCIA;ES · ANDALUCIA
+718;URF718;IT · italia.it
+722;ANDALUCIA;ES · ANDALUCIA
+724;SP00070/72431+;BR · Link com BR-SP-00070 e TG-72431 TG
+732
+747
+760;URF760 Perlas ng;US · URF760 / With a Halo Halo Network,
+777
+805;W4END Bridge;US · W4END multimode bridge - linked to
+822
+825;URFLAN GB;GB · One of the 2 core reflectors on the
+847;URF847 US;US · URF847 is a universal, multi-protoc
+850;HAMLINK;US · HAMLINK
+865;URF865;US · Modules in use (no transcoding): /
+899
+900
+909;XLX909 Thailand;TH · Comming soon
+910;XLX910 USA;US · XLX 910 Multiprotocol Reflector / |
+914;DCS022;ES · Apache2 Debian Default Page: It wor
+918;XLX918 Thailand;TH · Experimenting XLX and ASL3 - ambed
+921;URF921 CUMBRIA UK;GB · More info on https://cumbriaCQ.com
+925;XLX850 Germany;DE · MultiMode DV: BM-TG263<=>YSF: DE-Ge
+926;URF925 GB;GB · XLX925 - MI5DAW
+936;URFLKA;US · N6LKA SoCal Reflector / This reflec
+942;XLX942 Wales;GB · Swansea: DDR Multimode Module-D, YS
+951;KE6UPI;US · Small Group in Temecula, CA.
+960
+1005;URF076 CQ-AETHER-C4FM;GR · CQ-AETHER-C4FM
+1008;URF312;US · I am building a server that can con
+1017;XLX432 Australia;AU · Aussie M17 reflector, carries the P
+1311;XLX131 United States;US · Central Wisconsin Digital Network
+1312;XLX131 United States;US · Central Wisconsin Digital Network
+1361
+1453;XLXTRK Türkiye;TR · Türkiye MultiMode XLX Reflector
+1523;URF276 United Kingdom;GB · URF276 Multiprotocol Reflector by G
+1923;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+2044;XLX444 The;NL · M17 Reflector in The Netherlands
+2061;YSF VEX Bel;BE · YSF VEX Bel
+2121
+2140;ANDALUCIA;ES · ANDALUCIA
+2147;ANDALUCIA;ES · ANDALUCIA
+2272;URFD7A;US · Northern Michigan Linked Repeater N
+2284
+2302;URF144 Czech Republic;CZ · Multimode reflector by OK2USB. Modu
+2350;XLX248 United Kingdom;GB · FreeSTAR Network official M17 Refle
+2416
+2567
+2605;URFGRM Poland;PL · GRODZISK MAZOWIECKI
+2700
+3026
+3115;URF217 USA;US · Minimalist multimode XLX reflector
+3118;URFALD US;US · Under final development and testing
+3142;XLX545 USA;US · info.pennlinkgroup.com - G3 Termina
+3146;South Dakota;US · South Dakota
+3149;Utah Test;US · Utah DRN test reflector
+3155
+3159
+3166;M17-DVS;US · An M17 digital voice reflector base
+3175
+3241;URF324;US
+3333
+3341;M17-JMB;MX · Apache2 Debian Default Page: It wor
+3690;XLX239 USA;US · XLX239 Multiprotocol Reflector by K
+4016;XLX823 USA;US · XLX823 Reflector System
+4487
+4519
+5031
+5055;M17-434;AU · VK Calling Hub / M17: 434 B, ASL: 5
+5519;URF519 URF519;CA
+5945
+6101;XLX061 United Kingdom;GB · See https://oarc.uk for more detail
+6381;XLX045 USA;US · This Reflector offers a connection
+6382;XLX645 United States;US · Apache2 Debian Default Page: It wor
+6453
+6749;M17-NET;US · Netoholics Network multimode amateu
+6875
+6942;XLX694;US
+7000
+7075
+7144;XLX744 Panama;PA · Chiriqui Link Panama
+7145;YSF-GREMPA;PA · YSF-GREMPA
+7146;UPRA;PA · Unión Panameña de Radio Aficionados
+7221;URFARG Cordoba_ARG;AR · "Reflector experimental de Bell Vil
+7223;XLX199 Argentina;AR · XLX199 Argentina Network
+7240;Refletor YSF;BR · Refletor YSF conectado ao servidor
+7244;XLX105 Brazil;BR · XLX105 <-> REF018C <-> XLX070C
+7245;M17-SLB;BR · * REDE LINKADA BRASIL
+7487;XLX118 Uruguay;UY · Uruguay Link D-STAR Reflector Only
+7489;XLXURU MONTEVIDEO;UY · URUGUAY.NET
+7573;westlink;US · westlink
+7620
+7701;VW mode ONLY;RU · YSF(VW)+P25+P25TRS+ZELLO
+7702;VW mode ONLY;RU · YSF(VW)+P25+P25TRS+ZELLO
+7703;VW mode ONLY;RU · YSF(VW)+P25+P25TRS+ZELLO
+7770;XLXJSS USA;US · JesusSaves Network
+7941;XLX835;US · XLX835 Reflector Dashboard
+8206
+8207;URFHOU;US · Houston Multi-Mode Reflector
+8208;439275-To-YSF;CN · 439275-To-YSF
+8573;URFSEM US;US · Under development and not in produc
+8610;CRHRC YSF Ref;US · CRHRC YSF Ref
+9050;XLX237 USA;US · East Coast Reflector D-Star Gateway
+9101
+9102
+9103
+9104
+9105
+9106
+9140;XLX914 World Wide;US · ARCA-CLUB
+9517;XLX432 Australia;AU · Aussie M17 reflector, carries the P
+9846;URF106 USA;US · Eastern-MI-Link multi-mode network.
+10100
+10120;XLX922 Scotland;GB · CQ-UK Multimode Network Server Supp
+10200;M17-DVS;US · An M17 digital voice reflector base
+10201;M17-DVS;US · An M17 digital voice reflector base
+10207
+10208;XLX602 France;FR · Serveur XLX/C4FM/NXDN/P25/M17
+10209;M17-815;US
+10216;XLX216 USA;US · DMR<->D-Star Reddit
+10253
+10260
+10294
+10300;XLX518 Germany;DE · N18 Open D-Star/DMR Reflector
+10301;XLX051 SPAIN - Now;ES · XLX051 EA SPAIN MULTIPROTOCOLO - WI
+10320;XLX844 Germany;DE · Rheinland-Multimode, IPSC2-DL TS2/T
+10328
+10350;Warrington ARC;GB · Warrington ARC
+10363;XLX241 Spain;ES · REM - Asociacion de Radio Amateur
+10365;XLX266 Spain;ES · Associacio ADER
+10400
+10401
+10402;TG 460501;CN · Linked to BM TG46001
+10403;YSFNG REF 1;CN · The next-generation of YSF reflecto
+10404;M17-404;AU · BAYSIDE CHAT MULTIMODE REFLECTOR fo
+10409
+10411
+10421;XLX421 Germany;DE · DL-NORDWEST.COM - MULTI-CHAT ROOM
+10428;XLX428 United States;US · D-STAR A / DMR G (DMRGateway) / sof
+10473
+10512;SHLK;CN · SHLK
+10700
+10888
+10901;Randin Confed;US · Randin Confed
+10902;URF902;US · DVSwitch test
+10969;URF969 US;US · KØCKS URF All-Mode Reflector
+11053
+11069
+11520;Digi amigos;US · We are a group of friends who are p
+11710;M17-117;US · Emergency Radio Long Island provide
+12668;M17-BOI;US · Welcome to the N7MKY M17 Connector!
+14640;XLX640 Canada;CA · SaDARA XLX640 - Saskatchewan Digita
+14679
+15431;URF587 USA;US · The Quadnet Digitial Voice Network,
+15432;URF307 USA;US · The Quadnet Digital voice network,
+19570
+19650;YSF-YS1AHL;SV · YS1AHL YSF REFLECTOR
+20210
+20222;YSF :17810;GR
+20570;XLX8AC Thailand;TH · HS8AC Chumphon Amateur Radio Associ
+20859;Linux-french;FR · Discussions en Français autour de L
+20899
+21277;URF277 US;US · Bit By Bit Hams 277, part of the la
+21406;URFURX radioclubAREX;ES · Radioclub AREX M17 reflector hosted
+21413;Digi amigos;ES · Somos un grupo de amigos que tenemo
+21446;XLX048 Spain;ES · URE Valencia XLX BM TG21446 / YSF34
+21909;M17-OMO;US · Pride Radio Network, a network by a
+22022;XLXPAP USA;US · US-PA Parrot: D-Star echo with spok
+22108;URF025;IT · P25 Reflector 22108 Dashboard - P25
+22200;URFITA;IT
+22202;XLXIS0 Sardinia;IT · Regional Transcoding Sardinia Islan
+22208;XLX093 Italy;IT · Italy Centro/Digiland Italia - W-x,
+22212;Valdossola;IT · Gruppo DMR Ossola
+22252
+22270;URFDDC URFDDC;IT
+22273;XLXBAT ITALY;IT · Reflector connesso al network Multi
+22276;URFBAT;IT · Riflettore Universale connesso a "T
+22625
+22633;FusionYSF Core;RO · Welcome to the first YSF fusion cor
+23225;Austria;AT · Austria
+23426;XLX248 United Kingdom;GB · FreeSTAR Network official M17 Refle
+23456;DNET_YSF_VPS;US · DNET_YSF_VPS
+23501
+23511;XLXLEF UK;GB · XLXLEF - A True All Mode Reflector
+23530;M17-YLH;GB · Yorkshire Link M17 reflector module
+23534;URF921;GB
+23595;OZ-DMR;GB · OZ-DMR
+24033;M17-2MC;US · M17 Reflector to futher communicati
+24601
+24706;XLX636 Latvia;LV · Latvian multi-mode reflector. Bridg
+25096
+25508;NN1D's YSF;US · NN1D's YSF
+25617
+25619;RU VLGDNK;RU · new ip
+25701;XLX375 Belarus;BY · Belarusian DMR/YSF/D-Star/P25 refle
+26230
+26231
+26269;URF269 Germany;DE · the URF269 is used as main Reflecto
+26334;URFCEL Germany;DE · Eine Verbindung in das Funknetz-Cel
+26447;XLX508 Germany;DE · Multimode Reflector for Ostwestfale
+26512;XLXWAW PL;PL · TG:26512 YSF/NXDN/DMR/DMR.tGIF.netw
+26555;YSF-26555 WWL;PL · YSF-26555 WWL
+27534;NZ3C Club Link;US · Linked to AllStar 616510, EchoLink
+28299;XLX315 Chicago, IL.,;US · America Ragchew XLX
+28600;Turkiye Genel;TR · P25 Turkiye Genel Reflector - YM2KT
+28601;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28602;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28603;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28604;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28605;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28606;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28607;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28608;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28609;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28610;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28611;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28612;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28613;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28614;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28615;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28616;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28617;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28618;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28619;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28620;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28621;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28622;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28623;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28624;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28625;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28626;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28627;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28628;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28629;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28630;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28631;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28632;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28633;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28634;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28635;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28636;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28637;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28638;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28639;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28640;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28641;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28642;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28643;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28644;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28645;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28646;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28647;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28648;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28649;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28650;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28651;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28652;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28653;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28654;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28655;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28656;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28657;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28658;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28659;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28660;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28661;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28662;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28663;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28664;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28665;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28666;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28667;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28668;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28669;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28670;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28671;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28672;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28673;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28674;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28675;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28676;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28677;XLXYLV TÜRKİYE;TR · Module A: DMR <> C4FM YSF / Module
+28678;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28679;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28680;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+28681;Turk Konferans;TR · Türk Amatör Dijital Ağı Yaesu Fusio
+30043;XLX043 USA-Georgia;US · Paulding Emergency Communications G
+30252;XLX304 Canada;CA · SaskWarn/Parkland XLX304
+30421;XLX681 UNITED STATES;US · Digital side of the Appalachian Rep
+30444;ZONA DMR CL;CL · LYNK25 – Reflector P25 / LYNK25 es
+30639
+31000;US Severe WX;US · US Severe Weather YSF Reflector
+31010;XLX334 United States;US · Sponsored by the Alabama Link Group
+31031;M17-EMA;US · M17 Server with connection to AllSt
+31038
+31052;NA0D YSF;US · NA0D YSF
+31057;XLXA57 United States;US · Hosted by AF5XP
+31059;vidalia Net;US · vidalia Net
+31061
+31062
+31068;M17-SFO;US · DescriptionA=All Modes / Descriptio
+31077
+31078
+31088
+31128
+31138;kingsLand Loca;US · kingsLand Loca
+31161
+31171;ILLINOIS LINK;US · ILLINOIS LINK MULTIMODE SYSTEM
+31188;XLXSIN US;US · Part of the W9WIN Linked Digital Re
+31201
+31202;M17-KXM;US
+31238;Foxhole;US · Foxhole Ragchew
+31257;NEARC CROSS;US · NEARC CROSS
+31291;SW Missouri;US · BrandMeister/P25/NXDN 31291
+31297;SW Missouri;US · BrandMeister/P25/NXDN 31291
+31313
+31337
+31340;XLX020 USA;US · Amateur Digital for NJ, PA and Beyo
+31349;XLX349 United States;US · XLX349 by NK2I
+31366;XLX945 USA;US · K2AS Reflector C4FM, DMR, DStar, Fi
+31377
+31379
+31390
+31391
+31392
+31393
+31425;M17-PLG;US · Eastern Pennsylvania M17 reflector.
+31444
+31471
+31473
+31490;M17-UT0;US · Module A - 3149 (stand alone M17) /
+31491;Utah 01;US · Utah 01 Bridge: AmComm 314901, YSF
+31495;Utah Test;US · Utah DRN test reflector
+31499;Utah Test;US · Utah DRN test reflector
+31521
+31551;GLDN Reflector;US · This is the YSF reflector for the G
+31555
+31590
+31591
+31592
+31593
+31594
+31595
+31605;South Dakota;US · South Dakota
+31611
+31644
+31670;XLXWDX US;US · XLXWDX Multiprotocol Reflector by W
+31672;XLX672 United Kingdom;GB · Pi-Star MultiLink (Module E) BM 316
+31678;W4CVR WNC;US · p25 input for catawba valley reflec
+31691;XLX312 USA;US · TriStateDMR.org MultiMode (IL, IN,
+31701;M17-SFI;US · Starfleet Amateur Radio Group - Tre
+31777
+31845;XLXPAW US;US · 11 Cats Amateur Radio Network: http
+31910
+31947;SW Missouri;US · BrandMeister/P25/NXDN 31291
+31983;XLX983 USA;US · Multimode ILS: ASL/AW/EL/HoIP/DMR/D
+31985;XLX550 US;US · KY4VC
+31990
+32103
+32136
+33420;XLX426 Mexico;MX · Durango
+33581
+34075
+34109;URFOKA;US · URF reflector Oklahoma ARES.
+34567;CHICAGO REF;US · CHICAGO REF
+37225;XLX545 USA;US · info.pennlinkgroup.com - G3 Termina
+37300;URF373;US
+41120;XLX830 USA;US · LONE STAR LINK SYSTEM: D-STAR / P25
+41266
+41417;URFMKE;US · Milwaukee, Wisconsin Universal Digi
+42021;TEST;IT
+42069;URF668 US;US · US WCARS URF668. Operated by N9HXR
+42555
+42707;Everything Net;US · Everything Net
+43389;M17-SEL;US · Lookout Mountain Amateur Radio Comm
+43701;OH-KD8USF;US · Ohio multimode hub - P25 transcoded
+43715;XLX777 Kazakhstan;KZ · Kazakhstan multi-mode reflector. Br
+44000;XLX680 Kanazawa Japan;JP · XLX VoIP Reflector by JA9DIJ
+44064;XLX807 Japan;JP · XLX807G<->YSF JP,JAPAN Bridge
+44120;XLX580 Kanazawa Japan;JP · XLX VoIP Reflector by JA9DIJ
+45000;45002450IPSC2;KR · 45002450IPSC2
+45001;XLX841 Korea;KR · Hosted by DS5QDR, linked to XLX182
+45401
+46001;XLX074 Beijing, China;CN · Multi-mode Crosslink for Local HAM
+46002;XLXHLJ China;CN · ARCH 46002 multimode reflector
+46005
+46008;XLXCKG China;CN · 数字互联TG46008 （D-STAR,YSF,P25,DMR）
+46010;XLX074 Beijing, China;CN · Multi-mode Crosslink for Local HAM
+46020;XLXCHN China;CN · XLXCHN_MOD:C For BM TG46020.Multi-M
+46023;DGID_ENABLE;CN · Link to BM TG46023, Chongqing, Chin
+46085;CROSS  BM46085;CN · CROSS BM46085
+46087;URF871 Yunnan C4FM;CN · Yunnan C4FM
+46351
+46666;XLX677 China;CN · XLX677_MOD:C For TG460677 ,China. M
+46888
+47070;47070;BD
+47100
+47101
+47102
+47103
+47366
+50210;XLX522 Malaysia;MY · Malaysia M17 Reflector / TG 50210
+50224
+50288;XLX522 Malaysia;MY · Malaysia M17 Reflector / TG 50210
+50405
+50500;M17-434;AU · VK Calling Hub / M17: 434 B, ASL: 5
+50505;M17-434;AU · VK Calling Hub / M17: 434 B, ASL: 5
+50525
+50535;XLX432 Australia;AU · Aussie M17 reflector, carries the P
+50536;XLX432 Australia;AU · Aussie M17 reflector, carries the P
+50592;Kilowatt ARC;US · This is the Kilowatt Amateur Radio
+50964;LARK;US · LARK
+51051
+51075
+51091
+51547;M17-KPH;US · M17-KPH is part of the KAPIHAN Netw
+52001;10Watts E25NO;TH · 10Watts E25NO
+52012;XLXE2H THAILAND;TH · HS1AB : Bangkok Amateur Radio Contr
+52032;XLX149 Thailand;TH · M17-149 Thailand
+52138;XLX138 Thailand;TH · http://xlx138.freeddns.org / M17-13
+52149;XLX149 Thailand;TH · M17-149 Thailand
+53035;M17-434;AU · VK Calling Hub / M17: 434 B, ASL: 5
+53347
+54100
+54159
+56169;N5QPYSFOK;US · N5QPYSFOK
+56429;XLX564 UK;GB · YSF WF-Link
+58907;URF162;TH · URF162 Universal Reflector
+60606;M17-WHO;US
+60777;M17-WHO;US
+61668
+62238;Middle River;US · 440.395 C4FM Digital ID 20 YSF62238
+62437;URFNC4 NC4ES;US · NC4ES
+64189;M17-WIL;US · KE7WIL M17-WIL Module A bridged to
+64701;64701;FR · Local numeric room FR1LC
+65050;XLX940;AU · XLX940
+65102;UHDARC;US · YSF 65102 – Utah High Desert ARC Sy
+65300

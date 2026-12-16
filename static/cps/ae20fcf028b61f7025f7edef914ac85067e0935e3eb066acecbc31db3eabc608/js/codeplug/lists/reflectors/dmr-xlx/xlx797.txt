@@ -1,0 +1,28 @@
+# XLX797 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Japan Int.;JP · Hosted by Imabari Amature Radio Clu
+64002;B Japan Regional;JP · Hosted by Imabari Amature Radio Clu
+64003;C Japan National;JP · Hosted by Imabari Amature Radio Clu
+64004;D G/W Test;JP · Hosted by Imabari Amature Radio Clu
+64005;E Echo Test;JP · Hosted by Imabari Amature Radio Clu
+64006;F Freedom;JP · Hosted by Imabari Amature Radio Clu
+64007;G;JP · Hosted by Imabari Amature Radio Clu
+64008;H;JP · Hosted by Imabari Amature Radio Clu
+64009;I Imabari;JP · Hosted by Imabari Amature Radio Clu
+64010;J;JP · Hosted by Imabari Amature Radio Clu
+64011;K;JP · Hosted by Imabari Amature Radio Clu
+64012;L;JP · Hosted by Imabari Amature Radio Clu
+64013;M;JP · Hosted by Imabari Amature Radio Clu
+64014;N;JP · Hosted by Imabari Amature Radio Clu
+64015;O;JP · Hosted by Imabari Amature Radio Clu
+64016;P Peanut;JP · Hosted by Imabari Amature Radio Clu
+64017;Q;JP · Hosted by Imabari Amature Radio Clu
+64018;R;JP · Hosted by Imabari Amature Radio Clu
+64019;S;JP · Hosted by Imabari Amature Radio Clu
+64020;T;JP · Hosted by Imabari Amature Radio Clu
+64021;U;JP · Hosted by Imabari Amature Radio Clu
+64022;V;JP · Hosted by Imabari Amature Radio Clu
+64023;W;JP · Hosted by Imabari Amature Radio Clu
+64024;X;JP · Hosted by Imabari Amature Radio Clu
+64025;Y JA5YRY;JP · Hosted by Imabari Amature Radio Clu
+64026;Z;JP · Hosted by Imabari Amature Radio Clu

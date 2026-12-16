@@ -1,0 +1,12 @@
+# XLX715 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A DPLUS;ES · Benvingut al reflector XLX DStar ca
+64002;B CATALUNYA Regional;ES · Benvingut al reflector XLX DStar ca
+64003;C BM-TG21460;ES · Benvingut al reflector XLX DStar ca
+64004;D;ES · Benvingut al reflector XLX DStar ca
+64005;E;ES · Benvingut al reflector XLX DStar ca
+64006;F;ES · Benvingut al reflector XLX DStar ca
+64007;G;ES · Benvingut al reflector XLX DStar ca
+64008;H;ES · Benvingut al reflector XLX DStar ca
+64009;I;ES · Benvingut al reflector XLX DStar ca
+64010;J;ES · Benvingut al reflector XLX DStar ca

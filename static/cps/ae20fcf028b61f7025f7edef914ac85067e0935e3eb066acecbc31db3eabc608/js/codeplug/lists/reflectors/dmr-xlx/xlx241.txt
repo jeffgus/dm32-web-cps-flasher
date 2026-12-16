@@ -1,0 +1,28 @@
+# XLX241 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Internacional;ES · REM - Asociacion de Radio Amateur
+64002;B REM-ESP;ES · REM - Asociacion de Radio Amateur
+64003;C Nacional;ES · REM - Asociacion de Radio Amateur
+64004;D Nacional;ES · REM - Asociacion de Radio Amateur
+64005;E;ES · REM - Asociacion de Radio Amateur
+64006;F;ES · REM - Asociacion de Radio Amateur
+64007;G;ES · REM - Asociacion de Radio Amateur
+64008;H;ES · REM - Asociacion de Radio Amateur
+64009;I;ES · REM - Asociacion de Radio Amateur
+64010;J;ES · REM - Asociacion de Radio Amateur
+64011;K;ES · REM - Asociacion de Radio Amateur
+64012;L;ES · REM - Asociacion de Radio Amateur
+64013;M;ES · REM - Asociacion de Radio Amateur
+64014;N;ES · REM - Asociacion de Radio Amateur
+64015;O;ES · REM - Asociacion de Radio Amateur
+64016;P;ES · REM - Asociacion de Radio Amateur
+64017;Q;ES · REM - Asociacion de Radio Amateur
+64018;R;ES · REM - Asociacion de Radio Amateur
+64019;S;ES · REM - Asociacion de Radio Amateur
+64020;T;ES · REM - Asociacion de Radio Amateur
+64021;U;ES · REM - Asociacion de Radio Amateur
+64022;V;ES · REM - Asociacion de Radio Amateur
+64023;W;ES · REM - Asociacion de Radio Amateur
+64024;X;ES · REM - Asociacion de Radio Amateur
+64025;Y;ES · REM - Asociacion de Radio Amateur
+64026;Z;ES · REM - Asociacion de Radio Amateur

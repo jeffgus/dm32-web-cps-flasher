@@ -1,0 +1,28 @@
+# XLX950 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Luxembourg Int.;LU · XLX Multiprotocol Gateway developer
+64002;B Interlink to XLX270;LU · XLX Multiprotocol Gateway developer
+64003;C Luxembourg National;LU · XLX Multiprotocol Gateway developer
+64004;D;LU · XLX Multiprotocol Gateway developer
+64005;E;LU · XLX Multiprotocol Gateway developer
+64006;F;LU · XLX Multiprotocol Gateway developer
+64007;G;LU · XLX Multiprotocol Gateway developer
+64008;H;LU · XLX Multiprotocol Gateway developer
+64009;I;LU · XLX Multiprotocol Gateway developer
+64010;J;LU · XLX Multiprotocol Gateway developer
+64011;K;LU · XLX Multiprotocol Gateway developer
+64012;L;LU · XLX Multiprotocol Gateway developer
+64013;M;LU · XLX Multiprotocol Gateway developer
+64014;N;LU · XLX Multiprotocol Gateway developer
+64015;O;LU · XLX Multiprotocol Gateway developer
+64016;P;LU · XLX Multiprotocol Gateway developer
+64017;Q;LU · XLX Multiprotocol Gateway developer
+64018;R;LU · XLX Multiprotocol Gateway developer
+64019;S;LU · XLX Multiprotocol Gateway developer
+64020;T;LU · XLX Multiprotocol Gateway developer
+64021;U;LU · XLX Multiprotocol Gateway developer
+64022;V;LU · XLX Multiprotocol Gateway developer
+64023;W;LU · XLX Multiprotocol Gateway developer
+64024;X;LU · XLX Multiprotocol Gateway developer
+64025;Y;LU · XLX Multiprotocol Gateway developer
+64026;Z;LU · XLX Multiprotocol Gateway developer

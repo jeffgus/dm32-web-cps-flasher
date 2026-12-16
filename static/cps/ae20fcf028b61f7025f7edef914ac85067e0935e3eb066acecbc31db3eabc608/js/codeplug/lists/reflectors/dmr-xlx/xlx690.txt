@@ -1,0 +1,29 @@
+# XLX690 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+# Reflector data provided by DVRef — https://dvref.com/ (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/; acceptable use: https://dvref.com/aup/). Descriptions trimmed to fit.
+64001;A ODC YSF Reflector;CA · Welcome to VA3ODC - Ontario's Digit
+64002;B ODC D-Star Data;CA · Welcome to VA3ODC - Ontario's Digit
+64003;C ODC - Experemental;CA · Welcome to VA3ODC - Ontario's Digit
+64004;D;CA · Welcome to VA3ODC - Ontario's Digit
+64005;E;CA · Welcome to VA3ODC - Ontario's Digit
+64006;F ODC - Yaesu Fusion;CA · Welcome to VA3ODC - Ontario's Digit
+64007;G;CA · Welcome to VA3ODC - Ontario's Digit
+64008;H;CA · Welcome to VA3ODC - Ontario's Digit
+64009;I;CA · Welcome to VA3ODC - Ontario's Digit
+64010;J;CA · Welcome to VA3ODC - Ontario's Digit
+64011;K;CA · Welcome to VA3ODC - Ontario's Digit
+64012;L;CA · Welcome to VA3ODC - Ontario's Digit
+64013;M;CA · Welcome to VA3ODC - Ontario's Digit
+64014;N;CA · Welcome to VA3ODC - Ontario's Digit
+64015;O;CA · Welcome to VA3ODC - Ontario's Digit
+64016;P;CA · Welcome to VA3ODC - Ontario's Digit
+64017;Q;CA · Welcome to VA3ODC - Ontario's Digit
+64018;R;CA · Welcome to VA3ODC - Ontario's Digit
+64019;S;CA · Welcome to VA3ODC - Ontario's Digit
+64020;T;CA · Welcome to VA3ODC - Ontario's Digit
+64021;U;CA · Welcome to VA3ODC - Ontario's Digit
+64022;V;CA · Welcome to VA3ODC - Ontario's Digit
+64023;W;CA · Welcome to VA3ODC - Ontario's Digit
+64024;X;CA · Welcome to VA3ODC - Ontario's Digit
+64025;Y;CA · Welcome to VA3ODC - Ontario's Digit
+64026;Z;CA · Welcome to VA3ODC - Ontario's Digit

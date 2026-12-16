@@ -1,0 +1,12 @@
+# XLX897 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A RF Int.;RF · XLX897 Reflector Dashboard
+64002;B RF Regional;RF · XLX897 Reflector Dashboard
+64003;C RF National;RF · XLX897 Reflector Dashboard
+64004;D;RF · XLX897 Reflector Dashboard
+64005;E;RF · XLX897 Reflector Dashboard
+64006;F;RF · XLX897 Reflector Dashboard
+64007;G;RF · XLX897 Reflector Dashboard
+64008;H;RF · XLX897 Reflector Dashboard
+64009;I;RF · XLX897 Reflector Dashboard
+64010;J;RF · XLX897 Reflector Dashboard

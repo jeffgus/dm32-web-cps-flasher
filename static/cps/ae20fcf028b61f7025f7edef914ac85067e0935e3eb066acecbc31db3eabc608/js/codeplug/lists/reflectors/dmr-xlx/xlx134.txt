@@ -1,0 +1,28 @@
+# XLX134 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A PL HBLink DMR;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64002;B Regional DMR;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64003;C C4FM;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64004;D D-Star;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64005;E M17;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64006;F Peanut;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64007;G SVX;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64008;H Gościnny;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64009;I Okręg SP3;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64010;J;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64011;K;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64012;L;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64013;M;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64014;N;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64015;O;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64016;P DDF DMR+ TG67;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64017;Q;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64018;R;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64019;S Okręg SP9;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64020;T;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64021;U;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64022;V;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64023;W;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64024;X;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64025;Y;PL · PL Kurpie 6CH Transcoding DMR/D-Sta
+64026;Z;PL · PL Kurpie 6CH Transcoding DMR/D-Sta

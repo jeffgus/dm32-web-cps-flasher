@@ -1,0 +1,28 @@
+# XLX439 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64002;B SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64003;C SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64004;D SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64005;E SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64006;F SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64007;G SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64008;H SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64009;I SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64010;J SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64011;K SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64012;L SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64013;M SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64014;N SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64015;O SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64016;P TRANSCODIFICA / VENETO;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64017;Q TRANSCODIFICA / EMILIA;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64018;R SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64019;S SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64020;T SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64021;U SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64022;V SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64023;W SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64024;X SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64025;Y SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma
+64026;Z SOLO / D-STAR / NO / T;IT · XLX439 TG 22241 BM IT - Emilia Roma

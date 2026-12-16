@@ -1,0 +1,28 @@
+# XLX122 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Greece Int.;GR · Experimental server contact sv1iw@r
+64002;B Greece Regional;GR · Experimental server contact sv1iw@r
+64003;C Greece National;GR · Experimental server contact sv1iw@r
+64004;D;GR · Experimental server contact sv1iw@r
+64005;E XLX ECHO;GR · Experimental server contact sv1iw@r
+64006;F;GR · Experimental server contact sv1iw@r
+64007;G;GR · Experimental server contact sv1iw@r
+64008;H;GR · Experimental server contact sv1iw@r
+64009;I;GR · Experimental server contact sv1iw@r
+64010;J;GR · Experimental server contact sv1iw@r
+64011;K;GR · Experimental server contact sv1iw@r
+64012;L;GR · Experimental server contact sv1iw@r
+64013;M;GR · Experimental server contact sv1iw@r
+64014;N;GR · Experimental server contact sv1iw@r
+64015;O;GR · Experimental server contact sv1iw@r
+64016;P;GR · Experimental server contact sv1iw@r
+64017;Q;GR · Experimental server contact sv1iw@r
+64018;R;GR · Experimental server contact sv1iw@r
+64019;S;GR · Experimental server contact sv1iw@r
+64020;T;GR · Experimental server contact sv1iw@r
+64021;U;GR · Experimental server contact sv1iw@r
+64022;V;GR · Experimental server contact sv1iw@r
+64023;W;GR · Experimental server contact sv1iw@r
+64024;X;GR · Experimental server contact sv1iw@r
+64025;Y;GR · Experimental server contact sv1iw@r
+64026;Z;GR · Experimental server contact sv1iw@r

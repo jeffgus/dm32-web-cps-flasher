@@ -1,0 +1,28 @@
+# XLX098 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Nagoya JAPAN Int.;JP · Welcome to xrf098 Rintaro's Room
+64002;B XLX-B;JP · Welcome to xrf098 Rintaro's Room
+64003;C XLX-C;JP · Welcome to xrf098 Rintaro's Room
+64004;D XLX-D;JP · Welcome to xrf098 Rintaro's Room
+64005;E LOCAL;JP · Welcome to xrf098 Rintaro's Room
+64006;F DMR/YSF Only;JP · Welcome to xrf098 Rintaro's Room
+64007;G DMR/YSF/ASL/WIRES;JP · Welcome to xrf098 Rintaro's Room
+64008;H TGIF/M17/NXDN/WIRES;JP · Welcome to xrf098 Rintaro's Room
+64009;I;JP · Welcome to xrf098 Rintaro's Room
+64010;J XLX514;JP · Welcome to xrf098 Rintaro's Room
+64011;K XLX660;JP · Welcome to xrf098 Rintaro's Room
+64012;L;JP · Welcome to xrf098 Rintaro's Room
+64013;M;JP · Welcome to xrf098 Rintaro's Room
+64014;N;JP · Welcome to xrf098 Rintaro's Room
+64015;O;JP · Welcome to xrf098 Rintaro's Room
+64016;P;JP · Welcome to xrf098 Rintaro's Room
+64017;Q;JP · Welcome to xrf098 Rintaro's Room
+64018;R;JP · Welcome to xrf098 Rintaro's Room
+64019;S;JP · Welcome to xrf098 Rintaro's Room
+64020;T;JP · Welcome to xrf098 Rintaro's Room
+64021;U;JP · Welcome to xrf098 Rintaro's Room
+64022;V;JP · Welcome to xrf098 Rintaro's Room
+64023;W;JP · Welcome to xrf098 Rintaro's Room
+64024;X;JP · Welcome to xrf098 Rintaro's Room
+64025;Y;JP · Welcome to xrf098 Rintaro's Room
+64026;Z;JP · Welcome to xrf098 Rintaro's Room

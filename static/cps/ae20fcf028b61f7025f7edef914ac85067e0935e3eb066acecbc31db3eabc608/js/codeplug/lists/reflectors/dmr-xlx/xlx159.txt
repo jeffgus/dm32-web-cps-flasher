@@ -1,0 +1,10 @@
+# XLX159 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A Open to Rag Chew;US · Courtesy of South Sound Repeater Gr
+64002;B Wheels N Keels TGIF 11;US · Courtesy of South Sound Repeater Gr
+64003;C Arctic Radio TGIF 3307;US · Courtesy of South Sound Repeater Gr
+64004;D Sheridan C-ARC TGIF 31;US · Courtesy of South Sound Repeater Gr
+64005;E Parrot Module Only;US · Courtesy of South Sound Repeater Gr
+64006;F WA7DRE Interlink to XL;US · Courtesy of South Sound Repeater Gr
+64007;G Martins Chat Room;US · Courtesy of South Sound Repeater Gr
+64008;H The Scanner Junkies TG;US · Courtesy of South Sound Repeater Gr

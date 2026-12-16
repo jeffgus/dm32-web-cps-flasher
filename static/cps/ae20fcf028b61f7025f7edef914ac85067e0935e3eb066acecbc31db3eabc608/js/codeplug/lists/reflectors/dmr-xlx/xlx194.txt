@@ -1,0 +1,28 @@
+# XLX194 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A SR1W D-Star,AMBE,SR1ZW;PL · PL Island Uznam XLX194 TransCoder
+64002;B Local AMBE;PL · PL Island Uznam XLX194 TransCoder
+64003;C under condtruction;PL · PL Island Uznam XLX194 TransCoder
+64004;D under construction;PL · PL Island Uznam XLX194 TransCoder
+64005;E under construction;PL · PL Island Uznam XLX194 TransCoder
+64006;F under construction;PL · PL Island Uznam XLX194 TransCoder
+64007;G under construction;PL · PL Island Uznam XLX194 TransCoder
+64008;H under construction;PL · PL Island Uznam XLX194 TransCoder
+64009;I ECHO;PL · PL Island Uznam XLX194 TransCoder
+64010;J under construction;PL · PL Island Uznam XLX194 TransCoder
+64011;K under construction;PL · PL Island Uznam XLX194 TransCoder
+64012;L under construction;PL · PL Island Uznam XLX194 TransCoder
+64013;M under construction;PL · PL Island Uznam XLX194 TransCoder
+64014;N;PL · PL Island Uznam XLX194 TransCoder
+64015;O;PL · PL Island Uznam XLX194 TransCoder
+64016;P;PL · PL Island Uznam XLX194 TransCoder
+64017;Q;PL · PL Island Uznam XLX194 TransCoder
+64018;R;PL · PL Island Uznam XLX194 TransCoder
+64019;S;PL · PL Island Uznam XLX194 TransCoder
+64020;T;PL · PL Island Uznam XLX194 TransCoder
+64021;U;PL · PL Island Uznam XLX194 TransCoder
+64022;V;PL · PL Island Uznam XLX194 TransCoder
+64023;W;PL · PL Island Uznam XLX194 TransCoder
+64024;X;PL · PL Island Uznam XLX194 TransCoder
+64025;Y;PL · PL Island Uznam XLX194 TransCoder
+64026;Z;PL · PL Island Uznam XLX194 TransCoder

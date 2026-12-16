@@ -1,0 +1,6 @@
+# XLX002 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A 中国组46001;CN · 模式A=TG46001-(YSF CN-XLX002默认模块，Refl
+64002;B 安徽合肥组460551;CN · 模式A=TG46001-(YSF CN-XLX002默认模块，Refl
+64003;C 安徽芜湖460553;CN · 模式A=TG46001-(YSF CN-XLX002默认模块，Refl
+64005;E 江苏南京组46025;CN · 模式A=TG46001-(YSF CN-XLX002默认模块，Refl

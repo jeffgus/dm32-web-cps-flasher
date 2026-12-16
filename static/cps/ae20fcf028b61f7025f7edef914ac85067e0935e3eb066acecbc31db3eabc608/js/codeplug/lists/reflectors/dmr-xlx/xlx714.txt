@@ -1,0 +1,28 @@
+# XLX714 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A International;ES · Reflector XLX de la Xarxa Catalana
+64002;B C4FM XCD;ES · Reflector XLX de la Xarxa Catalana
+64003;C;ES · Reflector XLX de la Xarxa Catalana
+64004;D DMR XCD;ES · Reflector XLX de la Xarxa Catalana
+64005;E;ES · Reflector XLX de la Xarxa Catalana
+64006;F DStar XCD;ES · Reflector XLX de la Xarxa Catalana
+64007;G;ES · Reflector XLX de la Xarxa Catalana
+64008;H;ES · Reflector XLX de la Xarxa Catalana
+64009;I;ES · Reflector XLX de la Xarxa Catalana
+64010;J;ES · Reflector XLX de la Xarxa Catalana
+64011;K;ES · Reflector XLX de la Xarxa Catalana
+64012;L;ES · Reflector XLX de la Xarxa Catalana
+64013;M;ES · Reflector XLX de la Xarxa Catalana
+64014;N;ES · Reflector XLX de la Xarxa Catalana
+64015;O;ES · Reflector XLX de la Xarxa Catalana
+64016;P;ES · Reflector XLX de la Xarxa Catalana
+64017;Q;ES · Reflector XLX de la Xarxa Catalana
+64018;R;ES · Reflector XLX de la Xarxa Catalana
+64019;S;ES · Reflector XLX de la Xarxa Catalana
+64020;T;ES · Reflector XLX de la Xarxa Catalana
+64021;U;ES · Reflector XLX de la Xarxa Catalana
+64022;V;ES · Reflector XLX de la Xarxa Catalana
+64023;W;ES · Reflector XLX de la Xarxa Catalana
+64024;X;ES · Reflector XLX de la Xarxa Catalana
+64025;Y;ES · Reflector XLX de la Xarxa Catalana
+64026;Z;ES · Reflector XLX de la Xarxa Catalana

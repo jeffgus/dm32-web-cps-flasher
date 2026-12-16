@@ -1,0 +1,28 @@
+# XLX000 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A C;JP · FZ HAM RADIO CLUB is strongly suppo
+64002;B;JP · FZ HAM RADIO CLUB is strongly suppo
+64003;C;JP · FZ HAM RADIO CLUB is strongly suppo
+64004;D;JP · FZ HAM RADIO CLUB is strongly suppo
+64005;E;JP · FZ HAM RADIO CLUB is strongly suppo
+64006;F;JP · FZ HAM RADIO CLUB is strongly suppo
+64007;G;JP · FZ HAM RADIO CLUB is strongly suppo
+64008;H;JP · FZ HAM RADIO CLUB is strongly suppo
+64009;I;JP · FZ HAM RADIO CLUB is strongly suppo
+64010;J;JP · FZ HAM RADIO CLUB is strongly suppo
+64011;K;JP · FZ HAM RADIO CLUB is strongly suppo
+64012;L;JP · FZ HAM RADIO CLUB is strongly suppo
+64013;M;JP · FZ HAM RADIO CLUB is strongly suppo
+64014;N Peanuts Room N;JP · FZ HAM RADIO CLUB is strongly suppo
+64015;O;JP · FZ HAM RADIO CLUB is strongly suppo
+64016;P;JP · FZ HAM RADIO CLUB is strongly suppo
+64017;Q;JP · FZ HAM RADIO CLUB is strongly suppo
+64018;R;JP · FZ HAM RADIO CLUB is strongly suppo
+64019;S;JP · FZ HAM RADIO CLUB is strongly suppo
+64020;T;JP · FZ HAM RADIO CLUB is strongly suppo
+64021;U;JP · FZ HAM RADIO CLUB is strongly suppo
+64022;V;JP · FZ HAM RADIO CLUB is strongly suppo
+64023;W;JP · FZ HAM RADIO CLUB is strongly suppo
+64024;X;JP · FZ HAM RADIO CLUB is strongly suppo
+64025;Y;JP · FZ HAM RADIO CLUB is strongly suppo
+64026;Z;JP · FZ HAM RADIO CLUB is strongly suppo

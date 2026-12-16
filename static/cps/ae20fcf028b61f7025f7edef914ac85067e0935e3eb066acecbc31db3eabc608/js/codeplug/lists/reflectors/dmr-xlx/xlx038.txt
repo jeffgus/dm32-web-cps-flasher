@@ -1,0 +1,12 @@
+# XLX038 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A XLX405A (FREE-STAR* Hu;US · Ohio - XRF038 replacement
+64002;B REF038B linked to Illi;US · Ohio - XRF038 replacement
+64003;C REF038C Gateways Hamve;US · Ohio - XRF038 replacement
+64004;D REF038D Delta;US · Ohio - XRF038 replacement
+64005;E Echo Parrot;US · Ohio - XRF038 replacement
+64006;F Foxtrot DVbot-ChatGPT;US · Ohio - XRF038 replacement
+64007;G DMR BM: The Gathering ;US · Ohio - XRF038 replacement
+64008;H Hotel;US · Ohio - XRF038 replacement
+64009;I India;US · Ohio - XRF038 replacement
+64010;J Juliet;US · Ohio - XRF038 replacement

@@ -1,0 +1,28 @@
+# XLX859 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A USA Int.;US · Gateway Repeater Group, Mount Sterl
+64002;B USA Regional;US · Gateway Repeater Group, Mount Sterl
+64003;C USA National;US · Gateway Repeater Group, Mount Sterl
+64004;D;US · Gateway Repeater Group, Mount Sterl
+64005;E;US · Gateway Repeater Group, Mount Sterl
+64006;F;US · Gateway Repeater Group, Mount Sterl
+64007;G;US · Gateway Repeater Group, Mount Sterl
+64008;H;US · Gateway Repeater Group, Mount Sterl
+64009;I;US · Gateway Repeater Group, Mount Sterl
+64010;J;US · Gateway Repeater Group, Mount Sterl
+64011;K;US · Gateway Repeater Group, Mount Sterl
+64012;L;US · Gateway Repeater Group, Mount Sterl
+64013;M;US · Gateway Repeater Group, Mount Sterl
+64014;N;US · Gateway Repeater Group, Mount Sterl
+64015;O;US · Gateway Repeater Group, Mount Sterl
+64016;P;US · Gateway Repeater Group, Mount Sterl
+64017;Q;US · Gateway Repeater Group, Mount Sterl
+64018;R;US · Gateway Repeater Group, Mount Sterl
+64019;S;US · Gateway Repeater Group, Mount Sterl
+64020;T;US · Gateway Repeater Group, Mount Sterl
+64021;U;US · Gateway Repeater Group, Mount Sterl
+64022;V;US · Gateway Repeater Group, Mount Sterl
+64023;W;US · Gateway Repeater Group, Mount Sterl
+64024;X;US · Gateway Repeater Group, Mount Sterl
+64025;Y;US · Gateway Repeater Group, Mount Sterl
+64026;Z;US · Gateway Repeater Group, Mount Sterl

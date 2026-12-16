@@ -1,0 +1,28 @@
+# XLX616 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A China Int.;CN · APRNet Reflector on XLX616
+64002;B China Regional;CN · APRNet Reflector on XLX616
+64003;C China National;CN · APRNet Reflector on XLX616
+64004;D;CN · APRNet Reflector on XLX616
+64005;E;CN · APRNet Reflector on XLX616
+64006;F;CN · APRNet Reflector on XLX616
+64007;G;CN · APRNet Reflector on XLX616
+64008;H;CN · APRNet Reflector on XLX616
+64009;I;CN · APRNet Reflector on XLX616
+64010;J;CN · APRNet Reflector on XLX616
+64011;K;CN · APRNet Reflector on XLX616
+64012;L;CN · APRNet Reflector on XLX616
+64013;M;CN · APRNet Reflector on XLX616
+64014;N;CN · APRNet Reflector on XLX616
+64015;O;CN · APRNet Reflector on XLX616
+64016;P;CN · APRNet Reflector on XLX616
+64017;Q;CN · APRNet Reflector on XLX616
+64018;R;CN · APRNet Reflector on XLX616
+64019;S;CN · APRNet Reflector on XLX616
+64020;T;CN · APRNet Reflector on XLX616
+64021;U;CN · APRNet Reflector on XLX616
+64022;V;CN · APRNet Reflector on XLX616
+64023;W;CN · APRNet Reflector on XLX616
+64024;X;CN · APRNet Reflector on XLX616
+64025;Y;CN · APRNet Reflector on XLX616
+64026;Z;CN · APRNet Reflector on XLX616

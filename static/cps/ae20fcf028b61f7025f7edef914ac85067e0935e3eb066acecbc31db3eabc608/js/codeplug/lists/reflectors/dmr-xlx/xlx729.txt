@@ -1,0 +1,28 @@
+# XLX729 modules through a hotspot's XLX network (DMRGateway Base 64000): a private call to 64000 + n picks module n. Columns: number;letter and name;the server's description.
+# The reflector's own DMR module IDs (4001 = A, access.json 'module_id') are for a hotspot whose DMR network points straight at the reflector.
+64001;A;GB · XLX729 Reflector Dashboard
+64002;B;GB · XLX729 Reflector Dashboard
+64003;C;GB · XLX729 Reflector Dashboard
+64004;D;GB · XLX729 Reflector Dashboard
+64005;E;GB · XLX729 Reflector Dashboard
+64006;F;GB · XLX729 Reflector Dashboard
+64007;G;GB · XLX729 Reflector Dashboard
+64008;H;GB · XLX729 Reflector Dashboard
+64009;I;GB · XLX729 Reflector Dashboard
+64010;J;GB · XLX729 Reflector Dashboard
+64011;K;GB · XLX729 Reflector Dashboard
+64012;L;GB · XLX729 Reflector Dashboard
+64013;M;GB · XLX729 Reflector Dashboard
+64014;N;GB · XLX729 Reflector Dashboard
+64015;O;GB · XLX729 Reflector Dashboard
+64016;P;GB · XLX729 Reflector Dashboard
+64017;Q;GB · XLX729 Reflector Dashboard
+64018;R;GB · XLX729 Reflector Dashboard
+64019;S;GB · XLX729 Reflector Dashboard
+64020;T;GB · XLX729 Reflector Dashboard
+64021;U;GB · XLX729 Reflector Dashboard
+64022;V;GB · XLX729 Reflector Dashboard
+64023;W;GB · XLX729 Reflector Dashboard
+64024;X;GB · XLX729 Reflector Dashboard
+64025;Y;GB · XLX729 Reflector Dashboard
+64026;Z;GB · XLX729 Reflector Dashboard
