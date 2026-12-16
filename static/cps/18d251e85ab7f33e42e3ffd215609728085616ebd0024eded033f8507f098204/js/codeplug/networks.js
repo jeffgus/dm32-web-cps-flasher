@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Jeff Gustafson
+// Copyright (c) 2026 The RadioFoundry Authors
 // Channel networks (DM32-nxdn-p25 docs/spec/dmr-networks.md): network definitions and the channels' bindings, keyed
 // records of the codeplug settings area (kv.js).
 //

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Jeff Gustafson
+// Copyright (c) 2026 The RadioFoundry Authors
 // The Channels tab's mode tabs: All (the order of every channel: number, name, mode, frequencies, network) and one tab
 // per mode, each the channels of that mode with the mode's own columns (a mode module's fields, codeplug/mode_*.js).
 // Channels are reordered on All only: a mode tab shows a subset, so a move there would reorder channels it hides.

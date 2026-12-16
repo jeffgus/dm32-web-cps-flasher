@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Jeff Gustafson
+// Copyright (c) 2026 The RadioFoundry Authors
 // The codeplug editor's channel networks (DM32-nxdn-p25 docs/spec/dmr-networks.md): the Networks tab's columns and
 // form, a channel's Network, Prefix, Width, Default TG and Sends, and the imports of a definitions file and of a
 // Pi-Star DMRGateway file.

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 Jeff Gustafson
+// Copyright (c) 2026 The RadioFoundry Authors
 // Importing channel networks into the codeplug editor, by the rules of DM32-nxdn-p25's tools/net_write.py
 // (docs/spec/dmr-networks.md 6): a definitions file (TOML: [[network]] and [[repeater]] tables), and a copy of a
 // Pi-Star DMRGateway file (an INI file) for each hotspot network's prefix and width. List files (a definition's

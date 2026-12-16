@@ -82,7 +82,7 @@ export const KEYS = [
 		["busyLockout", 0xD943, "enum", 1, 0, 2, [0, 1, 2]],
 		["txInhibit", 0xD944, "bool"],
 		["gps", 0xD960, "bool"],
-		["positionFormat", 0xD961, "enum", 1, 0, 3, [0, 1, 2, 3]],
+		["positionFormat", 0xD961, "enum", 1, 0, 4, [0, 1, 2, 3, 4]],
 		["answerLocation", 0xD962, "bool"],
 		["positionSource", 0xD963, "enum", 1, 0, 3, [0, 1, 2, 3]],
 		["positionInCalls", 0xD965, "bool"],

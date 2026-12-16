@@ -248,9 +248,9 @@ function renderView(p) {
 		} });
 	const actions = h("div", { class: "ed-actions" });
 	const update = () => actions.replaceChildren(...tableActions(tab, g));
+	const modes = sub ? h("div", { class: "ed-subtabs ctab-bar", role: "tablist", "aria-label": t("editor.ctab.label") }, ...channelTabButtons()) : null;
 	// the Networks tab's directories, under its table (dirsview.js)
 	const below = tab === "networks" ? h("div", {}, directoriesPanel(api())) : null;
-	const modes = sub ? h("div", { class: "ed-subtabs ctab-bar", role: "tablist", "aria-label": t("editor.ctab.label") }, ...channelTabButtons()) : null;
 	S.grid = { table: key, g, update, below, modes };
 	update();
 	view.replaceChildren(...(modes ? [modes] : []), h("div", { class: "ed-bar" }, actions, filter), g.el, ...(below ? [below] : []));
