@@ -19,6 +19,7 @@ import { dstarKind } from "./mode_dstar.js?v=73b72f8d2a";
 
 // id, the C token, the short name the radio shows, the feature that runs it, its module
 export const KINDS = [
+	{ id: 11, token: "AUTO", short: "AUTO", feature: "AUTO_DIGITAL", module: { ...amKind, id: 11, feature: "AUTO_DIGITAL" } },
 	{ id: 1, token: "DMR_TRUNK", short: "T3", feature: "DMR_TRUNK", module: t3Kind },
 	{ id: 2, token: "P25", short: "P25", feature: "P25", module: p25Kind },
 	{ id: 3, token: "P25_TRUNK", short: "P25T", feature: "P25_TRUNK", module: p25TrunkKind },

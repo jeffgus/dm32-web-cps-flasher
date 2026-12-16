@@ -104,7 +104,7 @@ const recordField = (r, key) => !r.kind || !!kindMod(r)?.recordFields?.includes(
 // Frequencies of its own: a trunked kind's are its system's
 const ownFreqs = (r) => !r.kind || kindMod(r)?.ownFreqs !== false;
 // Receive only: for a channel of a kind, its tag's transmit allowed turned round (the record is receive only)
-const keyedRxOnly = (r) => kindMod(r)?.rxKeyOnly && (r.params?.aes || r.params?.des);
+const keyedRxOnly = (r) => kindMod(r)?.rxKeyOnly && (r.params?.aes || r.params?.des || r.params?.adp);
 const rxOnlyGet = (r) => isLowFm(r) || (r.kind ? !r.tagTx || Boolean(keyedRxOnly(r)) : r.rxOnly);
 const rxOnlySet = (r, v) => {
 	// Column setters return an error string or nothing, never the assigned Boolean: Bulk Edit treats truthy as an error.
@@ -186,6 +186,20 @@ export function bulkColumns(table, m, t, { rows = [], cols = null, ...opts } = {
 	const alg = ["dmr", "p25", "nxdn"].includes(token) ? KEY_ALGS.find((a) => a.token === token) : undefined;
 	if (!alg || !rows.every((r) => first.kind ? r.kind === first.kind : !r.kind && r.mode === "dmr")) return out;
 	const dmr = !first.kind;
+	if (dmr) out.push({
+		key: "bulkDmrPrivacy", label: t("editor.col.dmr_privacy"), type: "select",
+		currentBulk: (r) => `${dmrPrivacy(r)}:${dmrKeyId(r) ?? 0}`,
+		options: () => dmrPrivacyChoices(t).flatMap(([kind, name]) => {
+			if (kind === DMR_PRIV.default || kind === DMR_PRIV.off) return [[`${kind}:0`, name]];
+			return dmrKeyOptions(m, t, kind, null).map(([id, label]) => [`${kind}:${id ?? 0}`, `${name} · ${label}`]);
+		}),
+		set: (r, selection) => {
+			const [kind, id] = selection.split(":").map(Number);
+			r.dmrPrivacy = kind;
+			r.dmrPrivacyKey = id;
+			delete r.dmrAesKid;
+		},
+	});
 	const choices = dmr ? [alg, KEY_ALGS.find((a) => a.token === "dmr128")] : [alg];
 	for (const a of choices) {
 		const is128 = a.token === "dmr128";
@@ -195,8 +209,9 @@ export function bulkColumns(table, m, t, { rows = [], cols = null, ...opts } = {
 			options: () => aesOptions(m, t, a, null, "editor.none"),
 			set: (r, id) => {
 				if (!dmr) {
+					if (token === "p25" && (r.params?.des || r.params?.adp) && id == null) return;
 					r.params = { ...r.params, aes: id != null, keyId: id ?? 0 };
-					if (token === "p25") r.params.des = false;
+					if (token === "p25") { r.params.des = false; delete r.params.adp; }
 				} else if (id != null || r.dmrPrivacy === privacy || (!is128 && r.dmrAesKid)) {
 					r.dmrPrivacy = id != null ? privacy : DMR_PRIV.off;
 					r.dmrPrivacyKey = id ?? 0;
@@ -364,6 +379,21 @@ function aesOptions(m, t, alg, current, fallback) {
 	return [[null, t(fallback)], ...[...ids].sort((a, b) => a - b).map((id) => [id, format(id)])];
 }
 
+const dmrPrivacy = (r) => r.dmrPrivacy ?? (r.dmrAesKid ? DMR_PRIV.aes : DMR_PRIV.default);
+const dmrKeyId = (r) => (r.dmrPrivacyKey ?? r.dmrAesKid) || null;
+const dmrPrivacyChoices = (t) => [
+	[DMR_PRIV.default, t("editor.tot.default")], [DMR_PRIV.off, t("editor.alias.off")],
+	[DMR_PRIV.basic, "Motorola Basic Privacy"], [DMR_PRIV.enhanced, t("editor.keys.alg.arc4")],
+	[DMR_PRIV.aes, "AES-256"], [DMR_PRIV.aes128, "AES-128"],
+];
+
+function dmrKeyOptions(m, t, kind, current) {
+	if (kind === DMR_PRIV.basic)
+		return [[null, t("editor.none")], ...Array.from({ length: 255 }, (_, n) => [n + 1, String(n + 1)])];
+	const token = kind === DMR_PRIV.enhanced ? "arc4" : kind === DMR_PRIV.aes128 ? "dmr128" : "dmr";
+	return aesOptions(m, t, KEY_ALGS.find((a) => a.token === token), current, "editor.none");
+}
+
 // features: the connected radio's (null: none), which says the kinds a channel may be made
 // FM squelch stores the qdmr scale. The DM-32 shows levels 0–9, with 0 explicitly open.
 function fmSquelchLevel({ squelch }) {
@@ -442,12 +472,7 @@ export function channelForm(m, t, { features = null } = {}) {
 			}
 		}
 	}
-	const dmrAlg = KEY_ALGS.find((a) => a.token === "dmr");
-	const dmr128Alg = KEY_ALGS.find((a) => a.token === "dmr128");
-	const arc4Alg = KEY_ALGS.find((a) => a.token === "arc4");
-	const privacy = (r) => r.dmrPrivacy ?? (r.dmrAesKid ? DMR_PRIV.aes : DMR_PRIV.default);
 	const plainDmr = (r) => r.mode === "dmr" && !r.kind;
-	const keyId = (r) => (r.dmrPrivacyKey ?? r.dmrAesKid) || null;
 	return [
 		{ group: t("editor.form.basic") },
 		txt("name", "editor.col.name", name(LIMITS.name)(t)),
@@ -503,27 +528,19 @@ export function channelForm(m, t, { features = null } = {}) {
 		sel("crcRejects", "editor.col.crc_rejects", () => [[0, t("editor.general.off")], [1, t("editor.general.on")], [2, t("editor.crc.unchecked")]],
 			{ show: plainDmr, get: (r) => r.crcRejects || 0 }),
 		dmr(chk("dmo", "editor.col.dmo")),
-		sel("dmrPrivacy", "editor.col.dmr_privacy", () => [
-			[DMR_PRIV.default, t("editor.tot.default")], [DMR_PRIV.off, t("editor.none")],
-			[DMR_PRIV.basic, "Motorola Basic Privacy"], [DMR_PRIV.enhanced, "Motorola Enhanced Privacy"],
-			[DMR_PRIV.aes, "AES-256"], [DMR_PRIV.aes128, "AES-128"],
-		], {
-			show: plainDmr, get: privacy,
+		sel("dmrPrivacy", "editor.col.dmr_privacy", () => dmrPrivacyChoices(t), {
+			show: plainDmr, get: dmrPrivacy,
 			set: (r, kind) => {
-				if (!plainDmr(r) || privacy(r) === kind) return;
+				if (!plainDmr(r) || dmrPrivacy(r) === kind) return;
 				r.dmrPrivacy = kind;
 				r.dmrPrivacyKey = 0;
 				delete r.dmrAesKid;
 			},
 		}),
-		sel("dmrPrivacyKey", "editor.keys.id", (r) =>
-			privacy(r) === DMR_PRIV.basic
-				? [[null, t("editor.none")], ...Array.from({ length: 255 }, (_, n) => [n + 1, String(n + 1)])]
-				: aesOptions(m, t, privacy(r) === DMR_PRIV.enhanced ? arc4Alg :
-					privacy(r) === DMR_PRIV.aes128 ? dmr128Alg : dmrAlg, keyId(r), "editor.none"), {
-			show: (r) => plainDmr(r) && privacy(r) !== DMR_PRIV.default && privacy(r) !== DMR_PRIV.off,
-			optionsKey: privacy,
-			get: keyId,
+		sel("dmrPrivacyKey", "editor.keys.id", (r) => dmrKeyOptions(m, t, dmrPrivacy(r), dmrKeyId(r)), {
+			show: (r) => plainDmr(r) && dmrPrivacy(r) !== DMR_PRIV.default && dmrPrivacy(r) !== DMR_PRIV.off,
+			optionsKey: dmrPrivacy,
+			get: dmrKeyId,
 			set: (r, id) => { if (plainDmr(r)) r.dmrPrivacyKey = id ?? 0; },
 		}),
 		dmr(sel("aliasTs1", "editor.col.alias_ts1", () => aliasOptions(t))),

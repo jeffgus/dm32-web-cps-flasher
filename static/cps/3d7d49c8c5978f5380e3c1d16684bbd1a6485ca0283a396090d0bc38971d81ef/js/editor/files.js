@@ -17,6 +17,7 @@ import { DM32_STOCK, importStock as importDm32 } from "../codeplug/stock_baofeng
 import { empty, encode } from "../codeplug/model.js?v=1fd60e66a2";
 import { KEY_BASE, KEY_MAX, MODE_KEY, MODE_LIMITS, P25_LIST_BASE, withoutSecrets } from "../codeplug/channelmodes.js?v=dfce712279";
 import { LIMITS } from "../codeplug/records.js?v=4a6f63fa1c";
+import { isProtectedBackup } from "../codeplug/protected-backup.js";
 import { areaForWrite, decodeArea, dedupe, getValue, putArea, KV_ADDR, KV_SIZE } from "../codeplug/kv.js";
 
 // code: the editor.err.* text; params: what the file was, for the error report (never its contents)
@@ -68,9 +69,11 @@ export function fromBytes(bytes, board = null, { offerStockAes = false, firmware
 	return { kind: "foreign", format: layout, board };
 }
 
-// {kind: "image" | "converted" | "foreign" | "yaml" | "csv" | "csv-set", ...} from a file the user picked (fromBytes
+// {kind: "image" | "converted" | "foreign" | "yaml" | "csv" | "csv-set" | "protected", ...} from a file the user picked (fromBytes
 // for the first three)
 export async function openFile(name, bytes) {
+	if (isProtectedBackup(bytes)) return { kind: "protected", bytes };
+	if (/\.rfcps$/i.test(name)) throw new FileError("unknown_file", { ext: "rfcps", size: bytes.length });
 	if (startsWith(bytes, "PK\u0003\u0004")) {
 		// a radio backup, or the editor's own .zip of CSV tables
 		const entries = await unzip(bytes);

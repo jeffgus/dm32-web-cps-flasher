@@ -282,7 +282,73 @@ const DMR_KEY_PRIVACY = { 0x21: DMR_PRIV.enhanced, 0x24: DMR_PRIV.aes128, 0x25: 
 
 // The keyring (docs/spec/air-encryption.md 4) in the Radio tab: traffic keys of the air modes the radio runs, or the
 // codeplug holds. A channel names a key by its algorithm and key id; the key itself never goes in a shared zone and
-// is left out of exported codeplugs. Each key is a row: its ID, masked key and delete.
+// is left out of ordinary exports. Each key is a row with its ID, masked key and delete action.
+const arc4 = KEY_ALGS.find((a) => a.token === "arc4");
+
+export function applyArc4KeyEdits(model, rows, t) {
+	const ring = model.keyring ?? [];
+	const replacements = new Map();
+	const added = [];
+	for (const { original, id: idInput, key: keyInput } of rows) {
+		if (!original && !idInput.trim() && !keyInput.trim()) continue;
+		const id = Number(idInput.trim());
+		if (!/^\d+$/.test(idInput.trim()) || id < arc4.idMin || id > arc4.idMax)
+			return t("editor.err.range", { min: arc4.idMin, max: arc4.idMax });
+		const typed = keyInput.trim();
+		const replacement = typed ? typed.replace(/[\s:-]/g, "").toUpperCase() : (original?.key ?? "");
+		if (!validKeyHex(arc4.alg, replacement)) return t("editor.keys.bad", { n: 2 * keyBytes(arc4.alg) });
+		if (original && original.id === id && original.key === replacement) continue;
+		const key = { ...(original ?? newKey(arc4.alg)), id, key: replacement };
+		if (original) replacements.set(original, key);
+		else added.push(key);
+	}
+	const next = ring.map((key) => replacements.get(key) ?? key).concat(added);
+	if (next.length > KEY_MAX) return t("editor.err.range", { min: 0, max: KEY_MAX });
+	const ids = next.filter((k) => k.alg === arc4.alg).map((k) => k.id);
+	if (new Set(ids).size !== ids.length) return t("editor.keys.bulk_arc4_duplicate");
+	const previous = ring.filter((k) => k.alg === arc4.alg);
+	const previousIds = previous.map((k) => k.id);
+	const renames = new Map(previous.filter((key) => replacements.has(key) && previousIds.indexOf(key.id) === previousIds.lastIndexOf(key.id))
+		.map((key) => [key.id, replacements.get(key).id]));
+	model.keyring = next;
+	for (const channel of model.channels) {
+		if (channel.mode === "dmr" && !channel.kind && channel.dmrPrivacy === DMR_PRIV.enhanced && renames.has(channel.dmrPrivacyKey))
+			channel.dmrPrivacyKey = renames.get(channel.dmrPrivacyKey);
+	}
+}
+
+function bulkArc4Dialog(api) {
+	const { h, t, button, model } = api;
+	const ring = model.keyring ?? [];
+	const rows = [];
+	const fields = h("div", { class: "form-grid form-list" });
+	const error = h("p", { class: "ed-err", "aria-live": "polite" });
+	const add = (original = null) => {
+		const i = rows.length;
+		const id = h("input", { id: `bulk-arc4-id-${i}`, type: "text", inputmode: "numeric", value: String(original?.id ?? "") });
+		const key = h("input", { id: `bulk-arc4-key-${i}`, type: "password", autocomplete: "off", spellcheck: "false" });
+		rows.push({ original, id, key });
+		fields.append(h("div", { class: "form-row" }, h("label", { for: id.id }, t("editor.keys.id")), id,
+			h("label", { for: key.id }, t("editor.keys.key")), key));
+	};
+	for (const key of ring) if (key.alg === arc4.alg) add(key);
+	if (!rows.length) add();
+	const addRow = button(t("editor.keys.add"), () => {
+		add();
+		addRow.disabled = rows.length >= arc4.idMax;
+	}, { disabled: rows.length >= arc4.idMax });
+	api.dialog(t("editor.keys.bulk_arc4"), [h("p", {}, t("editor.keys.bulk_arc4_help")), fields, addRow, error],
+		t("editor.apply"), (close) => {
+			let failure;
+			api.change(t("editor.undo.edit"), () => {
+				failure = applyArc4KeyEdits(model, rows.map(({ original, id, key }) => ({ original, id: id.value, key: key.value })), t);
+				if (failure) return false;
+			});
+			if (failure) error.textContent = failure;
+			else close();
+		}, () => { for (const { key } of rows) key.value = ""; });
+}
+
 export function keyringPart(api, features) {
 	const { model: m, t, h, button } = api;
 	const ring = m.keyring ?? [];
@@ -388,7 +454,9 @@ export function keyringPart(api, features) {
 		h("h3", {}, t("editor.keys.title")),
 		h("p", { class: "small muted" }, t("editor.keys.intro")),
 		...rows,
-		h("div", { class: "ed-actions" }, pick, button(t("editor.keys.add"), () => api.change(t("editor.undo.add"), () => (m.keyring = [...(m.keyring ?? []), newKey(Number(pick.value))])), { disabled: ring.length >= KEY_MAX })),
+		h("div", { class: "ed-actions" }, pick, button(t("editor.keys.add"), () => api.change(t("editor.undo.add"), () => (m.keyring = [...(m.keyring ?? []), newKey(Number(pick.value))])), { disabled: ring.length >= KEY_MAX }),
+			algs.includes(arc4) || ring.some((key) => key.alg === arc4.alg)
+				? button(t("editor.keys.bulk_arc4"), () => bulkArc4Dialog(api)) : null),
 	];
 }
 

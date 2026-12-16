@@ -183,7 +183,7 @@ function renderToolbar(errors) {
 	save.addEventListener("click", (e) => {
 		if (e.target.closest(".ed-menu-list button")) save.open = false;
 	});
-	const input = h("input", { type: "file", accept: ".bin,.data,.zip,.yaml,.yml,.csv,.txt", hidden: true, onchange: async () => {
+	const input = h("input", { type: "file", accept: ".bin,.data,.zip,.yaml,.yml,.csv,.txt,.rfcps", hidden: true, onchange: async () => {
 		const f = input.files?.[0];
 		input.value = "";
 		if (f) await openPicked(f.name, new Uint8Array(await f.arrayBuffer()));
@@ -442,6 +442,15 @@ function bulkSet(tab, g) {
 			const opts = c.options(rows[0]);
 			input = h("select", {}, ...opts.map(([, label], i) => h("option", { value: String(i) }, label)));
 			input._opts = opts;
+			if (c.currentBulk) {
+				const current = c.currentBulk(rows[0]);
+				const mixed = rows.some((r) => c.currentBulk(r) !== current);
+				const selected = mixed ? -1 : opts.findIndex(([value]) => value === current);
+				if (selected < 0) {
+					input.prepend(h("option", { value: "", disabled: true }, t(mixed ? "editor.bulk_mixed_privacy" : "editor.bulk_choose_privacy")));
+					input.value = "";
+				} else input.value = String(selected);
+			}
 		} else if (c.type === "bool") {
 			input = h("select", {}, h("option", { value: "1" }, t("editor.yes")), h("option", { value: "0" }, t("editor.no")));
 		} else input = h("input", { type: "text" });
@@ -454,7 +463,8 @@ function bulkSet(tab, g) {
 		h("div", { class: "form-row" }, h("label", { for: "bulk-field" }, t("editor.field")), pickCol), slot);
 	dialog(t("editor.bulk_edit_n", { n: rows.length }), [fields, errs], t("editor.apply"), (close) => {
 		const c = cols[pickCol.selectedIndex];
-		const v = c.type === "select" ? input._opts[input.selectedIndex][0] : c.type === "bool" ? input.value === "1" : input.value;
+		if (c.type === "select" && input.value === "") return;
+		const v = c.type === "select" ? input._opts[Number(input.value)][0] : c.type === "bool" ? input.value === "1" : input.value;
 		let err = null;
 		change(t("editor.undo.edit"), () => {
 			for (const r of rows) {

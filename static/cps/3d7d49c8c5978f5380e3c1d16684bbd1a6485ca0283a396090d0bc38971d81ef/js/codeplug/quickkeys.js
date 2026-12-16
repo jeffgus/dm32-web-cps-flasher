@@ -2,18 +2,22 @@
 // Copyright (c) 2026 Jeff Gustafson
 // The side key assignment (RadioFoundry core/input/keyassign.h, docs/spec/ui.md 3.1): what the DM-32UV's
 // reassignable keys do on a press and on a long press, kept in the open-firmware codeplug's ten quick-key slots
-// (EEPROM 0x7524, 10 x 2 bytes little endian). Slot 0 holds the marker 0x4B02; slot 1 + role then holds the role's
-// press in its low byte and its long press in its high byte. Marker 0x4B01 is the first layout (slot 1 + 2 role the
-// press, 2 + 2 role the long press, three roles), read as it is and rewritten as the second by the first change; slots
-// without a marker are another firmware's and read as Default everywhere. The roles are the board's side keys top to
+// (EEPROM 0x7524, 10 x 2 bytes little endian). Slot 0 holds the marker 0x4B03; slot 1 + role then holds the role's
+// press in its low byte and its long press in its high byte, in the upstream fork's numbers (layout 3). Marker 0x4B02
+// is the same layout with this branch's earlier numbers: 23 is read as Link (27) and 24 as Timeslot (28). Marker 0x4B01
+// is the first layout (slot 1 + 2 role the press, 2 + 2 role the long press, three roles), read as it is. Both are
+// rewritten as layout 3 by the first change; slots without a marker are another firmware's and read as Default
+// everywhere. The roles are the board's side keys top to
 // bottom, then its home keys (boards/dm32/board.c: SK1, SK2, then P1 and P2, the arrows left and right of the 4-way key).
 
 import { EE } from "./image.js?v=c16ffd9bbf";
 
 export const QUICK_KEYS = EE + 0x7524;
 export const QUICK_SLOTS = 10;
-export const KEY_MARKER = 0x4B02, KEY_MARKER_V1 = 0x4B01;
+export const KEY_MARKER = 0x4B03, KEY_MARKER_V2 = 0x4B02, KEY_MARKER_V1 = 0x4B01;
 const ROLES = 9, V1_ROLES = 3;
+// Layout 2's numbers that moved: this branch's earlier Link and Timeslot
+const V2_FN = new Map([[23, 27], [24, 28]]);
 
 // The functions (keyfn_t: stored numbers, never renumbered). press / hold: where one may go; home: allowed on a home key
 // (an arrow: nothing held for as long as the key is, no Emergency); feature: the VERSION switch it needs, where one says
@@ -40,8 +44,12 @@ export const KEY_FNS = [
 	{ fn: 20, token: "replay" },
 	{ fn: 21, token: "scan_skip", feature: "SCAN" },
 	{ fn: 22, token: "monitor_toggle" },
-	{ fn: 23, token: "link" },
-	{ fn: 24, token: "timeslot" },
+	{ fn: 23, token: "dgid_up", feature: "YSF" },
+	{ fn: 24, token: "dgid_down", feature: "YSF" },
+	{ fn: 25, token: "talkaround", feature: "TALKAROUND" },
+	{ fn: 26, token: "bcast_fm", feature: "BCAST_FM" },
+	{ fn: 27, token: "link", feature: "DMR_NETWORKS" },
+	{ fn: 28, token: "timeslot", feature: "DMR_NETWORKS" },
 ];
 const FN = new Map(KEY_FNS.map((f) => [f.fn, f]));
 
@@ -68,7 +76,10 @@ const slotsOf = (b) => Array.from({ length: QUICK_SLOTS }, (_, i) => b[QUICK_KEY
 // not allowed there
 function getFn(slots, role, hold, home) {
 	let v;
-	if (slots[0] === KEY_MARKER && role < ROLES) v = hold ? slots[1 + role] >> 8 : slots[1 + role] & 0xFF;
+	if ((slots[0] === KEY_MARKER || slots[0] === KEY_MARKER_V2) && role < ROLES) {
+		v = hold ? slots[1 + role] >> 8 : slots[1 + role] & 0xFF;
+		if (slots[0] === KEY_MARKER_V2) v = V2_FN.get(v) ?? v;
+	}
 	else if (slots[0] === KEY_MARKER_V1 && role < V1_ROLES) v = slots[1 + 2 * role + (hold ? 1 : 0)];
 	else return 0;
 	return keyFnAllowed(v, hold, home) ? v : 0;
@@ -80,13 +91,14 @@ export function decodeKeyAssign(b) {
 	return Object.fromEntries(DM32_KEYS.map((k) => [k.token, { press: getFn(slots, k.role, false, k.home), hold: getFn(slots, k.role, true, k.home) }]));
 }
 
-// keyassign_set: a role's slot set, the slots converted to the second layout first (another firmware's: cleared)
+// keyassign_set: a role's slot set, the slots converted to layout 3 first (another firmware's: cleared)
 function setFn(slots, role, hold, fn, home) {
 	if (slots[0] !== KEY_MARKER) {
-		const v2 = Array(QUICK_SLOTS).fill(0);
-		v2[0] = KEY_MARKER;
-		for (let r = 0; r < V1_ROLES; r++) v2[1 + r] = getFn(slots, r, false, false) | (getFn(slots, r, true, false) << 8);
-		slots.splice(0, QUICK_SLOTS, ...v2);
+		const now = Array(QUICK_SLOTS).fill(0);
+		now[0] = KEY_MARKER;
+		const roles = slots[0] === KEY_MARKER_V2 ? ROLES : V1_ROLES;
+		for (let r = 0; r < roles; r++) now[1 + r] = getFn(slots, r, false, false) | (getFn(slots, r, true, false) << 8);
+		slots.splice(0, QUICK_SLOTS, ...now);
 	}
 	const v = keyFnAllowed(fn, hold, home) ? fn : 0;
 	slots[1 + role] = hold ? (slots[1 + role] & 0xFF) | (v << 8) : (slots[1 + role] & 0xFF00) | v;

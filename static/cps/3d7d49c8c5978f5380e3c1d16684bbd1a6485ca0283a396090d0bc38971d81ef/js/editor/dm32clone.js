@@ -23,7 +23,7 @@ function validate(prefs) {
 		if (!Number.isInteger(v) || v < 0 || v > max || (key === "reply_s" && v > 30 && v !== 255))
 			throw new Error("Invalid DM-32 setting: " + key);
 	}
-	if ("theme" in prefs && (!Number.isInteger(prefs.theme) || prefs.theme < 0 || prefs.theme > 4))
+	if ("theme" in prefs && (!Number.isInteger(prefs.theme) || prefs.theme < 0 || prefs.theme > 5))
 		throw new Error("Invalid DM-32 theme");
 	return prefs;
 }

@@ -156,6 +156,7 @@ export function decodeModes(m, b) {
 			kind: t.kind, system: t.system === 0xFF ? null : find(m.systems, t.system + 1), tagTx: (t.flags & TAG.tx) !== 0,
 			baseOwn: (t.flags & TAG.baseOwn) !== 0, fallback: null, params: mod ? mod.decode(t.params) : null, tagRaw: raw,
 		});
+		if ((c.kind === 10 || c.kind === 11) && (t.flags & 0x10)) c.txHz = c.rxHz += 5;
 		for (const [k, bit] of Object.entries(mod?.flags ?? {})) c[k] = (t.flags & bit) !== 0;
 		if (c.aniType) {
 			// not a signaling ID: this kind's unit ID, which reads as one
@@ -389,8 +390,9 @@ export function modeEntries(m, entries, baseNames = () => new Map()) {
 		const mod = kindRow(c.kind)?.module;
 		let params = src ? src.params : new Uint8Array(0);
 		if (mod && !(src && sameValue(mod.decode(src.params), c.params))) params = mod.encode(c.params, src?.params ?? null);
-		const tx = c.tagTx && !(mod?.rxKeyOnly && (c.params?.aes || c.params?.des));
+		const tx = c.tagTx && !(mod?.rxKeyOnly && (c.params?.aes || c.params?.des || c.params?.adp));
 		let flags = (src ? src.flags & (0xF0 | TAG.reserved) : 0) | (tx ? TAG.tx : 0) | (c.baseOwn ? TAG.baseOwn : 0);
+		if (c.kind === 10 || c.kind === 11) flags = c.rxHz % 10 === 5 ? flags | 0x10 : flags & ~0x10;
 		for (const [k, bit] of Object.entries(mod?.flags ?? {})) flags = c[k] ? flags | bit : flags & ~bit;
 		const fb = fallbackOut(c.fallback, src?.fbChan, src?.fbCheck);
 		if (fb.chan) flags |= TAG.fallback;
@@ -584,6 +586,7 @@ export const KEY_RING_SYSTEM = 0xFF;			// "no system": the radio's own keyring
 // The algorithms the editor knows: P25's ALGID and NXDN's cipher type, the key id's range and how it is written
 export const KEY_ALGS = [
 	{ alg: 0x84, token: "p25", idMax: 0xFFFF, hex: true },
+	{ alg: 0xAA, token: "p25adp", idMax: 0xFFFF, hex: true, bytes: 5, feature: "P25_ADP" },
 	{ alg: 0x81, token: "p25des", idMax: 0xFFFF, hex: true, bytes: 8, feature: "P25_DES" },
 	{ alg: 3, token: "nxdn", idMax: 63, hex: false },
 	{ alg: 0x25, token: "dmr", idMin: 1, idMax: 255, hex: false },	// DMR AES-256, Motorola layout

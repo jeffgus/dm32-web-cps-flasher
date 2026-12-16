@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 The RadioFoundry Authors
+// Copyright (c) 2026 lyra XE1POC (changes)
 // The editing model: a whole codeplug as plain objects. Records keep their number (channel 1..1024, contact
 // 1..1024, list 1..76, DTMF contact 1..63, APRS configuration 1..8) so an edit rewrites only what changed. References
 // are the referenced objects themselves, so deleting or renumbering a record can't leave a reference pointing at the
@@ -150,6 +151,8 @@ function flatChannel(c) {
 	const dmr = c.mode === "dmr" && !c.kind;
 	const privacy = dmr ? (c.dmrPrivacy ?? (c.dmrAesKid ? DMR_PRIV.aes : 0)) || undefined : undefined;
 	const out = { ...c, dmrPrivacy: privacy, dmrPrivacyKey: privacy ? c.dmrPrivacyKey ?? c.dmrAesKid ?? 0 : undefined };
+	// The BCD record holds the lower 10 Hz point. The receive-only tag restores the last 5 Hz.
+	if ((c.kind === 10 || c.kind === 11) && c.rxHz % 10 === 5) out.rxHz = out.txHz = c.rxHz - 5;
 	delete out.dmrAesKid;
 	for (const k of REFS) out[k] = refNumber(c[k]);
 	return out;

@@ -8,7 +8,7 @@
 // {row, column, code, params}, and the page words them.
 
 import { parseFreq, parseTone, mhz } from "./fields.js?v=c16ffd9bbf";
-import { LIMITS, POWER_NAMES, CALL_TYPES, validDtmf, FM_SQUELCH_OPEN } from "./records.js?v=4a6f63fa1c";
+import { LIMITS, POWER_NAMES, CALL_TYPES, DMR_PRIV, validDtmf, FM_SQUELCH_OPEN } from "./records.js?v=4a6f63fa1c";
 import { newChannel, newContact, remove, assignNumbers, applyLowFm, listenBand } from "./model.js?v=1fd60e66a2";
 import { setKind } from "./channelmodes.js?v=dfce712279";
 import { dstarCallValid } from "./mode_dstar.js";
@@ -646,6 +646,63 @@ export function exportTable(m, table) {
 
 const norm = (s) => String(s).toLowerCase().replace(/\(.*?\)/g, "").replace(/[^a-z0-9#]/g, "");
 
+const PRIVACY_HEADERS = ["Number", "Name", "Encryption Enabled", "Encryption Algorithm", "Key ID"];
+const PRIVACY_ALGORITHMS = new Map([
+	["Default", DMR_PRIV.default], ["Off", DMR_PRIV.off], ["BP", DMR_PRIV.basic],
+	["ARC4", DMR_PRIV.enhanced], ["AES-128", DMR_PRIV.aes128], ["AES-256", DMR_PRIV.aes],
+]);
+const privacyName = new Map(Array.from(PRIVACY_ALGORITHMS, ([name, value]) => [value, name]));
+const supportsDmrPrivacy = (r) => r.mode === "dmr" && !r.kind;
+
+export function exportDmrPrivacy(m) {
+	return stringify([PRIVACY_HEADERS, ...m.channels.filter(supportsDmrPrivacy).map((r) => {
+		const kind = r.dmrPrivacy ?? (r.dmrAesKid ? DMR_PRIV.aes : DMR_PRIV.default);
+		const enabled = kind !== DMR_PRIV.default && kind !== DMR_PRIV.off;
+		return [r.number, r.name, kind === DMR_PRIV.default ? "" : yesNo(enabled), privacyName.get(kind),
+			enabled ? (r.dmrPrivacyKey ?? r.dmrAesKid ?? 0) : ""];
+	})]);
+}
+
+function importDmrPrivacy(m, text) {
+	const [head, ...rows] = parse(text);
+	const columns = head.map(norm);
+	const known = PRIVACY_HEADERS.map(norm);
+	const unknown = head.filter((h) => norm(h) && !known.includes(norm(h)));
+	const problems = [];
+	const updated = new Set();
+	for (const [i, row] of rows.entries()) {
+		if (row.every((v) => !v.trim())) continue;
+		const [number, name, enabled, algorithm, keyId] = known.map((h) => (row[columns.indexOf(h)] ?? "").trim());
+		let column = number ? "Number" : "Name";
+		try {
+			const id = number ? asInt(1, LIMITS.channels)(number) : null;
+			const matches = m.channels.filter((r) => supportsDmrPrivacy(r) && (id === null || id === r.number) && (!name || r.name === name));
+			if ((!number && !name) || matches.length === 0) throw new Bad("unknown_ref", { name: name || number });
+			if (matches.length > 1) throw new Bad("ambiguous_ref", { name });
+			const [target] = matches;
+			if (updated.has(target)) throw new Bad("privacy_duplicate");
+			column = "Encryption Algorithm";
+			const entry = [...PRIVACY_ALGORITHMS].find(([key]) => norm(key) === norm(algorithm));
+			if (!entry) throw new Bad("bad_value", { value: algorithm, allowed: [...PRIVACY_ALGORITHMS.keys()].join(", ") });
+			const kind = entry[1];
+			const active = kind !== DMR_PRIV.default && kind !== DMR_PRIV.off;
+			column = "Encryption Enabled";
+			if (enabled && asBool(enabled) !== active) throw new Bad("privacy_state");
+			column = "Key ID";
+			if (active && !keyId) throw new Bad("privacy_key_required");
+			const key = asInt(0, active ? 255 : 0, 0)(keyId);
+			target.dmrPrivacy = kind;
+			target.dmrPrivacyKey = key;
+			delete target.dmrAesKid;
+			updated.add(target);
+		} catch (error) {
+			if (!(error instanceof Bad)) throw error;
+			problems.push({ row: i + 2, column, code: error.code, params: error.params, skipped: true });
+		}
+	}
+	return { table: "channels", added: 0, updated: updated.size, removed: 0, problems, unknown };
+}
+
 // The columns a header row names: [{column, index}], plus the headers not recognized
 function mapHeader(spec, head) {
 	const found = [], unknown = [];
@@ -864,6 +921,9 @@ export function detect(text) {
 	const rows = parse(text);
 	if (chirpHeader(chirpRows(rows)[0] || [])) return "channels";
 	const head = rows[0] || [];
+	const columns = head.map(norm);
+	if (columns.includes(norm("Encryption Algorithm")) && ["number", "name"].some((k) => columns.includes(k)))
+		return "channelPrivacy";
 	let best = null, score = 0;
 	for (const [table, spec] of Object.entries(TABLES)) {
 		const { found } = mapHeader(spec, head);
@@ -881,6 +941,7 @@ export function detect(text) {
 // or throws Bad("not_a_table") when no table's columns match.
 export function importTable(m, text, table = detect(text)) {
 	if (!table) throw new Bad("not_a_table");
+	if (table === "channelPrivacy") return importDmrPrivacy(m, text);
 	const spec = TABLES[table];
 	const rows = parse(text);
 	if (table === "channels") {
@@ -954,7 +1015,7 @@ export function importTable(m, text, table = detect(text)) {
 export function importAll(m, files) {
 	const results = [], skipped = [];
 	const tagged = files.map((f) => ({ ...f, table: detect(f.text) }));
-	for (const table of ORDER) for (const f of tagged.filter((x) => x.table === table)) results.push({ name: f.name, ...importTable(m, f.text, table) });
+	for (const table of [...ORDER, "channelPrivacy"]) for (const f of tagged.filter((x) => x.table === table)) results.push({ name: f.name, ...importTable(m, f.text, table) });
 	for (const f of tagged) if (!f.table) skipped.push(f.name);
 	return { results, skipped };
 }
