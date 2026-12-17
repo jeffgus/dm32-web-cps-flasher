@@ -1,5 +1,5 @@
 {
-  "port": "c449516dba361d47b8cfb9f57ded4d99e2b9cecc",
+  "port": "e3b151863697721d689b63e5ee3af526b4a91b00",
   "dm32-nxdn-p25": "f72c12bdd51845379db373ddcb5a7e7f4395e67c",
   "shared_enhancements": "82dc0e338316430a7db650a18bfd5a26917e370d",
   "radiofoundry": "e89121e97a314f0ddd0475f848713ba10710d7db",
@@ -22,5 +22,6 @@
     "CONFIG_HOTSPOT_SPLIT": "n"
   },
   "extended_fm": false,
+  "extended_tx": false,
   "radio_tested": false
 }
