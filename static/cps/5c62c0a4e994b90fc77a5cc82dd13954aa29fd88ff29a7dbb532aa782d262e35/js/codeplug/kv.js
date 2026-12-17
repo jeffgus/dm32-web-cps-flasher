@@ -58,6 +58,7 @@ export const KEYS = [
 		["scanNumber", 0xD91E, "bool"],
 		["units", 0xD91F, "enum", 1, 0, 1, [0, 1]],
 		["language", 0xD920, "enum", 1, 0, 4, [0, 1, 2, 3, 4]],
+		["batteryStyle", 0xD921, "enum", 1, 0, 2, [0, 1, 2]],
 		// 0-30 s, or 255: the codeplug's hang time
 		["replyWindow", 0xD930, "uint", 1, 0, 255],
 		["txTimeout", 0xD931, "enum", 2, 0, 600, [0, 30, 60, 120, 180, 300, 600]],

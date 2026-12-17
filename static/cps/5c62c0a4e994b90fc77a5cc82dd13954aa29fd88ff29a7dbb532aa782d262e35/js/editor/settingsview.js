@@ -23,7 +23,7 @@ export const SETTINGS_TABS = [
 		["digital", "dmrReleaseBeep", "digitalRxLevel", "digitalBass", "digitalTreble"],
 		["signaling", "@signaling"]] },
 	{ id: "display", sections: [
-		["screen", "brightness", "backlight", "theme", "highlight", "homeTextColor", "statusBar", "largeText", "hintRow"],
+		["screen", "brightness", "backlight", "theme", "highlight", "homeTextColor", "statusBar", "batteryStyle", "largeText", "hintRow"],
 		["home", "visualStyle", "largeChannelName", "zoneNameHome", "tgNameFirst", "hideSecondPane", "scanNumber"],
 		["general", "statusLeds", "units", "language"]] },
 	{ id: "talk", sections: [
