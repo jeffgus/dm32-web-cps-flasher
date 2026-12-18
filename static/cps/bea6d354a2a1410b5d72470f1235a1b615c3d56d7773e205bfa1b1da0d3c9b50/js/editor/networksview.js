@@ -4,7 +4,8 @@
 // form, a channel's Network, Prefix, Width, Default TG and Sends, and the imports of a definitions file and of a
 // Pi-Star DMRGateway file.
 
-import { KINDS, MODES, FAV_MAX, NAME_MAX, NUM_MAX, ID_MAX, DEFAULT_WIDTH, OWN_ID_MAX, newNetwork, fits, netMode, numberOut, sends, tagValid } from "../codeplug/networks.js";
+import { KINDS, MODES, FAV_MAX, NAME_MAX, NUM_MAX, ID_MAX, DEFAULT_WIDTH, OWN_ID_MAX, newNetwork, fits, netMode, numberOut, sends, tagValid,
+	linkKind, linkText, parseLink } from "../codeplug/networks.js";
 import { definitionsFrom, fromDmrGateway, ImportError } from "../codeplug/netimport.js";
 import { NXDN_ID_TAG } from "../codeplug/netdir.js";
 import { directoryColumn } from "./dirsview.js";
@@ -159,6 +160,13 @@ const defaultParse = (t) => (r, k, v) => {
 
 const dmrBound = (r) => r.netNetwork != null && netMode(r) === "dmr";
 
+// A link target typed: the radio's own form ("00014", "REF001 C", "M17-USA A"), upper case; empty is none
+const linkParse = (t) => (r, k, v) => {
+	const lk = linkKind(r), got = parseLink(lk, v);
+	if (got.error) return t(`editor.problem.net_link_${got.error}`);
+	r[k] = lk ? linkText(lk, got.number, got.text) : "";
+};
+
 // The channel table's network columns
 export function channelNetworkColumns(m, t) {
 	const off = (r) => !dmrBound(r);
@@ -177,13 +185,15 @@ export function channelNetworkColumns(m, t) {
 			format: (v, r) => (off(r) ? "" : v ? String(v) : t("editor.net.contact")), editValue: (v) => (v ? String(v) : "") },
 		{ key: "netSends", label: t("editor.net.col.sends"), type: "text", get: (r) => sendsText(r, t), readOnly: true,
 			format: (v, r) => (off(r) ? "" : v) },
+		{ key: "netLink", label: t("editor.net.col.link"), type: "text", get: (r) => r.netLink ?? "",
+			set: (r, v) => linkParse(t)(r, "netLink", v), readOnly: (r) => !linkKind(r), format: (v, r) => (linkKind(r) ? v : "") },
 	];
 }
 
 // The channel form's Network group
 export function channelNetworkFields(m, t) {
 	// on every channel of a mode a network can serve (DMR, conventional P25 and NXDN, D-STAR), networks or not
-	const shown = (r) => netMode(r) != null || r.netNetwork != null;
+	const shown = (r) => netMode(r) != null || r.netNetwork != null || linkKind(r) != null;
 	const dmr = (r) => netMode(r) === "dmr";
 	const dstar = (r) => netMode(r) === "dstar";
 	return [
@@ -197,8 +207,11 @@ export function channelNetworkFields(m, t) {
 		{ key: "netWidth", label: t("editor.net.col.width"), type: "select", options: () => [1, 2, 3, 4, 5, 6, 7].map((n) => [n, String(n)]),
 			get: (r) => r.netWidth ?? DEFAULT_WIDTH, set: (r, v) => { if (dmrBound(r) && r.netPrefix != null) r.netWidth = v; }, show: dmr,
 			disabled: (r) => !dmrBound(r) || r.netPrefix == null, help: t("editor.net.width_help") },
-		{ key: "netDefault", label: t("editor.net.col.default"), type: "text", parse: defaultParse(t), format: (v) => (v ? String(v) : ""),
+		{ key: "netDefault", label: (r) => t(dmrBound(r) && r.netNetwork.dialed ? "editor.net.col.link" : "editor.net.col.default"),
+			type: "text", parse: defaultParse(t), format: (v) => (v ? String(v) : ""),
 			show: dmr, disabled: (r) => !dmrBound(r), help: t("editor.net.default_help") },
+		{ key: "netLink", label: t("editor.net.col.link"), type: "text", parse: linkParse(t), show: (r) => linkKind(r) != null,
+			help: t("editor.net.link_help") },
 		{ key: "netSends", type: "note", text: (value, r) => {
 			if (!dmrBound(r)) return "";
 			const typed = String(value("netDefault") ?? "").trim();
@@ -256,7 +269,10 @@ export function importDefinitions(api) {
 				for (const r of defs.repeaters) {
 					const cs = byName.get(r.channel) ?? [];
 					if (cs.length !== 1) continue;
-					Object.assign(cs[0], { netNetwork: m.networks.find((n) => n.name === r.network), netPrefix: r.prefix, netWidth: r.width, netDefault: r.default });
+					Object.assign(cs[0], { netNetwork: r.network == null ? null : m.networks.find((n) => n.name === r.network),
+						netPrefix: r.prefix, netWidth: r.width, netDefault: r.default, netLink: "" });
+					const lk = linkKind(cs[0]);	// a link target: the default's place, or the channel's Link to
+					if (lk) Object.assign(cs[0], { netDefault: 0, netLink: linkText(lk, r.default, r.linkText) });
 				}
 			});
 			api.show("networks");

@@ -5,7 +5,8 @@
 // Pi-Star DMRGateway file (an INI file) for each hotspot network's prefix and width. List files (a definition's
 // talkgroup names) are not read here: the directories are written to the radio by net_write.py.
 
-import { newNetwork, KINDS, MODES, FAV_MAX, NAME_MAX, NUM_MAX, ID_MAX, DEFAULT_WIDTH, OWN_ID_MAX, numberOut, tagValid } from "./networks.js";
+import { newNetwork, KINDS, MODES, FAV_MAX, NAME_MAX, NUM_MAX, ID_MAX, DEFAULT_WIDTH, OWN_ID_MAX, numberOut, tagValid, LINK_DSTAR, LINK_M17, dstarForm } from "./networks.js";
+import { moduleNumber } from "./netdir.js";
 
 export class ImportError extends Error {}
 
@@ -138,7 +139,35 @@ export function parseToml(text) {
 
 const NET_KEYS = ["name", "tag", "list", "columns", "strip_prefix", "strip_width", "kind", "modes", "select", "connect_call",
 	"gateway", "disconnect", "status", "echo", "slot_locked", "listen_only", "module_base", "key_time", "favorites", "own_id"];
-const REPEATER_KEYS = ["channel", "network", "prefix", "width", "default"];
+const REPEATER_KEYS = ["channel", "network", "prefix", "width", "default", "link"];
+
+// A repeater's link (net_write.py parse_link, dmr-networks.md 6): the radio editor's rules for its Link to row, ASCII
+// only. With no network: a Wires-X room as five digits in quotes ("00014", 1 to 99999; a TOML integer is refused, its
+// zeros lost), a D-STAR reflector and module (REF001 C, spaces passed over), an M17 reflector and module ("M17-USA A").
+// With a network of kind modules, a reflector and module; with another, a number (an integer or digits), at most
+// 65535 on a network only for P25 or NXDN. net: the repeater's network, null for none
+function linkOf(value, what, net) {
+	const bad = (why) => new ImportError(`${what}: link ${JSON.stringify(value)}: ${why}`);
+	if (typeof value === "boolean" || (typeof value !== "number" && typeof value !== "string")) throw bad("a number or a text in quotes");
+	if (typeof value === "number" && !net) throw bad("a room is five digits in quotes, the leading zeros kept");
+	const s = String(value).trim().toUpperCase();
+	if (!/^[\x20-\x7E]*$/.test(s)) throw bad("ASCII only");
+	if (LINK_DSTAR.test(dstarForm(s)) && (!net || net.kind === 2)) return { number: moduleNumber(dstarForm(s)), text: "" };
+	if (net && net.kind === 2) throw bad("a D-STAR network's link is a reflector and module (REF001 C)");
+	if (/^\d+$/.test(s)) {
+		const n = Number(s);
+		if (!net) {
+			if (s.length !== 5 || !(n >= 1 && n <= 99999)) throw bad("a room ID is five digits, 00001 to 99999");
+			return { number: n, text: "" };
+		}
+		const top = net.modes && !(net.modes & ~(MODES.p25 | MODES.nxdn)) ? 65535 : NUM_MAX;
+		if (!(n >= 1 && n <= top)) throw bad(`a number from 1 to ${top}`);
+		return { number: n, text: "" };
+	}
+	if (net) throw bad("a network's link target is a number");
+	if (!LINK_M17.test(s)) throw bad("digits, a D-STAR reflector (REF001 C) or an M17 reflector and module (M17-USA A)");
+	return { number: 0, text: s };
+}
 
 // Python's int() as the loader applies it: a whole number, a float cut toward zero, a boolean, a numeric string
 const intOf = (v, what) => {
@@ -230,22 +259,29 @@ export function definitionsFrom(text) {
 	const repeaters = reps.map((r) => {
 		const what = `repeater ${JSON.stringify(r.channel)}`;
 		if (r.channel == null) throw new ImportError("a repeater needs a channel");
+		if (r.network == null) {	// a link target alone (a Fusion, M17 or D-STAR channel)
+			if (r.link == null || r.prefix != null || r.width != null || r.default != null) throw new ImportError(`${what}: a network, or a link alone`);
+			const link = linkOf(r.link, what, null);
+			return { channel: radioText(String(r.channel), 16), network: null, prefix: null, width: DEFAULT_WIDTH, default: link.number, linkText: link.text };
+		}
 		if (!names.includes(r.network)) throw new ImportError(`${what}: no network ${JSON.stringify(r.network)}`);
+		if (r.link != null && r.default != null) throw new ImportError(`${what}: a network's link is a number, in place of default`);
+		const link = r.link == null ? { number: 0, text: "" } : linkOf(r.link, what, networks[names.indexOf(r.network)]);
 		const prefix = r.prefix == null ? null : intOf(r.prefix, `${what} prefix`);
 		const width = r.width == null ? DEFAULT_WIDTH : intOf(r.width, `${what} width`);
 		if ((prefix != null && !(prefix >= 0 && prefix <= 9)) || !(width >= 1 && width <= 7))
 			throw new ImportError(`${what}: a prefix is one digit, a width 1 to 7`);
-		const dflt = intOf(r.default ?? 0, `${what} default`);
+		const dflt = r.link != null ? link.number : intOf(r.default ?? 0, `${what} default`);
 		if (!(dflt >= 0 && dflt <= NUM_MAX)) throw new ImportError(`${what}: ${dflt} is not a talkgroup`);
-		if (dflt && numberOut(prefix, width, dflt) == null) throw new ImportError(`${what}: ${dflt} can't be sent with this prefix`);
 		const net = networks[names.indexOf(r.network)];
+		if (dflt && net.kind !== 2 && numberOut(prefix, width, dflt) == null) throw new ImportError(`${what}: ${dflt} can't be sent with this prefix`);
 		for (const k of ["gateway", "disconnect", "status", "echo"])
 			if (net[k] && numberOut(prefix, width, net[k]) == null) throw new ImportError(`${what}: the network's ${k} number can't be sent with this prefix`);
 		// the loader finds the channel by its name as the radio stores it
-		return { channel: radioText(String(r.channel), 16), network: r.network, prefix, width, default: dflt };
+		return { channel: radioText(String(r.channel), 16), network: r.network, prefix, width, default: dflt, linkText: "" };
 	});
 	// a repeater names its network by the name as written; the model holds the stored (folded) name
-	for (const r of repeaters) r.network = networks[names.indexOf(r.network)].name;
+	for (const r of repeaters) if (r.network != null) r.network = networks[names.indexOf(r.network)].name;
 	return { networks, repeaters, lists: nets.filter((n) => n.list).length };
 }
 

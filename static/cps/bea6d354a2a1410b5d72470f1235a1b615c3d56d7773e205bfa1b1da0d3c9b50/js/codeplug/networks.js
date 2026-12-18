@@ -7,14 +7,16 @@
 //   connectPrivate, gateway, disconnect, disconnectPrivate, status, statusPrivate, echo, echoPrivate, moduleBase,
 //   keyTime (tenths of a second, 0 = 1.5 s), favorites [], ownId, raw}
 // A channel's binding (key 0xD400 + channel - 1), flat on the channel so undo copies it: netNetwork (a network, or a
-//   number as read when the codeplug has no such definition), netPrefix (null or 0-9), netWidth (1-7), netDefault.
-//   Read only when the record's name check is the channel's name's (2.3); any other binding is kept as found.
+//   number as read when the codeplug has no such definition), netPrefix (null or 0-9), netWidth (1-7), netDefault,
+//   netLink (the link target as typed, linkKind). Read only when the record's name check is the channel's name's (2.3);
+//   any other binding is kept as found. A record with no network (0xFF) carries a link target alone.
 // The state record (0xD0F0) names networks by their name's check and is kept as found. Directories (talkgroup names)
 // are in the radio's data flash, written by net_write.py; a definition's tag names its directory.
 
 import { decodeArea, getValue, setValue, deleteValue, dedupe, putArea, KV_ADDR, KV_SIZE, KV_HDR } from "./kv.js?v=0b03c0496e";
 import { getName, putName } from "./fields.js?v=c16ffd9bbf";
 import { nameCheck } from "./modebytes.js?v=c16ffd9bbf";
+import { moduleNumber, moduleText } from "./netdir.js";
 
 export const NET_KEY = { state: 0xD0F0, def: 0xD100, bind: 0xD400 };
 export const NET_MAX = 32;
@@ -101,16 +103,20 @@ export function encodeDef(n) {
 const sameDef = (a, b) => !!a && FIELDS.every((k) => a[k] === b[k]) && a.favorites.join() === b.favorites.join();
 
 export function decodeBind(v) {
-	// as net_cfg.c net_bind_get reads it: 4 octets at least; a prefix and width only where the record has them
+	// as net_cfg.c net_bind_read reads it: 4 octets at least; a prefix and width only where the record has them; the
+	// link text in the nine octets after the first layout's nine
 	if (!v || v.length < 4 || v[0] !== 1) return null;
-	const b = new Uint8Array(Math.max(v.length, 9));
+	const b = new Uint8Array(Math.max(v.length, 9 + LINK_TEXT));
 	b.set(v);
+	const text = String.fromCharCode(...b.subarray(9, 9 + LINK_TEXT)).split(/[\0\xFF]/)[0];	// a 0x00 or 0xFF ends it
 	return { network: b[1], check: b[2] | (b[3] << 8), prefix: v.length > 4 && b[4] <= 9 ? b[4] : null,
-		width: v.length > 5 && b[5] >= 1 && b[5] <= 7 ? b[5] : DEFAULT_WIDTH, default: u24(b, 6) };
+		width: v.length > 5 && b[5] >= 1 && b[5] <= 7 ? b[5] : DEFAULT_WIDTH, default: u24(b, 6), text };
 }
 
-export function encodeBind(slot, name, prefix, width, dflt) {
-	const b = new Uint8Array(9);
+// slot 0xFF: no network (a link target alone); text: the link target as text, after the first nine octets
+export function encodeBind(slot, name, prefix, width, dflt, text = "") {
+	const b = new Uint8Array(text ? 9 + LINK_TEXT : 9);
+	for (let i = 0; i < text.length && i < LINK_TEXT; i++) b[9 + i] = text.charCodeAt(i) & 0xFF;
 	b[0] = 1;
 	b[1] = slot;
 	const c = nameCheck(name);
@@ -124,6 +130,50 @@ export function encodeBind(slot, name, prefix, width, dflt) {
 
 export const bound = (c) => c.netNetwork != null;
 
+// A channel's link target (dmr-networks.md 2.3, 2.4, the radio's Link to row): what holding 9 on the radio's Home links.
+// A DMR channel's is its netDefault (a direct network's default talkgroup, a dialed one's entry); on a channel of a
+// kind it is netLink: a Wires-X room ("00014"), a D-STAR reflector and module ("REF001 C"), an M17 reflector and
+// module ("M17-USA A"), a P25 or NXDN network's talk group. kind: null where the radio has no Link, and where the
+// channel is bound to a network that does not fit it (a DMR network on what is now a Fusion channel): its number is
+// that network's, no target, and the record is kept as found
+export const LINK_TEXT = 9;
+export function linkKind(c) {
+	const net = c.netNetwork;
+	const fitting = (md) => net != null && typeof net === "object" && fits(net, md);
+	if (c.kind === 6) return net == null ? "room" : null;
+	if (c.kind === 7) return net == null ? "m17" : null;
+	if (c.kind === 9) return net == null || fitting("dstar") ? "dstar" : null;
+	const md = netMode(c);
+	return (md === "p25" || md === "nxdn") && fitting(md) ? "tg" : null;
+}
+
+// What is typed as the record holds it ({number, text}), or {error: kind} when it is not one of its kind. The radio
+// editor's rules (dmr-networks.md 6, 10, Link to), the loader's too (net_write.py parse_link): ASCII only; a room five
+// digits, 00001 to 99999; a D-STAR reflector REF, DCS or XRF, three digits and a module letter, spaces passed over as
+// the radio passes them ("REF 001 C" is REF001 C); an M17 reflector M17-, three letters or digits, a space and the
+// module ("M17-USA A"); a P25 or NXDN talk group 1 to 65535
+export const LINK_DSTAR = /^(REF|DCS|XRF)(\d{3})([A-Z])$/;
+export const LINK_M17 = /^M17-[A-Z0-9]{3} [A-Z]$/;
+export const dstarForm = (s) => s.replaceAll(" ", "");
+export function parseLink(kind, value) {
+	const s = String(value ?? "").trim().toUpperCase();
+	if (!s || !kind) return { number: 0, text: "" };
+	if (!/^[\x20-\x7E]*$/.test(s)) return { error: kind };
+	if (kind === "m17") return LINK_M17.test(s) ? { number: 0, text: s } : { error: kind };
+	if (kind === "dstar") return LINK_DSTAR.test(dstarForm(s)) ? { number: moduleNumber(dstarForm(s)), text: "" } : { error: kind };
+	const n = /^\d+$/.test(s) ? Number(s) : 0;
+	if (kind === "room") return s.length === 5 && n >= 1 && n <= 99999 ? { number: n, text: "" } : { error: kind };
+	return n >= 1 && n <= 65535 ? { number: n, text: "" } : { error: kind };
+}
+
+// And back: a room's ID keeps its five digits
+export function linkText(kind, number, text) {
+	if (text) return text;
+	if (!number || !kind) return "";
+	if (kind === "dstar") return moduleText(number) || String(number);
+	return kind === "room" ? String(number).padStart(5, "0") : String(number);
+}
+
 // Read the networks and the live bindings of an image's settings area into m (after its channels)
 export function decodeNetworks(m, b) {
 	m.networks = [];
@@ -136,14 +186,16 @@ export function decodeNetworks(m, b) {
 	}
 	m.networks.sort((a, b) => a.number - b.number);
 	for (const c of m.channels) {
-		Object.assign(c, { netNetwork: null, netPrefix: null, netWidth: DEFAULT_WIDTH, netDefault: 0 });
+		Object.assign(c, { netNetwork: null, netPrefix: null, netWidth: DEFAULT_WIDTH, netDefault: 0, netLink: "" });
 		const v = getValue(entries, NET_KEY.bind + c.number - 1);
 		const x = decodeBind(v);
 		if (!x || x.check !== nameCheck(c.name)) continue;
-		Object.assign(c, {
+		if (x.network !== 0xFF) Object.assign(c, {
 			netNetwork: m.networks.find((n) => n.number === x.network + 1) ?? x.network + 1,
 			netPrefix: x.prefix, netWidth: x.width, netDefault: x.default,
 		});
+		const lk = linkKind(c);
+		if (lk) Object.assign(c, { netDefault: 0, netLink: linkText(lk, x.default, x.text) });
 	}
 }
 
@@ -165,16 +217,17 @@ export function netEntries(m, entries, baseBound = new Set(), baseNumbers = new 
 	for (const e of entries) if (isDef(e.key) && !numbers.has(e.key - NET_KEY.def + 1)) del(e.key);
 	const mine = new Set();
 	for (const c of m.channels) {
-		if (!c.number || c.netNetwork == null) continue;
-		const slot = (typeof c.netNetwork === "number" ? c.netNetwork : c.netNetwork.number) - 1;
-		if (!(slot >= 0 && slot < NET_MAX)) continue;
+		if (!c.number) continue;
+		const lk = linkKind(c), parsed = parseLink(lk, c.netLink), link = parsed.error ? { number: 0, text: "" } : parsed;
+		const slot = c.netNetwork == null ? 0xFF : (typeof c.netNetwork === "number" ? c.netNetwork : c.netNetwork.number) - 1;
+		if (slot === 0xFF ? !link.number && !link.text : !(slot >= 0 && slot < NET_MAX)) continue;
 		const key = NET_KEY.bind + c.number - 1;
-		const prefix = c.netPrefix ?? null, width = c.netWidth ?? DEFAULT_WIDTH, dflt = c.netDefault ?? 0;
-		const want = encodeBind(slot, c.name, prefix, width, dflt);
+		const prefix = c.netPrefix ?? null, width = c.netWidth ?? DEFAULT_WIDTH, dflt = lk ? link.number : c.netDefault ?? 0;
+		const want = encodeBind(slot, c.name, prefix, width, dflt, link.text);
 		const have = decodeBind(getValue(out, key));
 		// a record that already says this (a longer, later layout's included) is kept as it is
 		if (!have || have.network !== slot || have.check !== nameCheck(c.name) || have.prefix !== prefix
-			|| have.width !== width || have.default !== dflt) set(key, want);
+			|| have.width !== width || have.default !== dflt || have.text !== link.text) set(key, want);
 		mine.add(key);
 	}
 	for (const key of baseBound) if (!mine.has(key)) del(key);
@@ -279,6 +332,8 @@ export function validateNetworks(m, err, warn, mode) {
 		if (n.tag) tags.set(n.tag, n);
 	}
 	for (const c of m.channels) {
+		const lk = linkKind(c);	// a link target that is none of its kind's is not written
+		if (lk && parseLink(lk, c.netLink).error) err("channels", c, "netLink", `net_link_${lk}`);
 		if (c.netNetwork == null) continue;
 		if (typeof c.netNetwork === "number") {
 			warn("channels", c, "netNetwork", "net_missing", { number: c.netNetwork });

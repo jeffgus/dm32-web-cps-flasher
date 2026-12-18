@@ -273,7 +273,7 @@ export function newChannel(fields = {}) {
 		timeslot: 1, contact: null, rxList: null, aprs: null, dmrId: 0, noBeep: false, noEco: false, dmo: false,
 		roam: false, aliasTs1: 0, aliasTs2: 0, useLocation: false, lat: 0, lon: 0, sfr: false, sfrA: 0, sfrB: 0,
 		toneBurst: false, aniType: 0, aniSend: 0, aniDecode: false, aniId: 0, acceptBadCrc: false, kind: 0,
-		netNetwork: null, netPrefix: null, netWidth: 6, netDefault: 0, ...fields,
+		netNetwork: null, netPrefix: null, netWidth: 6, netDefault: 0, netLink: "", ...fields,
 	};
 }
 
