@@ -22,6 +22,7 @@ export const LINE_MAX = 40;
 const PAGE_FILL = 3686;				// a record page is closed at 90 %, as the ID database's
 const ROW = 24;
 const INDEX_ENTRY = 8;
+export const SAME = 0xFF;			// a second line's length byte: the line of the record before, in its page (version 2)
 export const KINDS = { talkgroups: 0, reflectors: 1, modules: 2, calls: 3 };
 
 // --- The D-STAR call list (net_write.py read_calls; dmr-networks.md 9.4) ---
@@ -426,7 +427,7 @@ export function dirPages(d) {
 function encodePages(d, first = 1) {
 	const pages = [null];
 	const index = [];
-	let cur = [0, 0], count = 0, prev = 0, start = 0;
+	let cur = [0, 0], count = 0, prev = 0, start = 0, prevLine = null, same = false;
 	const close = () => {
 		if (count) {
 			cur[0] = count & 0xFF;
@@ -437,22 +438,29 @@ function encodePages(d, first = 1) {
 		cur = [0, 0];
 		count = 0;
 	};
+	// A second line the same as the record before's, in the same page, is the one byte SAME (net_write.py's rule)
+	const tailOf = (name, line, repeat) => [name.length, ...name,
+		...(d.strings !== 2 ? [] : repeat ? [SAME] : [line.length, ...line])];
 	for (const [num, name, line] of d.records) {
-		const tail = [name.length, ...name, ...(d.strings === 2 ? [line.length, ...line] : [])];
-		let body = [...leb(count ? num - prev : num), ...tail];
+		let repeat = Boolean(count && line.length && prevLine && sameBytes(line, prevLine));
+		let body = [...leb(count ? num - prev : num), ...tailOf(name, line, repeat)];
 		if (count && cur.length + body.length > PAGE_FILL) {
 			close();
-			body = [...leb(num), ...tail];
+			repeat = false;
+			body = [...leb(num), ...tailOf(name, line, false)];
 		}
 		if (!count) start = num;
+		same ||= repeat;
 		cur.push(...body);
 		count++;
 		prev = num;
+		prevLine = line;
 	}
 	close();
 	if (index.length > PAGE) throw new DirError("dir_index_full", { tag: d.tag });
 	pages[0] = filledPage(index);
 	pages.entries = index.length / INDEX_ENTRY;
+	pages.same = same;
 	return pages;
 }
 
@@ -461,17 +469,19 @@ export function encodeDirs(dirs, built) {
 	if (dirs.length > DIR_MAX) throw new DirError("dir_too_many", { n: dirs.length, max: DIR_MAX });
 	const pages = [null];
 	const rows = [];
+	let same = false;			// SAME used: the file is version 2
 	for (const d of dirs) {
 		const tag = tagBytes(d.tag);
 		const indexPage = pages.length;
 		const own = encodePages(d, indexPage);
 		pages.push(...own);
 		const entries = own.entries;
+		same ||= own.same;
 		rows.push(...tag, d.kind, d.strings, ...le16(d.records.length), ...le16(indexPage), ...le16(entries),
 			...le16(entries ? indexPage + 1 : 0), 0, 0, 0, 0, 0, 0);
 	}
 	if (pages.length * PAGE > DIR_FILE_MAX) throw new DirError("dir_too_big", { bytes: pages.length * PAGE, max: DIR_FILE_MAX });
-	const head = [0x4E, 0x44, 0x69, 0x72, 1, dirs.length, ...le16(pages.length), ...le32(crc32(Uint8Array.from(rows))), ...le32(built >>> 0)];
+	const head = [0x4E, 0x44, 0x69, 0x72, same ? 2 : 1, dirs.length, ...le16(pages.length), ...le32(crc32(Uint8Array.from(rows))), ...le32(built >>> 0)];
 	pages[0] = filledPage([...head, ...rows]);
 	const out = new Uint8Array(pages.length * PAGE);
 	pages.forEach((p, i) => out.set(p, i * PAGE));
@@ -480,7 +490,7 @@ export function encodeDirs(dirs, built) {
 
 // The header of a file, or null when data holds none: {count, pages, crc, built}
 export function readDirHeader(data) {
-	if (!data || data.length < 16 || data[0] !== 0x4E || data[1] !== 0x44 || data[2] !== 0x69 || data[3] !== 0x72 || data[4] !== 1 || data[5] > DIR_MAX) return null;
+	if (!data || data.length < 16 || data[0] !== 0x4E || data[1] !== 0x44 || data[2] !== 0x69 || data[3] !== 0x72 || (data[4] !== 1 && data[4] !== 2) || data[5] > DIR_MAX) return null;
 	const pages = data[6] | (data[7] << 8);
 	if (!pages || pages * PAGE > DIR_SIZE) return null;
 	return { count: data[5], pages, crc: (data[8] | (data[9] << 8) | (data[10] << 16) | (data[11] << 24)) >>> 0,
@@ -516,6 +526,12 @@ export function decodeDirs(data) {
 					const texts = [];
 					for (let s = 0; s < strings; s++) {
 						const n = data[p];
+						if (s === 1 && n === SAME) {
+							if (k === 0) return null;	// nothing before it in the page
+							texts.push(records[records.length - 1][2]);
+							p++;
+							continue;
+						}
 						texts.push(data.slice(p + 1, p + 1 + n));
 						p += 1 + n;
 					}
