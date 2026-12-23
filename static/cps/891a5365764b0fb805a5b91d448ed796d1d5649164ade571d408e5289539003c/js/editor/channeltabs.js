@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 The RadioFoundry Authors
+// Copyright (c) 2026 lyra XE1POC (changes)
 // The Channels tab's mode tabs: All (the order of every channel: number, name, mode, frequencies, network) and one tab
 // per mode, each the channels of that mode with the mode's own columns (a mode module's fields, codeplug/mode_*.js).
 // Channels are reordered on All only: a mode tab shows a subset, so a move there would reorder channels it hides.
@@ -7,7 +8,7 @@
 import { columns } from "./views.js?v=023abcf07e";
 import { channelNetworkColumns } from "./networksview.js";
 import { parseSpec, formatSpec, label } from "./modefields.js?v=c16ffd9bbf";
-import { kindRow } from "../codeplug/modes.js?v=d0af9dc2fd";
+import { kindRow, radioRuns } from "../codeplug/modes.js?v=d0af9dc2fd";
 import { setKind } from "../codeplug/channelmodes.js?v=dfce712279";
 import { newChannel } from "../codeplug/model.js?v=1fd60e66a2";
 
@@ -21,6 +22,7 @@ export const CHANNEL_TABS = [
 	{ id: "ysf", kinds: [6] },
 	{ id: "m17", kinds: [7] },
 	{ id: "dstar", kinds: [9] },
+	{ id: "tetra", kinds: [12, 13] },
 	{ id: "fm", plain: "fm" },
 	{ id: "other", other: true },	// AM, DMR Tier III, dPMR: every column on All, the rest in the channel's form
 ];
@@ -36,8 +38,12 @@ export function inTab(tab, c) {
 export const tabById = (id) => CHANNEL_TABS.find((x) => x.id === id) ?? CHANNEL_TABS[0];
 
 // The tabs to offer: All and every mode tab, Other only when a channel is there
-export function shownTabs(m) {
-	return CHANNEL_TABS.filter((x) => !x.other || m.channels.some((c) => inTab(x, c)));
+export function shownTabs(m, features = null) {
+	return CHANNEL_TABS.filter((x) => {
+		if (x.id === "tetra" && (m.rt950 || !radioRuns(features, x.kinds[0])))
+			return m.channels.some((c) => inTab(x, c));
+		return !x.other || m.channels.some((c) => inTab(x, c));
+	});
 }
 
 // P25's "send my name" (Soft ID, p25.md 4.2): the text bit of the record's talker alias for timeslot 1
@@ -101,6 +107,7 @@ export function tabColumns(tabId, m, t, opts = {}) {
 	const common = pick("number", "name", "rxHz", "txHz", "power");
 	switch (tab.id) {
 	case "all": return [...pick("number", "name", "mode", "rxHz", "txHz"), ...netOnly];
+	case "tetra": return pick("number", "name", "mode", "rxHz", "rxOnly");
 	case "dmr": return [...common, ...pick("colorCode", "timeslot", "contact", "rxList", "rxOnly"), ...net];
 	case "fm": return [...common, ...pick("bw", "rxTone", "txTone"), ...boolCols(t, [["vox", "editor.col.vox"], ["toneBurst", "editor.col.tone_burst"]]), ...pick("rxOnly")];
 	case "other": return [...pick("number", "name", "mode", "rxHz", "txHz", "power", "rxOnly")];

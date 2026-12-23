@@ -14,6 +14,9 @@ const CMD = 0x1C;
 const OP = { INFO: 0, SUMS: 1, READ: 2, BEGIN: 3, BLOCK: 4, DATA: 5, END: 6, COMMIT: 7, STATUS: 8, ABORT: 9 };
 export const REASON = { RANGE: 1, STORAGE: 2, NO_STAGING: 3, STAGE_FULL: 4, STAGE_BUSY: 5, STATE: 6, CRC: 7, STREAM: 8, FLASH: 9 };
 const WINDOW = 8;		// DATA requests in flight (3.6)
+const READS = new Set([OP.INFO, OP.SUMS, OP.READ, OP.STATUS]);	// requests that change nothing on the radio
+const READ_RETRIES = 2;		// times one of them is asked again when no answer came
+const RETRY_WAIT = 200;		// ms before it is: the radio's frame timer has long dropped the broken one
 const FORMAT_LZ4 = 1, FORMAT_BLANK = 2;
 export const BLANK_CRC = 0xF154670A;
 
@@ -62,6 +65,7 @@ export class FastLink {
 	// commit running) is waited out for a few seconds
 	async op(what, payload, { timeout } = {}) {
 		const until = Date.now() + 5000;
+		let unanswered = 0;
 		for (;;) {
 			this.s.clear();
 			const seq = this.next();
@@ -77,6 +81,14 @@ export class FastLink {
 			// a radio that went away while it was asked (unplugged, restarted) is a lost connection, as a write to it
 			// would say (link.js SerialStream.write), not a radio that won't answer
 			if (!r && this.s.lost) throw new DOMException("The device has been lost.", "NetworkError");
+			// A request that only reads is asked again: a byte lost on a serial cable leaves the radio a broken frame,
+			// which it drops when its frame timer runs out, and answers nothing. A write is not repeated here (its
+			// first copy may have been done)
+			if (!r && READS.has(payload[0]) && unanswered++ < READ_RETRIES) {
+				note(`fast ${what}: no answer, asked again`, { tries: unanswered });
+				await sleep(RETRY_WAIT);
+				continue;
+			}
 			if (!r) throw new FastError(what, "no answer");
 			if (r.status === 3 && Date.now() < until) {
 				await sleep(20);

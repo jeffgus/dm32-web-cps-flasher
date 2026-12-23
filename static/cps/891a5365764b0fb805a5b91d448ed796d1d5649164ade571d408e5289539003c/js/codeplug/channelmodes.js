@@ -22,7 +22,7 @@ import { getName, putName } from "./fields.js?v=c16ffd9bbf";
 import { redactDmrBasicKeys, aniByte, LIMITS } from "./records.js?v=4a6f63fa1c";
 import { KINDS, kindRow, typeRow, radioRuns } from "./modes.js?v=d0af9dc2fd";
 import { u16, u32, put16, put32, sameBytes, sameValue, nameCheck } from "./modebytes.js?v=c16ffd9bbf";
-import { SCRAMBLER_ALG, SCRAMBLER_SEED_MAX } from "./mode_nxdn.js";
+import { nxdnKind, SCRAMBLER_KIND, SCRAMBLER_ALG, SCRAMBLER_SEED_MAX } from "./mode_nxdn.js";
 
 export const MODE_KEY = { system: 0x0100, entry: 0x0200, secret: 0x0300, tag: 0x0400, setting: 0x0A00 };
 export const MODE_LIMITS = { systems: 255, entries: 256, tags: 1024, name: 16 };
@@ -153,7 +153,7 @@ export function decodeModes(m, b) {
 		if (!tagLive(t, c)) continue;
 		const mod = kindRow(t.kind)?.module;
 		Object.assign(c, {
-			kind: t.kind, system: t.system === 0xFF ? null : find(m.systems, t.system + 1), tagTx: (t.flags & TAG.tx) !== 0,
+			kind: t.kind, system: t.system === 0xFF ? null : find(m.systems, t.system + 1), tagTx: !mod?.receiveOnly && (t.flags & TAG.tx) !== 0,
 			baseOwn: (t.flags & TAG.baseOwn) !== 0, fallback: null, params: mod ? mod.decode(t.params) : null, tagRaw: raw,
 		});
 		if ((c.kind === 10 || c.kind === 11) && (t.flags & 0x10)) c.txHz = c.rxHz += 5;
@@ -185,6 +185,8 @@ export function decodeModes(m, b) {
 // The base record's fields for channel c: the safe stand-in (DMR, receive only) unless the tag says the base stands
 // on its own; a kind without frequencies of its own takes its system's first control channel's
 export function standIn(m, c) {
+	if (kindRow(c.kind)?.module.receiveOnly)
+		return { mode: "dmr", rxOnly: true, txHz: c.rxHz, tagTx: false, baseOwn: false };
 	if (!c.kind || c.baseOwn) return {};
 	const out = { mode: "dmr", rxOnly: true };
 	const mod = kindRow(c.kind)?.module;
@@ -216,12 +218,19 @@ export function setKind(m, c, kind, mode = "dmr") {
 	}
 	if (c.kind === kind) return;
 	const mod = kindRow(kind).module;
+	// Switching privacy changes the tag. Only the conventional link settings are shared.
+	const link = (c.kind === nxdnKind.id && kind === SCRAMBLER_KIND) ||
+		(c.kind === SCRAMBLER_KIND && kind === nxdnKind.id) ? c.params : null;
 	const tx = c.kind ? c.tagTx : !c.rxOnly;
 	setKind(m, c, 0);
 	Object.assign(c, { kind, system: null, tagTx: mod.defaultTx && tx, baseOwn: false, fallback: null, params: mod.newParams(), tagRaw: null });
 	for (const k of Object.keys(mod.flags ?? {})) c[k] = false;
 	if (mod.systemType) c.system = m.systems.find((s) => s.type === mod.systemType) ?? null;
 	Object.assign(c, standIn(m, c));
+	if (link) {
+		for (const field of ["rate9600", "rxRan", "txRan", "squelch"])
+			if (link[field] != null) c.params[field] = link[field];
+	}
 }
 
 export function newSystem(m, type, name) {
@@ -390,7 +399,7 @@ export function modeEntries(m, entries, baseNames = () => new Map()) {
 		const mod = kindRow(c.kind)?.module;
 		let params = src ? src.params : new Uint8Array(0);
 		if (mod && !(src && sameValue(mod.decode(src.params), c.params))) params = mod.encode(c.params, src?.params ?? null);
-		const tx = c.tagTx && !(mod?.rxKeyOnly && (c.params?.aes || c.params?.des || c.params?.adp));
+		const tx = c.tagTx && !mod?.receiveOnly && !(mod?.rxKeyOnly && (c.params?.aes || c.params?.des || c.params?.adp));
 		let flags = (src ? src.flags & (0xF0 | TAG.reserved) : 0) | (tx ? TAG.tx : 0) | (c.baseOwn ? TAG.baseOwn : 0);
 		if (c.kind === 10 || c.kind === 11) flags = c.rxHz % 10 === 5 ? flags | 0x10 : flags & ~0x10;
 		for (const [k, bit] of Object.entries(mod?.flags ?? {})) flags = c[k] ? flags | bit : flags & ~bit;

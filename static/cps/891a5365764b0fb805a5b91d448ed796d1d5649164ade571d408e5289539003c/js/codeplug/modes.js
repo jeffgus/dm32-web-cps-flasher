@@ -18,6 +18,11 @@ import { m17Kind } from "./mode_m17.js?v=e54b64a875";
 import { dstarKind } from "./mode_dstar.js?v=73b72f8d2a";
 
 // id, the C token, the short name the radio shows, the feature that runs it, its module
+const tetraKind = (id, token, short) => ({
+	id, token, short, feature: "TETRA",
+	module: { ...amKind, id, feature: "TETRA", receiveOnly: true },
+});
+
 export const KINDS = [
 	{ id: 11, token: "AUTO", short: "AUTO", feature: "AUTO_DIGITAL", module: { ...amKind, id: 11, feature: "AUTO_DIGITAL" } },
 	{ id: 1, token: "DMR_TRUNK", short: "T3", feature: "DMR_TRUNK", module: t3Kind },
@@ -29,6 +34,8 @@ export const KINDS = [
 	{ id: 6, token: "YSF", short: "YSF", feature: "YSF", module: ysfKind },
 	{ id: 7, token: "M17", short: "M17", feature: "M17", module: m17Kind },
 	{ id: 8, token: "NXDN_SCRAMBLER", short: "NXDN-S", feature: "NXDN_SCRAMBLER", module: nxdnScramblerKind },
+	tetraKind(12, "TETRA_TMO", "TETRA TMO"),
+	tetraKind(13, "TETRA_DMO", "TETRA DMO"),
 	{ id: 9, token: "DSTAR", short: "D-STAR", feature: "DSTAR", module: dstarKind },
 ];
 

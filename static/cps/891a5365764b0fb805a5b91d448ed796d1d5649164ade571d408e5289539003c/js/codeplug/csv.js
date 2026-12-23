@@ -12,6 +12,7 @@ import { LIMITS, POWER_NAMES, CALL_TYPES, DMR_PRIV, validDtmf, FM_SQUELCH_OPEN }
 import { newChannel, newContact, remove, assignNumbers, applyLowFm, listenBand } from "./model.js?v=1fd60e66a2";
 import { setKind } from "./channelmodes.js?v=dfce712279";
 import { dstarCallValid } from "./mode_dstar.js";
+import { validYsfRoom } from "./mode_ysf.js";
 import { KINDS, kindName } from "./modes.js?v=d0af9dc2fd";
 import { destinationOk } from "./mode_m17.js?v=e54b64a875";
 import { SCRAMBLER_KIND } from "./mode_nxdn.js";
@@ -179,9 +180,9 @@ const MODES = { fm: "FM", dmr: "DMR", nxdn: "NXDN", ysf: "YSF" };
 // A word a file may use for the mode, and the channel kind it means (0: a plain FM or DMR channel). Besides the
 // editor's own names these are the kind short names the editor itself exports (P25, P25T, T3, AM), so its own files
 // round-trip, and the stock CPS's Analog/Digital
-const MODE_WORDS = { fm: 0, dmr: 0, analog: 0, digital: 0, nxdn: 4, ysf: 6, c4fm: 6, fusion: 6, "system fusion": 6, "yaesu system fusion": 6, dpmr: 10, p25: 2, p25t: 3, t3: 1, am: 5, m17: 7, "d-star": 9, dstar: 9 };
+const MODE_WORDS = { fm: 0, dmr: 0, analog: 0, digital: 0, nxdn: 4, ysf: 6, c4fm: 6, fusion: 6, "system fusion": 6, "yaesu system fusion": 6, dpmr: 10, tetra: 12, "tetra tmo": 12, "tetra dmo": 13, tmo: 12, dmo: 13, p25: 2, p25t: 3, t3: 1, am: 5, m17: 7, "d-star": 9, dstar: 9 };
 const PLAIN_OF_WORD = { analog: "fm", digital: "dmr" };
-const MODE_ALLOWED = "FM, DMR, NXDN, NXDN Scrambler, dPMR, YSF, P25, P25T, T3, AM, M17, D-STAR";
+const MODE_ALLOWED = "FM, DMR, NXDN, NXDN Scrambler, dPMR, YSF, P25, P25T, T3, AM, M17, D-STAR, TETRA TMO, TETRA DMO";
 
 // A channel's mode, as a kind or a plain mode: a kind channel exports its kind's name (the base record stands in as
 // DMR, so MODES[mode] would read DMR for it), a plain one its mode. Setting it makes or unmakes the kind
@@ -203,7 +204,8 @@ const modeCol = {
 		if (!v) return;
 		if (["nxdn scrambler", "nxdn-s", "nxdn 9600 scrambler", "nxdn 4800 scrambler"].includes(v)) {
 			setKind(m, r, SCRAMBLER_KIND);
-			r.params = { ...r.params, rate9600: v !== "nxdn 4800 scrambler" };
+			if (v === "nxdn 4800 scrambler" || v === "nxdn 9600 scrambler")
+				r.params = { ...r.params, rate9600: v === "nxdn 9600 scrambler" };
 			return;
 		}
 		if (["nxdn48", "nxdn96", "nxdn 4800", "nxdn 9600"].includes(v)) {
@@ -547,6 +549,10 @@ export const TABLES = {
 			ysfDevCol(),
 			ysfDgidCol("RX DG-ID", "rxDgid", ["Receive DG-ID"]),
 			ysfDgidCol("TX DG-ID", "txDgid", ["Transmit DG-ID"]),
+			ysfCol("YSF Room ID", "room", ["WIRES-X Room", "WIRES-X Room ID", "YSF Room"], (p) => p.room ?? "", (r, s) => {
+				if (s && !validYsfRoom(s)) throw new Bad("bad_value", { value: s, allowed: "a five-digit WIRES-X room ID" });
+				r.params = { ...r.params, room: s };
+			}),
 			ysfDestCol(),
 			dstarCol("D-STAR URCALL", "ur", ["URCALL"]),
 			dstarCol("D-STAR RPT1", "rpt1", ["RPT1"]),
@@ -559,7 +565,7 @@ export const TABLES = {
 				get: (r) => yesNo(r.kind === SCRAMBLER_KIND || ([1, P25_KIND, P25_TRUNK_KIND, YSF_KIND, M17_KIND, DSTAR_KIND].includes(r.kind) ? !r.tagTx : r.rxOnly)),
 				set: (r, s) => {
 					if ([1, P25_KIND, P25_TRUNK_KIND, YSF_KIND, M17_KIND, SCRAMBLER_KIND, DSTAR_KIND].includes(r.kind) && !s.trim()) return;
-					const rxOnly = r.kind === 10 || asBool(s);
+					const rxOnly = [10, 12, 13].includes(r.kind) || asBool(s);
 					if ([1, P25_KIND, P25_TRUNK_KIND, YSF_KIND, M17_KIND, SCRAMBLER_KIND, DSTAR_KIND].includes(r.kind)) r.tagTx = !rxOnly;
 					else r.rxOnly = rxOnly;
 				} },

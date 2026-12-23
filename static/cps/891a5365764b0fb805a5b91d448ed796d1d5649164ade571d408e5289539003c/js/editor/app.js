@@ -258,7 +258,7 @@ function renderView(p) {
 
 // The Channels tab's mode tabs, each with its count
 function channelTabButtons() {
-	return shownTabs(S.model).map((x) => h("button", {
+	return shownTabs(S.model, features()).map((x) => h("button", {
 		type: "button", role: "tab", "aria-selected": String(S.chanTab === x.id), class: "ctab",
 		onclick: () => { S.chanTab = x.id; S.grid = null; refresh(); },
 	}, t(`editor.ctab.${x.id}`), h("span", { class: "ed-count" }, String(S.model.channels.filter((c) => inTab(x, c)).length))));
